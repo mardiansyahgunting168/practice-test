@@ -1,0 +1,1856 @@
+{
+  "slug": "akuntansi-manajemen",
+  "title": "Akuntansi Manajemen",
+  "code": "EMBS4326",
+  "description": "Membahas konsep akuntansi manajemen dan peran akuntan manajemen dalam perencanaan, pengendalian, dan pengambilan keputusan: perilaku kos, ABC, analisis kos-volume-laba, penganggaran, anggaran fleksibel, kos standar, kos diferensial, kos kualitas, hingga pengukuran kinerja.",
+  "sessions": [
+    {
+      "number": 1,
+      "title": "Pengantar Akuntansi Manajemen",
+      "summary": [
+        "Kata akuntansi berasal dari to account yang secara harfiah berarti menghitung, sehingga akuntansi sudah ada sejak manusia bisa menghitung—misalnya masyarakat primitif yang menghitung kapak batu dan kulit binatang serta melakukan barter. Akuntansi manajemen mulai berkembang setelah Revolusi Industri di Eropa (abad XVIII–XIX). Saat itu perusahaan berintegrasi secara vertikal maupun horizontal (industri tekstil, kereta api, baja, serta perusahaan dagang seperti Sears-Roebuck dan Woolworth) sehingga perencanaan, pengendalian, pengambilan keputusan, dan penilaian kinerja makin sulit. Muncullah ukuran baru seperti ukuran biaya, laba bruto, perputaran persediaan, dan alokasi overhead berdasarkan jam tenaga kerja.",
+        "Inti sistem informasi akuntansi manajemen (SIAM) adalah proses: mengumpulkan, mengukur, menyimpan, menganalisis, melaporkan, dan mengelola informasi tentang kejadian ekonomik agar memenuhi kebutuhan manajemen. SIAM punya tiga tujuan: (1) menyediakan informasi untuk menghitung kos produk, jasa, dan objek kos lain; (2) menyediakan informasi untuk proses manajemen—perencanaan, pengendalian, dan perbaikan berkesinambungan; (3) menyediakan informasi untuk evaluasi dan pengukuran kinerja serta pengambilan keputusan. Proses manajemen sendiri meliputi perencanaan, pengendalian, pengambilan keputusan, pengukuran dan evaluasi kinerja, serta perbaikan berkesinambungan.",
+        "Akuntansi manajemen berbeda dari akuntansi keuangan dilihat dari pengguna laporan, periode pelaporan, bentuk laporan, fungsi, dimensi waktu, pengauditan, akurasi, jenis dan sifat informasi, serta lingkup laporan. Secara umum akuntansi manajemen melayani pihak internal (manajer), berorientasi ke masa depan, bentuknya bebas, dan tidak wajib diaudit; akuntansi keuangan melayani pihak eksternal, bersifat historis, mengikuti standar, dan diaudit. Persamaannya: prinsip akuntansi yang lazim diterima juga relevan bagi akuntansi manajemen, dan keduanya memakai informasi operasi yang sama.",
+        "Akuntan manajemen berada pada posisi staf (staff position), yaitu mendukung orang-orang lini (line position) seperti manajer produksi yang bertanggung jawab langsung atas tujuan dasar organisasi. Tugasnya mengidentifikasi, mengumpulkan, mengukur, menganalisis, menyiapkan, menginterpretasikan, dan mengomunikasikan informasi untuk pengambilan keputusan; contohnya kontroler. Akuntan manajemen wajib berperilaku etis (jujur, berintegritas, tepat janji, setia, adil, peduli dan hormat kepada orang lain, warga yang bertanggung jawab, mengejar yang terbaik, akuntabel) serta mematuhi kode etik IMA: kompetensi, kerahasiaan, integritas, dan kredibilitas.",
+        "Arah perkembangan akuntansi manajemen dipengaruhi teknologi dan persaingan global, dengan tema-tema baru: manajemen berbasis aktivitas (ABM), orientasi pada pelanggan, manajemen kualitas total (TQM), waktu sebagai unsur kompetitif, efisiensi, dan e-business. Teknik pendukungnya antara lain ERP, EDI, SCM, Theory of Constraints, Just in Time, CIM, target costing, lean manufacturing, six sigma, dan balanced scorecard."
+      ],
+      "keyPoints": [
+        "To account secara harfiah berarti menghitung; akuntansi manajemen berkembang sejak Revolusi Industri (abad XVIII–XIX) karena integrasi vertikal dan horizontal perusahaan.",
+        "Inti SIAM adalah proses: mengumpulkan, mengukur, menyimpan, menganalisis, melaporkan, dan mengelola informasi.",
+        "Tiga tujuan SIAM: informasi kos produk/jasa/objek kos; informasi untuk perencanaan, pengendalian, dan perbaikan berkesinambungan; informasi untuk evaluasi kinerja dan pengambilan keputusan.",
+        "Proses manajemen: perencanaan, pengendalian, pengambilan keputusan, pengukuran dan evaluasi kinerja, perbaikan berkesinambungan.",
+        "Akuntansi manajemen: pengguna internal, berorientasi masa depan, bentuk bebas, tidak wajib diaudit. Akuntansi keuangan: pengguna eksternal, historis, mengikuti standar, diaudit.",
+        "Akuntan manajemen berada di posisi staf yang mendukung posisi lini (misalnya manajer produksi).",
+        "Kode etik IMA: Competence (kompetensi), Confidentiality (kerahasiaan), Integrity (integritas), Credibility (kredibilitas).",
+        "Nilai bagi pelanggan = apa yang diterima pelanggan (produk total) − apa yang diserahkan pelanggan (pengorbanan pelanggan).",
+        "TQM mengejar zero defect, menggantikan sikap lama 'kualitas yang dapat diterima'.",
+        "E-business = semua transaksi bisnis dan pertukaran informasi memakai teknologi informasi dan komunikasi; e-commerce = jual beli produk memakai teknologi tersebut."
+      ],
+      "links": [
+        {
+          "label": "YouTube: Konsep Dasar Akuntansi Manajemen",
+          "url": "https://www.youtube.com/watch?v=TNJdtsmOpZM&t=124s"
+        },
+        {
+          "label": "YouTube: Karakteristik Akuntansi Manajemen",
+          "url": "https://www.youtube.com/watch?v=ch5frD56gNg"
+        },
+        {
+          "label": "YouTube: Pengantar Akuntansi Manajemen",
+          "url": "https://www.youtube.com/watch?v=1su72rlnDzU"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Konsep Dasar Kos dan Perilaku Kos",
+      "summary": [
+        "Kos (cost) adalah nilai kas atau setara kas yang dikorbankan untuk memperoleh barang atau jasa yang diharapkan memberi manfaat di masa datang; selama belum dikonsumsi, kos tampil di neraca sebagai aset (misalnya persediaan). Biaya (expense) adalah kos yang telah dikonsumsi untuk memperoleh pendapatan, sehingga masuk laporan laba rugi bagian operasional. Bila aset dikorbankan tanpa menghasilkan manfaat apa pun (misalnya bahan rusak terendam air), nilainya menjadi rugi (loss) di laporan laba rugi bagian nonoperasional. Karena tujuan manajer berbeda-beda, kos diklasifikasikan dengan banyak cara—prinsip 'different costs for different purposes'.",
+        "Kos dapat diklasifikasikan menurut: elemen produk (bahan baku langsung, tenaga kerja langsung, overhead pabrik), fungsi dalam perusahaan (produksi, pemasaran, administrasi dan umum), hubungan dengan objek kos (langsung vs tidak langsung, yaitu mudah tidaknya ditelusuri), waktu pembebanan (kos produk vs kos periode), perilaku (reaksi terhadap perubahan volume), keterkendalian (ada tidaknya intervensi manajemen), tujuan perencanaan-pengendalian-keputusan, karakteristik kos terhadap keluaran, tujuan manajemen, dan periode akuntansi.",
+        "Menurut perilakunya, kos tetap jumlah totalnya tidak berubah walau aktivitas naik atau turun (sehingga kos tetap per unit turun saat volume naik); kos variabel totalnya berubah sejalan dengan aktivitas (per unitnya konstan); kos campuran memiliki kedua unsur. Ada pula kos variabel bertahap (anak tangga sempit) dan kos tetap bertahap (tetap pada rentang aktivitas lebar, lalu melonjak). Kos muncul karena aktivitas mengonsumsi sumber daya, dan untuk melaksanakan aktivitas diperlukan kapasitas aktivitas (activity capacity) yang memadai.",
+        "Kos campuran perlu dipisah menjadi unsur tetap dan variabel untuk menghitung tarif BOP, menyusun anggaran fleksibel, analisis marjin kontribusi dan direct costing, analisis biaya-volume-laba, analisis diferensial, maksimasi laba atau minimasi biaya, penganggaran modal, dan analisis profitabilitas segmen. Metodenya: titik tertinggi–terendah, diagram pencar, kuadrat terkecil, regresi berganda, dan pertimbangan manajemen (dipakai bila proporsi kos campuran kecil sehingga metode formal tidak sepadan dengan manfaatnya).",
+        "Semua metode pemisahan menghasilkan persamaan Y = a + bX, dengan Y total kos, a kos tetap, b tarif variabel per unit aktivitas, dan X tingkat aktivitas. Metode titik tertinggi–terendah memakai data dengan aktivitas tertinggi dan terendah (bukan kos tertinggi/terendah), sedangkan kuadrat terkecil memakai seluruh data sehingga hasilnya lebih akurat."
+      ],
+      "keyPoints": [
+        "Kos = pengorbanan untuk manfaat masa depan (neraca); biaya = kos yang sudah dikonsumsi untuk memperoleh pendapatan (laba rugi operasional); rugi = pengorbanan tanpa manfaat (laba rugi nonoperasional).",
+        "Prinsip 'different costs for different purposes': kos diklasifikasikan sesuai tujuan manajer.",
+        "Kos langsung vs tidak langsung didasarkan pada mudah tidaknya kos ditelusuri ke objek kos.",
+        "Kos tetap: total tetap, per unit turun saat volume naik. Kos variabel: total berubah sebanding volume, per unit tetap.",
+        "Kos campuran memiliki unsur tetap dan variabel (contoh: listrik dengan abonemen + tarif per kWh).",
+        "Kos tetap bertahap: konstan pada rentang aktivitas lebar lalu melonjak; kos variabel bertahap: anak tangga sempit.",
+        "Metode pemisahan kos campuran: titik tertinggi–terendah, diagram pencar, kuadrat terkecil, regresi berganda, pertimbangan manajemen.",
+        "Pertimbangan manajemen dipakai bila proporsi kos campuran kecil dibanding total kos.",
+        "Titik tertinggi–terendah dipilih berdasarkan tingkat aktivitas (X), bukan besarnya kos (Y)."
+      ],
+      "formulas": [
+        {
+          "name": "Persamaan kos campuran",
+          "formula": "Y = a + bX (Y = total kos, a = kos tetap, b = tarif variabel per unit aktivitas, X = tingkat aktivitas)"
+        },
+        {
+          "name": "Tarif variabel (titik tertinggi–terendah)",
+          "formula": "b = (Kos pada aktivitas tertinggi − Kos pada aktivitas terendah) ÷ (Aktivitas tertinggi − Aktivitas terendah)"
+        },
+        {
+          "name": "Kos tetap (titik tertinggi–terendah)",
+          "formula": "a = Total kos pada titik tertinggi − (b × Aktivitas tertinggi)"
+        },
+        {
+          "name": "Tarif variabel (kuadrat terkecil)",
+          "formula": "b = (nΣXY − ΣXΣY) ÷ (nΣX² − (ΣX)²)"
+        },
+        {
+          "name": "Kos tetap (kuadrat terkecil)",
+          "formula": "a = (ΣY − bΣX) ÷ n"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Konsep Biaya Akuntansi Manajemen",
+          "url": "https://www.youtube.com/watch?v=K0_DkYLQZ1g"
+        },
+        {
+          "label": "YouTube: Perilaku Biaya",
+          "url": "https://www.youtube.com/watch?v=8wPX8k-GvxU&t=15s"
+        },
+        {
+          "label": "YouTube: Pengertian Kos dan Klasifikasi Biaya",
+          "url": "https://www.youtube.com/watch?v=h21Hdfv5cjc"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Akuntansi Berbasis Aktivitas (ABC dan ABM)",
+      "summary": [
+        "Pendekatan konvensional dan activity-based costing (ABC) sama-sama menetapkan kos produksi ke objek kos (produk, pelanggan, pemasok, dan lain-lain). Ketepatan kos per unit sangat penting: kos produk yang salah menyebabkan harga jual salah, laba tidak maksimal, perusahaan bisa kalah bersaing, dan informasi bagi pihak eksternal menjadi tidak tepat.",
+        "Sistem konvensional memakai prosedur dua tahap. Tahap pertama membebankan seluruh kos tidak langsung ke pusat-pusat kos produksi (C = P × Q); hasilnya dipakai untuk mengevaluasi kinerja manajer pusat kos dan menetapkan kos sediaan untuk pelaporan eksternal. Tahap kedua membebankan kos dari pusat kos ke produk dengan dasar alokasi unit-level (unit diproduksi, jam tenaga kerja langsung, jam mesin, kos TKL, atau kos bahan baku langsung). Prosedur ini menimbulkan distorsi harga (tahap pertama tidak menyerap konsumsi sumber daya penunjang secara akurat) dan distorsi kuantitas (dasar alokasi tahap kedua tidak proporsional dengan konsumsi sumber daya).",
+        "ABC mengelompokkan aktivitas menjadi empat level: aras unit (setiap unit, misalnya jam mesin), aras batch (setiap kelompok produksi, misalnya setup), aras produk (menopang satu jenis produk, misalnya desain), dan aras fasilitas (menopang pabrik secara umum, misalnya penyusutan gedung). Langkahnya: klasifikasi aktivitas, mengasosiasikan kos dengan aktivitas, membentuk cost pool homogen, lalu menghitung tarif pool (pool rate) untuk membebankan kos ke produk. ABC tepat diterapkan bila porsi overhead non-unit besar dan terdapat keragaman produk (product diversity).",
+        "Activity-based management (ABM) adalah proses manajemen terintegrasi yang lebih komprehensif daripada ABC. ABM memfokuskan perhatian pada aktivitas yang meningkatkan nilai bagi pelanggan dan menekankan pertanggungjawaban atas aktivitas, karena kos hanyalah akibat dari aktivitas. Dua tujuannya: memperbaiki kualitas keputusan melalui informasi kos yang akurat, dan mereduksi kos dengan mengendalikan penyebab timbulnya kos. Dimensi prosesnya meliputi analisis pemicu (driver), kos aktivitas, dan pemicu kos.",
+        "Aktivitas diklasifikasikan menurut nilai tambahnya: aktivitas penambah nilai real (RVAA) dibutuhkan dan menambah nilai bagi konsumen; aktivitas penambah nilai bisnis (BVAA) tidak menambah nilai bagi konsumen tetapi dibutuhkan organisasi; aktivitas tidak penambah nilai (NVAA) tidak dibutuhkan konsumen maupun organisasi sehingga sebaiknya dihilangkan."
+      ],
+      "keyPoints": [
+        "Tahap pertama konvensional: kos tidak langsung → pusat kos (untuk evaluasi manajer pusat kos dan kos sediaan). Tahap kedua: pusat kos → produk dengan dasar unit-level.",
+        "Distorsi harga terjadi di tahap pertama; distorsi kuantitas terjadi di tahap kedua karena dasar alokasi tidak proporsional dengan konsumsi sumber daya.",
+        "Empat level aktivitas ABC: unit, batch, produk, fasilitas.",
+        "Setup mesin = aras batch; desain/spesifikasi produk = aras produk; penyusutan gedung pabrik = aras fasilitas.",
+        "ABC tepat bila overhead non-unit besar dan ada keragaman produk.",
+        "Sistem konvensional cenderung membebani produk bervolume rendah dengan kos terlalu rendah (undercosted).",
+        "ABM lebih komprehensif dari ABC; menekankan pertanggungjawaban atas aktivitas dan pengendalian penyebab kos.",
+        "RVAA: menambah nilai bagi konsumen; BVAA: dibutuhkan organisasi; NVAA: tidak dibutuhkan siapa pun."
+      ],
+      "formulas": [
+        {
+          "name": "Kos sumber daya di pusat kos (tahap pertama)",
+          "formula": "C = P × Q (nilai sumber daya × kuantitas sumber daya)"
+        },
+        {
+          "name": "Tarif pool aktivitas",
+          "formula": "Total kos pool aktivitas ÷ Total pemicu (driver) aktivitas"
+        },
+        {
+          "name": "Overhead dibebankan ke produk",
+          "formula": "Tarif pool × Jumlah pemicu yang dikonsumsi produk"
+        },
+        {
+          "name": "Kos per unit",
+          "formula": "Total kos produk ÷ Jumlah unit diproduksi"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Sistem ABC (Activity Based Costing) Akuntansi Manajemen",
+          "url": "https://www.youtube.com/watch?v=HQGA_H4oPGI&t=255"
+        },
+        {
+          "label": "YouTube: Activity Based Costing",
+          "url": "https://www.youtube.com/watch?v=lG68R2KMviU"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Analisis Kos-Volume-Laba",
+      "summary": [
+        "Analisis kos-volume-laba (KVL) dimulai dari marjin kontribusi, yaitu pendapatan penjualan dikurangi total biaya variabel. Dalam laporan laba rugi pendekatan kontribusi, semua biaya dikelompokkan menurut perilakunya (variabel dan tetap), sehingga biaya harus dapat dipisahkan dan formatnya tidak mengikuti SAK karena untuk kepentingan manajemen. Rasio marjin kontribusi (MK ÷ penjualan) menunjukkan perubahan marjin kontribusi akibat perubahan pendapatan; rasio marjin kontribusi + rasio biaya variabel = 100%.",
+        "Titik impas (break even point) adalah titik ketika pendapatan sama dengan total biaya sehingga perusahaan tidak laba maupun rugi; dapat dinyatakan dalam unit atau rupiah. Tiga pendekatannya: pendekatan laba operasi, pendekatan marjin kontribusi, dan pendekatan grafik (garis total penjualan dan garis total biaya pada satu grafik). Target laba dapat ditetapkan dalam jumlah tertentu, persentase tertentu dari pendapatan, atau jumlah tertentu setelah pajak.",
+        "Analisis KVL berlaku dengan asumsi: fungsi biaya dan pendapatan linear, harga dan biaya diketahui pasti, produksi sama dengan penjualan, dan bauran penjualan konstan. Untuk multiproduk, titik impas dihitung dengan 'paket' sesuai bauran penjualan. Struktur biaya (proporsi biaya tetap dan variabel) menentukan risiko: perusahaan dengan biaya tetap tinggi labanya naik lebih cepat saat pendapatan naik, tetapi lebih cepat merugi saat pendapatan turun. Risiko dan ketidakpastian diukur dengan marjin pengaman (margin of safety) dan degree of operating leverage (DOL).",
+        "Penetapan kos variabel (variable costing) hanya memasukkan kos manufaktur variabel (bahan baku langsung, tenaga kerja langsung, overhead variabel) sebagai kos produk; overhead tetap menjadi biaya periode. Penetapan kos absorpsi (absorption costing) memasukkan seluruh kos manufaktur, termasuk overhead tetap. Karena kos produknya berbeda, laba operasi kedua metode berbeda bila unit diproduksi tidak sama dengan unit dijual: bila produksi > penjualan, laba absorpsi lebih tinggi karena sebagian overhead tetap tertahan di persediaan akhir."
+      ],
+      "keyPoints": [
+        "Marjin kontribusi = penjualan − total biaya variabel; menutup biaya tetap lalu menghasilkan laba.",
+        "Rasio marjin kontribusi + rasio biaya variabel = 100%.",
+        "Titik impas: pendapatan = total biaya, laba = 0; dapat dinyatakan dalam unit atau rupiah.",
+        "Tiga pendekatan titik impas: laba operasi, marjin kontribusi, grafik.",
+        "Tiga macam target laba: jumlah tertentu, persentase dari pendapatan, jumlah setelah pajak.",
+        "Asumsi KVL: fungsi linear, harga & biaya pasti, produksi = penjualan, bauran penjualan konstan.",
+        "Biaya tetap tinggi → DOL tinggi → laba lebih sensitif terhadap perubahan penjualan.",
+        "Variable costing: kos produk = BBL + TKL + overhead variabel. Absorption costing: ditambah overhead tetap.",
+        "Produksi > penjualan → laba absorpsi > laba variabel; produksi < penjualan → sebaliknya."
+      ],
+      "formulas": [
+        {
+          "name": "Marjin kontribusi",
+          "formula": "Pendapatan penjualan − Total biaya variabel"
+        },
+        {
+          "name": "Rasio marjin kontribusi",
+          "formula": "Marjin kontribusi ÷ Pendapatan penjualan = 1 − (V ÷ H)"
+        },
+        {
+          "name": "Laba operasi",
+          "formula": "Pendapatan − Biaya variabel − Biaya tetap"
+        },
+        {
+          "name": "Titik impas (unit)",
+          "formula": "Biaya tetap ÷ (H − V) = Biaya tetap ÷ Marjin kontribusi per unit"
+        },
+        {
+          "name": "Titik impas (rupiah)",
+          "formula": "Biaya tetap ÷ (1 − V/H) = Biaya tetap ÷ Rasio marjin kontribusi"
+        },
+        {
+          "name": "Unit untuk target laba",
+          "formula": "(Biaya tetap + Target laba) ÷ Marjin kontribusi per unit"
+        },
+        {
+          "name": "Target laba setelah pajak",
+          "formula": "Laba sebelum pajak = Laba setelah pajak ÷ (1 − tarif pajak), lalu masukkan ke rumus target laba"
+        },
+        {
+          "name": "Marjin pengaman",
+          "formula": "Penjualan dianggarkan/aktual − Penjualan titik impas; Persentase = Marjin pengaman ÷ Penjualan dianggarkan/aktual"
+        },
+        {
+          "name": "Degree of operating leverage (DOL)",
+          "formula": "Marjin kontribusi ÷ Laba operasi; % perubahan laba = DOL × % perubahan penjualan"
+        },
+        {
+          "name": "Selisih laba absorpsi dan variabel",
+          "formula": "Laba absorpsi − Laba variabel = Tarif overhead tetap per unit × (Unit diproduksi − Unit dijual)"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Analisis Biaya, Volume dan Laba (BVL)",
+          "url": "https://www.youtube.com/watch?v=JIxZfVsqkOE&t=473s"
+        },
+        {
+          "label": "YouTube: Analisis Biaya, Volume dan Laba: Penerapan pada Multiproduk",
+          "url": "https://www.youtube.com/watch?v=5neq1ir3McY&t=361s"
+        },
+        {
+          "label": "Blog/Web: Biaya Variabel dan Absorpsi dan Penggunaan Perhitungan Biaya Variabel untuk Mengevaluasi Kinerja Manajer",
+          "url": "https://www.academia.edu/12348573/Biaya_Variable_dan_Absorpsi_dan_Penggunaan_Perhitungan_Biaya_Variable_untuk_Mengevaluasi_Kinerja_Manajer"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Penganggaran",
+      "summary": [
+        "Anggaran adalah perencanaan keuangan perusahaan untuk masa datang yang sekaligus berperan sebagai alat pengendalian; ia menunjukkan rencana rinci pengalokasian sumber daya untuk periode tertentu. Manfaat anggaran: perencanaan, pengambilan keputusan, pengendalian, komunikasi dan koordinasi, serta penilaian kinerja.",
+        "Anggaran sangat terkait aspek keperilakuan karena subjeknya manusia. Pendekatan top-down (tanpa partisipasi bawahan) sering subjektif dan terlalu menyederhanakan fakta lapangan. Pendekatan bottom-up atau anggaran partisipatif juga punya keterbatasan, misalnya pseudoparticipation, yaitu partisipasi yang hanya formalitas karena keputusan akhir tetap di tangan manajer puncak. Bila kinerja hanya diukur dengan ukuran keuangan, muncul perilaku myopic: mengejar target jangka pendek lewat jalan pintas yang merugikan jangka panjang.",
+        "Master anggaran adalah rencana keuangan komprehensif yang terdiri atas anggaran operasional (fungsional) dan anggaran keuangan. Anggaran operasional disusun berurutan: anggaran penjualan, anggaran produksi, anggaran pembelian bahan baku langsung, anggaran tenaga kerja langsung, anggaran overhead, anggaran persediaan barang jadi akhir, anggaran kos produk terjual (harga pokok penjualan), serta anggaran biaya penjualan dan administratif.",
+        "Anggaran keuangan mencakup anggaran kas dan anggaran neraca. Anggaran kas sangat penting karena banyak perusahaan kolaps akibat salah memperkirakan kapan kas masuk dan keluar. Lima bagian anggaran kas: penerimaan kas (kas tersedia), pengeluaran kas, kelebihan atau kekurangan kas, pinjaman/pendanaan dan pembayaran kembali, serta saldo kas akhir. Bila kekurangan kas, perusahaan mencari pendanaan; bila berlebih, perusahaan dapat melunasi pinjaman dan menginvestasikan kas menganggur (idle cash). Anggaran neraca adalah neraca pro forma yang disusun dari neraca periode terakhir dan anggaran operasional."
+      ],
+      "keyPoints": [
+        "Anggaran = rencana keuangan masa datang + alat pengendalian.",
+        "Lima manfaat anggaran: perencanaan, pengambilan keputusan, pengendalian, komunikasi dan koordinasi, penilaian kinerja.",
+        "Top-down: subjektif, menyederhanakan fakta; bottom-up/partisipatif juga punya keterbatasan.",
+        "Pseudoparticipation = partisipasi semu/formalitas; perilaku myopic = mengejar target jangka pendek dengan mengorbankan jangka panjang.",
+        "Master anggaran = anggaran operasional + anggaran keuangan.",
+        "Urutan anggaran operasional dimulai dari anggaran penjualan, lalu produksi, bahan baku, TKL, overhead, persediaan akhir, kos produk terjual, biaya penjualan & administratif.",
+        "Lima bagian anggaran kas: penerimaan, pengeluaran, kelebihan/kekurangan, pinjaman & pembayaran kembali, saldo akhir.",
+        "Anggaran neraca = neraca pro forma dari neraca terakhir dan anggaran operasional."
+      ],
+      "formulas": [
+        {
+          "name": "Anggaran penjualan",
+          "formula": "Unit penjualan dianggarkan × Harga jual per unit"
+        },
+        {
+          "name": "Unit yang diproduksi",
+          "formula": "Ekspektasi unit penjualan + Target unit persediaan akhir − Unit persediaan awal"
+        },
+        {
+          "name": "Pembelian bahan baku",
+          "formula": "(Kebutuhan bahan untuk produksi + Target persediaan akhir bahan − Persediaan awal bahan) × Harga per unit bahan"
+        },
+        {
+          "name": "Anggaran tenaga kerja langsung",
+          "formula": "Unit diproduksi × Jam TKL per unit × Tarif upah per jam"
+        },
+        {
+          "name": "Saldo kas akhir",
+          "formula": "Saldo kas awal + Penerimaan kas − Pengeluaran kas + Pinjaman − Pembayaran kembali"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Penganggaran Modal (Capital Budgeting)",
+          "url": "https://www.youtube.com/watch?v=zCzNNG5GbWU&t=27s"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Anggaran Fleksibel",
+      "summary": [
+        "Anggaran dipakai untuk perencanaan dan pengendalian. Untuk menilai kinerja digunakan variansi, yaitu selisih antara hasil aktual dan yang dianggarkan, baik level aktivitas maupun kos. Variansi favorable (menguntungkan) bila berpengaruh meningkatkan laba operasi, dan unfavorable (tidak menguntungkan) bila menurunkan laba operasi, sehingga dapat diambil tindakan korektif.",
+        "Anggaran statis disusun pada satu level aktivitas yang direncanakan. Menilai kinerja dengan anggaran statis bisa tidak adil karena kos aktual dibandingkan dengan anggaran pada level output yang berbeda. Meski begitu, anggaran statis tetap berguna untuk menilai apakah manajer efektif mencapai atau melebihi target unit yang ditetapkan.",
+        "Anggaran fleksibel menyesuaikan tolok ukur agar mencerminkan kos yang direncanakan pada level aktivitas aktual, bahkan pada rentang aktivitas berapa pun. Ada dua tipe: sebelum fakta (before-the-fact), yaitu anggaran pada berbagai level aktivitas, dan sesudah fakta (after-the-fact), yaitu anggaran pada level aktual. Anggaran fleksibel memberi informasi tentang efisiensi, yaitu seberapa baik manajer mengendalikan kos pada level aktual: kos variabel disesuaikan dengan output, sedangkan kos tetap tetap sama.",
+        "Anggaran berbasis aktivitas disusun berdasarkan aktivitas dan pemicu kosnya, umumnya oleh perusahaan yang sudah menerapkan ABC. Anggaran statis berbasis aktivitas (misalnya aktivitas pembelian: gaji agen, perlengkapan per pesanan, depresiasi, sewa) memberi gambaran kasar, tetapi tidak apple-to-apple bila level konsumsi aktual berbeda. Anggaran fleksibel berbasis aktivitas memprediksi kos aktivitas bila pemakaian aktivitas berubah, memungkinkan manajer memecah kos menjadi value-added dan non-value-added, dan menjadi bagian dimensi proses ABM karena varians ditelusuri sampai ke pemicu kosnya."
+      ],
+      "keyPoints": [
+        "Variansi = aktual − anggaran; favorable menaikkan laba operasi, unfavorable menurunkannya.",
+        "Anggaran statis: satu level aktivitas; tidak adil untuk menilai efisiensi bila output aktual berbeda.",
+        "Anggaran statis tetap berguna untuk menilai efektivitas (pencapaian target unit).",
+        "Anggaran fleksibel sebelum fakta = berbagai level aktivitas; sesudah fakta = level aktual.",
+        "Pada anggaran fleksibel, kos variabel disesuaikan dengan output aktual, kos tetap tidak berubah.",
+        "Anggaran berbasis aktivitas didasarkan pada aktivitas dan pemicu kos; umumnya dipakai perusahaan yang menerapkan ABC.",
+        "Anggaran fleksibel berbasis aktivitas memungkinkan pemisahan kos value-added dan non-value-added serta bagian dari dimensi proses ABM."
+      ],
+      "formulas": [
+        {
+          "name": "Anggaran fleksibel",
+          "formula": "(Kos variabel per unit × Output aktual) + Kos tetap"
+        },
+        {
+          "name": "Variansi anggaran fleksibel",
+          "formula": "Kos aktual − Kos anggaran fleksibel pada output aktual"
+        },
+        {
+          "name": "Variansi anggaran statis",
+          "formula": "Hasil aktual − Anggaran statis (level yang direncanakan)"
+        },
+        {
+          "name": "Anggaran fleksibel berbasis aktivitas",
+          "formula": "Kos tetap aktivitas + (Tarif variabel per pemicu × Level pemakaian pemicu)"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Anggaran Fleksibel, Perhitungan Varian dan Laporan Kinerja",
+          "url": "https://www.youtube.com/watch?v=lxJQ0ZxYfzk&t=631s"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Kos Standar: Alat Pengendalian Manajerial",
+      "summary": [
+        "Kos standar per unit adalah kos yang seharusnya dikeluarkan untuk menghasilkan satu unit produk jadi, dan dipakai manajer operasional untuk mengendalikan kos dengan membandingkan hasil aktual terhadap standar. Kos standar dibentuk dari dua keputusan: keputusan kuantitas (berapa input seharusnya per unit output → kuantitas standar/SQ) dan keputusan harga (berapa harga seharusnya per unit input → harga standar/SP). Kos standar = SP × SQ.",
+        "Sumber informasi keputusan kuantitas: pengalaman masa lalu (hati-hati inefisiensi), studi rekayasa Departemen Litbang (sering sangat ketat), dan manajer operasional. Sumber informasi keputusan harga: manajer akuntansi (catatan masa lalu), manajer pembelian (harga bahan dari vendor), dan manajer personalia (tarif upah sesuai kualifikasi). Jenis standar: ideal standards (kondisi sempurna) dan currently attainable standards (dapat dicapai dalam kondisi efisien dengan toleransi wajar).",
+        "Variansi adalah selisih kos standar dengan kos aktual: favorable bila kos aktual lebih kecil dari standar, unfavorable bila lebih besar. Untuk bahan baku dihitung variansi harga (lebih tepat dicatat saat pembelian) dan variansi pemakaian; untuk tenaga kerja langsung dihitung variansi tarif (LRV) dan variansi efisiensi (LEV) yang dicatat bersamaan.",
+        "Overhead pabrik bersifat campuran, insidental, fluktuatif, periodik, dan signifikan, sehingga standarnya dipisah menjadi overhead variabel (SOHV) dan overhead tetap (SOHT), masing-masing dengan tarif = anggaran ÷ jam standar pada kapasitas denominator. Variansi overhead variabel dipecah menjadi variansi pengeluaran dan efisiensi; variansi overhead tetap menjadi variansi pengeluaran (anggaran) dan volume. Pada akhir periode, variansi yang tidak material ditutup ke kos produk terjual, sedangkan yang material dibagi prorata ke Sediaan Barang Dalam Proses, Sediaan Barang Jadi, dan Kos Produk Terjual."
+      ],
+      "keyPoints": [
+        "Kos standar per unit = kos yang seharusnya untuk menghasilkan satu unit; Kos standar = harga standar × kuantitas standar.",
+        "Sumber kuantitas: pengalaman masa lalu, studi rekayasa (Litbang), manajer operasional. Sumber harga: manajer akuntansi, manajer pembelian, manajer personalia.",
+        "Ideal standards = kondisi sempurna; currently attainable standards = dapat dicapai dengan kelonggaran normal.",
+        "Favorable: kos aktual < standar; unfavorable: kos aktual > standar.",
+        "Variansi harga bahan baku lebih tepat dihitung dan dicatat saat pembelian.",
+        "Variansi tarif dan efisiensi tenaga kerja langsung dicatat bersamaan.",
+        "Karakteristik overhead: campuran, insidental, fluktuatif, periodik, signifikan; standar dipisah menjadi SOHV dan SOHT.",
+        "Variansi overhead tidak material → kos produk terjual; material → prorata ke BDP, barang jadi, dan kos produk terjual."
+      ],
+      "formulas": [
+        {
+          "name": "Kos per unit",
+          "formula": "Total kos ÷ Total unit diproduksi"
+        },
+        {
+          "name": "Kos standar",
+          "formula": "Harga standar (SP) × Kuantitas standar (SQ)"
+        },
+        {
+          "name": "Variansi harga bahan baku (MPV)",
+          "formula": "(Harga aktual − Harga standar) × Kuantitas aktual (dibeli)"
+        },
+        {
+          "name": "Variansi pemakaian bahan baku (MUV)",
+          "formula": "(Kuantitas aktual dipakai − Kuantitas standar untuk output aktual) × Harga standar"
+        },
+        {
+          "name": "Variansi tarif tenaga kerja (LRV)",
+          "formula": "(Tarif aktual − Tarif standar) × Jam aktual"
+        },
+        {
+          "name": "Variansi efisiensi tenaga kerja (LEV)",
+          "formula": "(Jam aktual − Jam standar untuk output aktual) × Tarif standar"
+        },
+        {
+          "name": "Tarif standar overhead variabel/tetap",
+          "formula": "Kos overhead variabel (atau tetap) dianggarkan ÷ Jam standar pada kapasitas denominator"
+        },
+        {
+          "name": "Variansi total overhead",
+          "formula": "Kos overhead aktual − Kos overhead standar (dibebankan)"
+        },
+        {
+          "name": "Variansi overhead variabel",
+          "formula": "Pengeluaran = Overhead variabel aktual − (Jam aktual × Tarif standar); Efisiensi = (Jam aktual − Jam standar) × Tarif standar"
+        },
+        {
+          "name": "Variansi overhead tetap",
+          "formula": "Pengeluaran = Overhead tetap aktual − Overhead tetap dianggarkan; Volume = Overhead tetap dianggarkan − (Jam standar × Tarif overhead tetap)"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Perhitungan Biaya Standar Suatu Alat Pengendalian Manajerial",
+          "url": "https://www.youtube.com/watch?v=lri7KKiJG7Q"
+        },
+        {
+          "label": "YouTube: Menentukan Varian Bahan Baku, Varian Tenaga Kerja dan Varian Overhead",
+          "url": "https://www.youtube.com/watch?v=cb4Bvif7j70&t=617s"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Analisis Kos Diferensial, Kos Kualitas, Pengukuran Kinerja, dan Laporan Manajemen",
+      "summary": [
+        "Menurut jangka waktunya, keputusan dibagi menjadi jangka panjang (keputusan strategik) dan jangka pendek (keputusan rutin, taktis, dan nonrutin). Model pengambilan keputusan taktis terdiri atas enam langkah: (1) mendefinisikan masalah, (2) mengidentifikasi alternatif, (3) mengidentifikasi kos dan manfaat tiap alternatif, (4) mengumpulkan data serta menjumlahkan kos dan manfaat yang relevan, (5) mempertimbangkan faktor kualitatif, dan (6) mengambil keputusan.",
+        "Jenis keputusan taktis: membuat sendiri atau membeli (make-or-buy), meneruskan atau menghentikan (keep-or-drop), menerima atau menolak pesanan khusus (special order), menjual atau memproses lebih lanjut (sell or process further), dan menentukan bauran produk (product mix). Kuncinya adalah kos diferensial/relevan, yaitu kos dan pendapatan masa depan yang berbeda di antara alternatif; kos tertanam (sunk cost), kos bersama sebelum titik pisah, dan alokasi kos tetap yang tetap terjadi tidak relevan. Bila sumber daya terbatas, bauran produk ditentukan oleh marjin kontribusi per unit sumber daya langka.",
+        "Kualitas adalah ukuran relatif tingkat kebaikan, dengan delapan dimensi: performance, aesthetics, serviceability, features, reliability, durability, quality of conformance, dan fitness for use. Kos kualitas dikelompokkan menjadi kos pencegahan, kos penilaian, kos kegagalan internal, dan kos kegagalan eksternal. Kos kualitas yang dapat diobservasi diukur dari catatan akuntansi, sedangkan kos tersembunyi diestimasi dengan metode multiplier, metode riset pasar, dan fungsi kerugian kualitas Taguchi. Program kualitas menuju zero defect meningkatkan produktivitas karena input yang dipakai makin sedikit.",
+        "Desentralisasi adalah pelimpahan sebagian wewenang keputusan ke manajer di level bawah. Alasannya: memudahkan memperoleh dan memanfaatkan informasi lokal, memberi fokus pada manajemen pusat, melatih dan memotivasi manajer segmen, serta mendorong kompetisi sehat. Pusat pertanggungjawaban terdiri atas pusat biaya, pusat pendapatan, pusat laba, dan pusat investasi. Akuntansi pertanggungjawaban membutuhkan struktur organisasi, anggaran, penggolongan biaya, sistem akuntansi, dan sistem pelaporan biaya; informasinya dipakai sebagai dasar anggaran, penilai kinerja manajer, dan pemotivasi manajer.",
+        "Laporan untuk manajemen mengikuti lima prinsip: pertanggungjawaban, manajemen pengecualian (management by exception), keterbandingan, peringkasan, serta komentar dan interpretasi. Menurut fungsi atau tujuannya, laporan dibagi menjadi laporan perencanaan (jangka pendek korporasi/divisi, studi khusus segmen, jangka menengah dan panjang), laporan pengawasan (laporan pengendalian periode berjalan dan laporan analitis), serta laporan informasi."
+      ],
+      "keyPoints": [
+        "Keputusan jangka panjang = strategik; jangka pendek = rutin, taktis, nonrutin.",
+        "Enam langkah keputusan taktis: definisikan masalah → identifikasi alternatif → identifikasi kos & manfaat → kumpulkan data & jumlahkan yang relevan → pertimbangkan faktor kualitatif → ambil keputusan.",
+        "Jenis keputusan taktis: make-or-buy, keep-or-drop, pesanan khusus, jual atau proses lanjut, bauran produk.",
+        "Kos relevan = kos masa depan yang berbeda antaralternatif; sunk cost dan kos tetap yang tetap terjadi tidak relevan.",
+        "Delapan dimensi kualitas: performance, aesthetics, serviceability, features, reliability, durability, quality of conformance, fitness for use.",
+        "Kos kualitas: pencegahan, penilaian, kegagalan internal, kegagalan eksternal; kos tersembunyi diukur dengan multiplier, riset pasar, Taguchi.",
+        "Pusat pertanggungjawaban: pusat biaya, pusat pendapatan, pusat laba, pusat investasi.",
+        "Lima prinsip laporan: pertanggungjawaban, management by exception, keterbandingan, peringkasan, komentar dan interpretasi.",
+        "Tiga kelompok laporan: perencanaan, pengawasan (periode berjalan & analitis), informasi."
+      ],
+      "formulas": [
+        {
+          "name": "Make-or-buy",
+          "formula": "Bandingkan kos relevan membuat sendiri (kos yang dapat dihindari) dengan harga beli; pilih yang lebih rendah"
+        },
+        {
+          "name": "Pesanan khusus (kapasitas menganggur)",
+          "formula": "Tambahan laba = (Harga pesanan − Kos variabel per unit) × Unit pesanan − Kos tetap tambahan (jika ada)"
+        },
+        {
+          "name": "Keep-or-drop",
+          "formula": "Penurunan laba jika dihentikan = Marjin kontribusi segmen − Kos tetap yang dapat dihindari"
+        },
+        {
+          "name": "Jual atau proses lanjut",
+          "formula": "Tambahan laba = (Harga setelah diproses − Harga di titik pisah − Kos proses tambahan) × Unit; kos bersama tidak relevan"
+        },
+        {
+          "name": "Bauran produk dengan kendala",
+          "formula": "Marjin kontribusi per unit sumber daya langka = Marjin kontribusi per unit ÷ Kebutuhan sumber daya per unit"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Analisis Biaya Diferensial",
+          "url": "https://www.youtube.com/watch?v=wgtLuC74xd0"
+        },
+        {
+          "label": "YouTube: Laporan Biaya Kualitas",
+          "url": "https://www.youtube.com/watch?v=GHQnS0yB7yI"
+        },
+        {
+          "label": "YouTube: Akuntansi Pertanggungjawaban",
+          "url": "https://www.youtube.com/watch?v=lJTy6CQ0GtQ"
+        },
+        {
+          "label": "YouTube: Pengukuran Kinerja",
+          "url": "https://www.youtube.com/watch?v=OF9Tlq_cHfA"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "am-001",
+      "session": 1,
+      "question": "Secara harfiah, istilah accounting atau to account yang menjadi asal kata akuntansi berarti ...",
+      "options": [
+        "menghitung",
+        "mencatat transaksi secara berpasangan (debit dan kredit)",
+        "melaporkan kinerja kepada pemilik modal",
+        "memeriksa kewajaran catatan keuangan"
+      ],
+      "answer": 0,
+      "hint": "Ingat ilustrasi masyarakat primitif yang sudah 'berakuntansi' dengan kapak batu dan kulit binatang miliknya.",
+      "explanation": "Materi menyebut to account secara harfiah berarti menghitung, sehingga akuntansi dianggap sudah ada sejak manusia bisa menghitung, misalnya menghitung kapak batu atau melakukan barter. Pencatatan berpasangan, pelaporan kepada pemilik, dan pemeriksaan (audit) adalah praktik akuntansi modern, bukan arti harfiah katanya."
+    },
+    {
+      "id": "am-002",
+      "session": 1,
+      "question": "Akuntansi manajemen mulai dikembangkan pada era Revolusi Industri (abad XVIII–XIX) karena saat itu perusahaan-perusahaan ...",
+      "options": [
+        "beralih dari transaksi barter ke transaksi menggunakan uang",
+        "mulai menggunakan sistem ERP dan komputer untuk mengolah data",
+        "berintegrasi secara vertikal maupun horizontal sehingga perencanaan, pengendalian, pengambilan keputusan, dan penilaian kinerja menjadi makin kompleks",
+        "diwajibkan pemerintah menerbitkan laporan keuangan yang diaudit untuk publik"
+      ],
+      "answer": 2,
+      "hint": "Pikirkan apa yang terjadi pada industri tekstil, kereta api, dan baja pada masa itu, dan masalah apa yang kemudian dihadapi manajemennya.",
+      "explanation": "Integrasi vertikal dan horizontal (industri tekstil, kereta api, baja, serta Sears-Roebuck dan Woolworth) membuat masalah manajemen makin kompleks, sehingga dikembangkan ukuran biaya, laba bruto, perputaran persediaan, dan alokasi overhead berbasis jam tenaga kerja. Kewajiban audit publik berkaitan dengan akuntansi keuangan, ERP adalah perkembangan modern, dan barter adalah tahap sejarah yang jauh lebih awal."
+    },
+    {
+      "id": "am-003",
+      "session": 1,
+      "question": "Manakah yang merupakan salah satu tujuan utama sistem informasi akuntansi manajemen (SIAM)?",
+      "options": [
+        "Menyediakan dasar perhitungan pajak penghasilan badan",
+        "Menyediakan informasi untuk evaluasi dan pengukuran kinerja serta untuk pengambilan keputusan",
+        "Memberikan opini atas kewajaran laporan keuangan perusahaan",
+        "Menyajikan laporan keuangan sesuai standar akuntansi bagi investor dan kreditur"
+      ],
+      "answer": 1,
+      "hint": "SIAM melayani kebutuhan manajemen (pihak internal), bukan pihak eksternal seperti investor, kantor pajak, atau auditor.",
+      "explanation": "Tiga tujuan SIAM adalah menyediakan informasi untuk menghitung kos produk/jasa/objek kos, untuk proses manajemen (perencanaan, pengendalian, perbaikan berkesinambungan), dan untuk evaluasi kinerja serta pengambilan keputusan. Laporan keuangan untuk investor adalah ranah akuntansi keuangan, perhitungan pajak adalah akuntansi perpajakan, dan opini kewajaran adalah tugas auditor."
+    },
+    {
+      "id": "am-004",
+      "session": 1,
+      "question": "Proses manajemen dalam suatu organisasi meliputi perencanaan, pengendalian, pengambilan keputusan, pengukuran dan evaluasi kinerja, serta ...",
+      "options": [
+        "penyusunan surat pemberitahuan pajak tahunan",
+        "perbaikan berkesinambungan (continuous improvement)",
+        "pengauditan laporan keuangan oleh pihak independen",
+        "konsolidasi laporan keuangan anak perusahaan"
+      ],
+      "answer": 1,
+      "hint": "Komponen yang hilang adalah aktivitas yang membuat organisasi terus menjadi lebih baik dari waktu ke waktu.",
+      "explanation": "Materi mendefinisikan proses manajemen sebagai perencanaan, pengendalian, pengambilan keputusan, pengukuran dan evaluasi kinerja, serta perbaikan berkesinambungan; akuntansi manajemen membantu seluruh proses ini. Audit independen, konsolidasi, dan pelaporan pajak adalah kegiatan pelaporan eksternal, bukan bagian dari proses manajemen."
+    },
+    {
+      "id": "am-005",
+      "session": 1,
+      "question": "Dilihat dari pengguna laporannya, perbedaan akuntansi manajemen dan akuntansi keuangan adalah ...",
+      "options": [
+        "akuntansi manajemen terutama digunakan pemerintah, sedangkan akuntansi keuangan terutama digunakan karyawan",
+        "keduanya sama-sama hanya digunakan oleh pihak eksternal perusahaan",
+        "akuntansi manajemen terutama digunakan pihak eksternal, sedangkan akuntansi keuangan terutama digunakan manajer",
+        "akuntansi manajemen terutama digunakan pihak internal (manajer), sedangkan akuntansi keuangan terutama digunakan pihak eksternal seperti investor dan kreditur"
+      ],
+      "answer": 3,
+      "hint": "Tanyakan: siapa yang membuat keputusan perencanaan dan pengendalian sehari-hari di dalam perusahaan?",
+      "explanation": "Akuntansi manajemen menyediakan informasi bagi manajer untuk perencanaan, pengendalian, dan pengambilan keputusan, sehingga penggunanya internal. Akuntansi keuangan menghasilkan laporan untuk pihak luar seperti investor dan kreditur. Pilihan yang membalik atau menyamakan keduanya keliru."
+    },
+    {
+      "id": "am-006",
+      "session": 1,
+      "question": "Pernyataan yang tepat mengenai perbedaan akuntansi manajemen dan akuntansi keuangan adalah ...",
+      "options": [
+        "Akuntansi manajemen dan akuntansi keuangan sama sekali tidak menggunakan informasi operasi yang sama",
+        "Akuntansi manajemen wajib mengikuti standar akuntansi keuangan dan hanya disusun setahun sekali",
+        "Akuntansi keuangan berorientasi ke masa depan dan bentuk laporannya bebas sesuai kebutuhan manajer",
+        "Akuntansi manajemen lebih berorientasi ke masa depan dan tidak wajib diaudit, sedangkan akuntansi keuangan bersifat historis dan diaudit"
+      ],
+      "answer": 3,
+      "hint": "Bandingkan dari sisi dimensi waktu dan pengauditan: laporan mana yang dipakai untuk merencanakan, dan laporan mana yang harus diperiksa auditor?",
+      "explanation": "Akuntansi manajemen dipakai untuk perencanaan dan keputusan sehingga berorientasi ke masa depan, bentuknya bebas, dan tidak wajib diaudit; akuntansi keuangan melaporkan kejadian historis sesuai standar dan diaudit. Akuntansi manajemen tidak terikat standar dan dapat disusun kapan saja, dan materi justru menyebut keduanya menggunakan informasi operasi yang sama."
+    },
+    {
+      "id": "am-007",
+      "session": 1,
+      "question": "Dina, akuntan manajemen di sebuah pabrik, menyiapkan analisis kos untuk membantu manajer produksi menentukan jadwal produksi. Dalam struktur organisasi, posisi Dina adalah ...",
+      "options": [
+        "posisi eksekutif, karena mengendalikan seluruh manajer di pabrik",
+        "posisi staf, karena mendukung tugas lini dan tidak bertanggung jawab langsung atas tujuan dasar organisasi",
+        "posisi lini, karena ikut menentukan keputusan jadwal produksi",
+        "posisi lini, karena bertanggung jawab langsung atas tujuan dasar organisasi"
+      ],
+      "answer": 1,
+      "hint": "Bedakan pihak yang melaksanakan tujuan dasar organisasi (misalnya memproduksi barang) dengan pihak yang membantunya.",
+      "explanation": "Akuntan manajemen berada pada posisi staf (staff position): mendukung orang lini seperti manajer produksi dan tidak bertanggung jawab langsung atas tujuan dasar organisasi. Manajer produksi-lah yang berada di posisi lini; memberi analisis tidak membuat akuntan menjadi pengambil keputusan lini atau eksekutif."
+    },
+    {
+      "id": "am-008",
+      "session": 1,
+      "question": "Seorang akuntan manajemen memberikan data kos produk dan rencana harga perusahaannya kepada kenalan yang bekerja di perusahaan pesaing. Standar kode etik IMA yang paling jelas dilanggar adalah ...",
+      "options": [
+        "Kompetensi (competence)",
+        "Kerahasiaan (confidentiality)",
+        "Kredibilitas (credibility)",
+        "Tepat janji (promise keeping)"
+      ],
+      "answer": 1,
+      "hint": "Fokus pada jenis informasi yang dibocorkan dan kepada siapa informasi itu diberikan.",
+      "explanation": "Standar kerahasiaan mewajibkan akuntan manajemen menjaga informasi perusahaan dan tidak menggunakannya atau membukanya kepada pihak yang tidak berhak, apalagi pesaing. Kompetensi berkaitan dengan keahlian, kredibilitas dengan penyajian informasi yang wajar dan objektif, sedangkan tepat janji adalah nilai perilaku etis umum, bukan standar IMA yang paling relevan untuk kasus pembocoran data."
+    },
+    {
+      "id": "am-009",
+      "session": 1,
+      "question": "Empat standar dalam kode etik profesi akuntan manajemen yang dikeluarkan Institute of Management Accountants (IMA) adalah ...",
+      "options": [
+        "Kompetensi, kerahasiaan, integritas, dan kredibilitas",
+        "Kejujuran, kesetiaan, keadilan, dan akuntabilitas",
+        "Independensi, objektivitas, kerahasiaan, dan kompetensi",
+        "Relevansi, keandalan, keterbandingan, dan konsistensi"
+      ],
+      "answer": 0,
+      "hint": "Bedakan standar kode etik IMA dari daftar nilai perilaku etis umum, prinsip auditor, dan karakteristik kualitatif laporan keuangan.",
+      "explanation": "Kode etik IMA bagi akuntan manajemen terdiri atas Competence, Confidentiality, Integrity, dan Credibility. Kejujuran, kesetiaan, keadilan, dan akuntabilitas termasuk daftar perilaku etis umum; independensi-objektivitas lebih khas standar auditor; relevansi-keandalan adalah karakteristik kualitatif informasi akuntansi."
+    },
+    {
+      "id": "am-010",
+      "session": 1,
+      "question": "Dalam tema orientasi pada pelanggan, nilai bagi pelanggan (customer value) didefinisikan sebagai ...",
+      "options": [
+        "selisih antara apa yang diterima pelanggan (produk total) dengan apa yang diserahkan pelanggan (pengorbanan pelanggan)",
+        "jumlah pelanggan yang melakukan pembelian ulang dalam satu periode",
+        "selisih antara harga jual produk dengan kos produksinya",
+        "laba yang diperoleh perusahaan dari setiap pelanggan"
+      ],
+      "answer": 0,
+      "hint": "Lihat dari sudut pandang pelanggan, bukan dari sudut pandang laba perusahaan.",
+      "explanation": "Materi mendefinisikan nilai bagi pelanggan sebagai selisih antara yang pelanggan terima (produk total) dan yang pelanggan serahkan (pengorbanan pelanggan); ABM berusaha meningkatkan nilai ini dengan mengelola aktivitas. Harga jual dikurangi kos dan laba per pelanggan adalah ukuran dari sisi perusahaan, sedangkan pembelian ulang adalah ukuran loyalitas."
+    },
+    {
+      "id": "am-011",
+      "session": 1,
+      "question": "Filosofi manajemen kualitas total (Total Quality Management) mendorong perusahaan untuk ...",
+      "options": [
+        "menciptakan lingkungan yang memungkinkan pekerja menghasilkan produk sempurna (zero defect), menggantikan sikap 'kualitas yang dapat diterima'",
+        "menerima tingkat cacat tertentu selama kos produksi tetap rendah",
+        "menyerahkan seluruh tanggung jawab kualitas kepada pemasok bahan baku",
+        "memeriksa kualitas hanya pada produk akhir sebelum dikirim ke pelanggan"
+      ],
+      "answer": 0,
+      "hint": "TQM menekankan perbaikan berkelanjutan menuju kesempurnaan manufaktur, bukan sekadar 'cukup baik'.",
+      "explanation": "Menurut materi, TQM berusaha menciptakan lingkungan kerja yang memungkinkan pekerja menghasilkan produk sempurna (zero defect) dan menggantikan sikap lama 'kualitas yang dapat diterima'. Menoleransi cacat justru sikap lama yang ditinggalkan, sedangkan inspeksi akhir saja atau menyerahkan kualitas ke pemasok tidak mencerminkan perbaikan berkelanjutan di seluruh proses."
+    },
+    {
+      "id": "am-012",
+      "session": 2,
+      "question": "Dalam akuntansi manajemen, kos (cost) didefinisikan sebagai ...",
+      "options": [
+        "nilai kas atau setara kas yang dikorbankan untuk memperoleh barang atau jasa yang diharapkan memberi manfaat bagi organisasi di masa datang",
+        "jumlah kas yang diterima dari penjualan barang atau jasa",
+        "aset yang dikorbankan tanpa menghasilkan manfaat apa pun",
+        "kos yang telah habis dikonsumsi dalam rangka memperoleh pendapatan periode berjalan"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan kata kunci 'diharapkan memberi manfaat di masa datang'. Bedakan dengan biaya (expense) dan rugi (loss).",
+      "explanation": "Kos adalah pengorbanan kas atau setara kas untuk memperoleh barang/jasa yang diharapkan bermanfaat di masa datang, sehingga selama belum dikonsumsi tampil di neraca sebagai aset. Kos yang sudah dikonsumsi untuk memperoleh pendapatan adalah biaya (expense), pengorbanan tanpa manfaat adalah rugi (loss), dan kas dari penjualan adalah pendapatan."
+    },
+    {
+      "id": "am-013",
+      "session": 2,
+      "question": "Persediaan bahan habis pakai milik perusahaan rusak karena terendam banjir sehingga sama sekali tidak dapat digunakan. Nilai bahan tersebut diklasifikasikan sebagai ...",
+      "options": [
+        "kos (cost) yang tetap dilaporkan sebagai persediaan di neraca",
+        "rugi (loss) yang dilaporkan di laporan laba rugi bagian nonoperasional",
+        "kos produk yang dibebankan ke harga pokok penjualan",
+        "biaya (expense) yang dilaporkan di laporan laba rugi bagian operasional"
+      ],
+      "answer": 1,
+      "hint": "Tanyakan: apakah bahan itu masih memberi manfaat, atau dipakai untuk menghasilkan pendapatan?",
+      "explanation": "Aset yang dikorbankan tanpa menghasilkan manfaat apa pun tidak dapat digolongkan sebagai kos maupun biaya; ia langsung menjadi rugi (loss) dan dilaporkan di bagian nonoperasional laporan laba rugi. Biaya operasional adalah kos yang dikonsumsi untuk memperoleh pendapatan, sedangkan persediaan di neraca hanya untuk aset yang masih bermanfaat."
+    },
+    {
+      "id": "am-014",
+      "session": 2,
+      "question": "Biaya sewa pabrik Rp60.000.000 per bulan. Jika produksi naik dari 10.000 unit menjadi 15.000 unit (masih dalam rentang relevan), maka ...",
+      "options": [
+        "total biaya sewa tetap, sedangkan biaya sewa per unit naik menjadi Rp9.000",
+        "total biaya sewa naik menjadi Rp90.000.000, sedangkan biaya sewa per unit tetap Rp6.000",
+        "total biaya sewa tetap Rp60.000.000, sedangkan biaya sewa per unit turun dari Rp6.000 menjadi Rp4.000",
+        "total maupun per unit biaya sewa sama-sama tidak berubah"
+      ],
+      "answer": 2,
+      "hint": "Sewa termasuk kos tetap. Pikirkan perilaku totalnya dan apa yang terjadi bila total yang sama dibagi ke unit yang lebih banyak.",
+      "explanation": "Kos tetap jumlah totalnya tidak berubah walaupun aktivitas naik, sehingga tetap Rp60.000.000. Per unitnya justru turun karena dibagi ke lebih banyak unit: Rp60.000.000 ÷ 10.000 = Rp6.000 dan Rp60.000.000 ÷ 15.000 = Rp4.000. Total yang naik sebanding volume dengan per unit konstan adalah ciri kos variabel."
+    },
+    {
+      "id": "am-015",
+      "session": 2,
+      "question": "Tagihan listrik pabrik terdiri atas biaya beban (abonemen) Rp2.000.000 per bulan ditambah Rp1.500 untuk setiap kWh yang dipakai. Berdasarkan perilakunya, biaya listrik ini termasuk ...",
+      "options": [
+        "kos tetap bertahap",
+        "kos tetap murni",
+        "kos variabel murni",
+        "kos campuran (mixed cost)"
+      ],
+      "answer": 3,
+      "hint": "Pisahkan dua komponen tagihan: mana yang tidak terpengaruh pemakaian, dan mana yang naik setiap kWh bertambah?",
+      "explanation": "Biaya ini memiliki unsur tetap (abonemen Rp2.000.000) dan unsur variabel (Rp1.500 per kWh), sehingga perilakunya mencerminkan kedua karakteristik, yaitu kos campuran. Kos variabel murni tidak punya unsur tetap, kos tetap murni tidak berubah sama sekali, dan kos tetap bertahap melonjak pada rentang aktivitas tertentu, bukan naik per kWh."
+    },
+    {
+      "id": "am-016",
+      "session": 2,
+      "question": "Kos yang jumlahnya tetap pada rentang aktivitas yang relatif lebar, kemudian melonjak ke tingkat yang lebih tinggi ketika aktivitas melampaui rentang tersebut, disebut ...",
+      "options": [
+        "kos variabel bertahap",
+        "kos variabel murni",
+        "kos campuran",
+        "kos tetap bertahap"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan lebar 'anak tangga'-nya: lebar atau sempit?",
+      "explanation": "Kos tetap bertahap konstan pada rentang aktivitas yang lebar lalu naik ke level baru, misalnya gaji tambahan supervisor saat kapasitas terlampaui. Kos variabel bertahap juga berbentuk tangga tetapi langkahnya sempit sehingga mendekati perilaku variabel. Kos campuran adalah gabungan unsur tetap dan variabel yang naik terus per unit aktivitas, bukan berbentuk tangga."
+    },
+    {
+      "id": "am-017",
+      "session": 2,
+      "question": "Klasifikasi kos menjadi kos langsung dan kos tidak langsung didasarkan pada ...",
+      "options": [
+        "hubungan kos dengan objek kos, yaitu mudah tidaknya kos ditelusuri ke objek kosnya",
+        "ada tidaknya pengaruh atau intervensi manajemen atas kos",
+        "waktu atau periode pembebanan kos dalam laporan keuangan",
+        "reaksi kos terhadap perubahan volume kegiatan bisnis"
+      ],
+      "answer": 0,
+      "hint": "Kata 'langsung' merujuk pada keterlacakan kos ke sesuatu yang ingin dihitung kosnya.",
+      "explanation": "Materi menyebut klasifikasi menurut hubungan dengan objek kos berkaitan dengan mudah tidaknya kos ditelusuri ke objek kosnya, menghasilkan kos langsung dan tidak langsung. Reaksi terhadap volume menghasilkan kos tetap/variabel, intervensi manajemen menghasilkan kos terkendali/tak terkendali, dan waktu pembebanan menghasilkan kos produk/kos periode."
+    },
+    {
+      "id": "am-018",
+      "session": 2,
+      "question": "Metode pertimbangan manajemen untuk memisahkan kos campuran umumnya digunakan ketika ...",
+      "options": [
+        "perusahaan menginginkan hasil pemisahan yang paling akurat secara statistik",
+        "data historis tersedia dalam jumlah sangat banyak dan akurat",
+        "kos campuran dipengaruhi oleh lebih dari satu variabel aktivitas",
+        "proporsi kos campuran relatif kecil dibanding total kos sehingga metode formal tidak sepadan dengan manfaatnya"
+      ],
+      "answer": 3,
+      "hint": "Pikirkan pertimbangan biaya-manfaat: kapan hitungan matematis yang rumit justru tidak sepadan?",
+      "explanation": "Menurut materi, pertimbangan manajemen dipakai bila kos campuran proporsinya rendah dibanding total kos; memakai metode matematis formal malah bisa menimbulkan masalah lebih besar dan usaha yang tidak sepadan dengan manfaatnya. Banyak variabel aktivitas lebih cocok dengan regresi berganda, sedangkan keakuratan statistik dengan data lengkap lebih cocok dengan kuadrat terkecil."
+    },
+    {
+      "id": "am-019",
+      "session": 2,
+      "question": "Data jam mesin dan biaya pemeliharaan PT Rajut Nusantara: Januari 110 jam = Rp1.950.000; Februari 140 jam = Rp2.300.000; Maret 175 jam = Rp2.650.000; April 200 jam = Rp2.900.000; Mei 230 jam = Rp3.200.000; Juni 260 jam = Rp3.600.000. Dengan metode titik tertinggi–terendah, tarif biaya variabel per jam mesin adalah ...",
+      "options": [
+        "Rp11.000",
+        "Rp17.727",
+        "Rp14.888",
+        "Rp13.846"
+      ],
+      "answer": 0,
+      "hint": "Gunakan selisih biaya dibagi selisih jam mesin antara bulan dengan aktivitas tertinggi dan aktivitas terendah.",
+      "explanation": "Titik tertinggi: Juni 260 jam (Rp3.600.000); titik terendah: Januari 110 jam (Rp1.950.000). b = (Rp3.600.000 − Rp1.950.000) ÷ (260 − 110) = Rp1.650.000 ÷ 150 = Rp11.000 per jam. Membagi total biaya satu bulan dengan jamnya (misalnya Rp13.846) atau memakai rata-rata semua data keliru karena masih mencampur unsur biaya tetap."
+    },
+    {
+      "id": "am-020",
+      "session": 2,
+      "question": "Berdasarkan data PT Rajut Nusantara (Januari 110 jam = Rp1.950.000; Februari 140 jam = Rp2.300.000; Maret 175 jam = Rp2.650.000; April 200 jam = Rp2.900.000; Mei 230 jam = Rp3.200.000; Juni 260 jam = Rp3.600.000) dan metode titik tertinggi–terendah, estimasi biaya pemeliharaan jika jam mesin bulan depan 220 jam adalah ...",
+      "options": [
+        "Rp2.420.000",
+        "Rp4.810.000",
+        "Rp3.046.154",
+        "Rp3.160.000"
+      ],
+      "answer": 3,
+      "hint": "Susun dulu persamaan Y = a + bX: cari b dari titik aktivitas tertinggi dan terendah, lalu cari a, baru masukkan X.",
+      "explanation": "b = (Rp3.600.000 − Rp1.950.000) ÷ (260 − 110) = Rp11.000; a = Rp3.600.000 − (Rp11.000 × 260) = Rp740.000. Estimasi = Rp740.000 + (Rp11.000 × 220) = Rp3.160.000. Jawaban Rp2.420.000 lupa menambahkan biaya tetap, sedangkan Rp4.810.000 salah memasangkan biaya titik tertinggi dengan jam titik terendah saat mencari a."
+    },
+    {
+      "id": "am-021",
+      "session": 2,
+      "question": "Data jam inspeksi (X) dan biaya inspeksi (Y) empat bulan: 10 jam = Rp250.000; 20 jam = Rp300.000; 30 jam = Rp370.000; 40 jam = Rp420.000. Dengan metode kuadrat terkecil (least square), persamaan total kosnya adalah ...",
+      "options": [
+        "Y = Rp335.000 + Rp5.800X",
+        "Y = Rp190.000 + Rp13.400X",
+        "Y = Rp193.333 + Rp5.667X",
+        "Y = Rp190.000 + Rp5.800X"
+      ],
+      "answer": 3,
+      "hint": "Hitung n, ΣX, ΣY, ΣXY, dan ΣX², lalu gunakan b = (nΣXY − ΣXΣY) ÷ (nΣX² − (ΣX)²) dan a = (ΣY − bΣX) ÷ n.",
+      "explanation": "n = 4; ΣX = 100; ΣY = 1.340.000; ΣXY = 36.400.000; ΣX² = 3.000. b = (4 × 36.400.000 − 100 × 1.340.000) ÷ (4 × 3.000 − 100²) = 11.600.000 ÷ 2.000 = 5.800; a = (1.340.000 − 5.800 × 100) ÷ 4 = 190.000. Persamaan Y = Rp190.000 + Rp5.800X; pilihan dengan b ≈ 5.667 adalah hasil metode titik tertinggi–terendah, bukan kuadrat terkecil."
+    },
+    {
+      "id": "am-022",
+      "session": 2,
+      "question": "PT Busana Prima merencanakan produksi 50.000 kemeja. Setiap kemeja butuh 3 meter kain @ Rp15.000 dan upah tenaga kerja langsung Rp4.000. Overhead produksi Rp600.000.000 (30% variabel), biaya pemasaran Rp500.000.000 (40% variabel), dan biaya administrasi Rp300.000.000 (seluruhnya tetap). Total biaya variabel yang dianggarkan adalah ...",
+      "options": [
+        "Rp2.450.000.000",
+        "Rp2.830.000.000",
+        "Rp3.850.000.000",
+        "Rp2.630.000.000"
+      ],
+      "answer": 1,
+      "hint": "Kumpulkan semua unsur yang berubah mengikuti jumlah kemeja, termasuk porsi variabel overhead dan porsi variabel pemasaran.",
+      "explanation": "Kain = 50.000 × 3 × Rp15.000 = Rp2.250.000.000; TKL = 50.000 × Rp4.000 = Rp200.000.000; overhead variabel = 30% × Rp600.000.000 = Rp180.000.000; pemasaran variabel = 40% × Rp500.000.000 = Rp200.000.000. Totalnya Rp2.830.000.000. Pilihan lain lupa memasukkan porsi variabel overhead/pemasaran, atau malah menjumlahkan seluruh biaya termasuk yang tetap."
+    },
+    {
+      "id": "am-023",
+      "session": 2,
+      "question": "PT Busana Prima merencanakan produksi 50.000 kemeja. Setiap kemeja butuh 3 meter kain @ Rp15.000 dan upah tenaga kerja langsung Rp4.000. Overhead produksi Rp600.000.000 (30% variabel), biaya pemasaran Rp500.000.000 (40% variabel), dan biaya administrasi Rp300.000.000 (seluruhnya tetap). Total biaya tetap yang dianggarkan adalah ...",
+      "options": [
+        "Rp680.000.000",
+        "Rp720.000.000",
+        "Rp1.020.000.000",
+        "Rp1.400.000.000"
+      ],
+      "answer": 2,
+      "hint": "Biaya tetap = porsi tetap overhead + porsi tetap pemasaran + seluruh biaya administrasi. Hati-hati: persentase yang disebut adalah porsi variabel.",
+      "explanation": "Overhead tetap = 70% × Rp600.000.000 = Rp420.000.000; pemasaran tetap = 60% × Rp500.000.000 = Rp300.000.000; administrasi = Rp300.000.000. Total = Rp1.020.000.000. Jawaban Rp680.000.000 keliru karena memakai persentase variabel sebagai porsi tetap, sedangkan Rp720.000.000 lupa memasukkan biaya administrasi."
+    },
+    {
+      "id": "am-024",
+      "session": 3,
+      "question": "Pada tahap kedua prosedur penetapan kos konvensional, kos yang tertampung di pusat-pusat kos produksi dibebankan ke produk menggunakan dasar alokasi yang bersifat ...",
+      "options": [
+        "batch-level, misalnya jumlah setup mesin",
+        "unit-level, misalnya jam tenaga kerja langsung atau jam mesin",
+        "facility-level, misalnya luas lantai pabrik",
+        "product-level, misalnya jumlah perubahan desain produk"
+      ],
+      "answer": 1,
+      "hint": "Ingat kelemahan utama sistem konvensional yang ingin diperbaiki oleh ABC.",
+      "explanation": "Sistem konvensional memakai dasar alokasi seragam yang bersifat unit-level, seperti unit diproduksi, jam tenaga kerja langsung, jam mesin, kos tenaga kerja langsung, atau kos bahan baku langsung. Pemicu aras batch, produk, dan fasilitas justru diperkenalkan dalam ABC untuk mengatasi distorsi akibat dasar unit-level tersebut."
+    },
+    {
+      "id": "am-025",
+      "session": 3,
+      "question": "Distorsi yang terjadi karena pembebanan kos ke produk pada tahap kedua menggunakan dasar alokasi yang tidak sepenuhnya proporsional dengan kuantitas aktual sumber daya yang dikonsumsi disebut ...",
+      "options": [
+        "distorsi harga",
+        "distorsi kuantitas",
+        "distorsi bauran produk",
+        "distorsi volume penjualan"
+      ],
+      "answer": 1,
+      "hint": "Materi menyebut dua jenis distorsi pada prosedur dua tahap; satu terjadi di tahap pertama, satu di tahap kedua.",
+      "explanation": "Distorsi kuantitas muncul di tahap kedua karena dasar alokasi tidak proporsional dengan kuantitas sumber daya yang benar-benar dikonsumsi produk. Distorsi harga terjadi di tahap pertama, saat pembebanan sumber daya ke pusat kos tidak dapat menyerap secara akurat konsumsi sumber daya penunjang. Distorsi volume penjualan dan bauran produk tidak dibahas sebagai jenis distorsi prosedur dua tahap."
+    },
+    {
+      "id": "am-026",
+      "session": 3,
+      "question": "Hasil pembebanan tahap pertama dalam sistem penetapan kos konvensional (kos tidak langsung dibebankan ke pusat-pusat kos produksi) digunakan untuk ...",
+      "options": [
+        "menentukan harga jual setiap pesanan khusus yang diterima perusahaan",
+        "menyusun anggaran kas dan anggaran neraca perusahaan",
+        "mengevaluasi kinerja manajer pusat kos dan membebankan kos ke produk untuk penetapan kos sediaan guna pelaporan eksternal",
+        "menghitung titik impas setiap lini produk"
+      ],
+      "answer": 2,
+      "hint": "Pusat kos dipimpin seorang manajer, dan pada akhirnya kos harus masuk ke nilai persediaan di laporan keuangan.",
+      "explanation": "Materi menyebut dua tujuan hasil tahap pertama: (1) mengevaluasi kinerja manajer pusat kos dan (2) dibebankan ke produk untuk menetapkan kos sediaan bagi pelaporan eksternal. Penetapan harga pesanan khusus, titik impas, dan anggaran kas adalah penggunaan informasi kos yang lain, bukan tujuan tahap pertama."
+    },
+    {
+      "id": "am-027",
+      "session": 3,
+      "question": "Dalam activity-based costing, kos untuk menyiapkan (setup) mesin setiap kali sekelompok produk akan diproduksi tergolong kos aktivitas ...",
+      "options": [
+        "aras unit (unit level activity)",
+        "aras fasilitas (facility sustaining level activity)",
+        "aras batch (batch level activity)",
+        "aras produk (product level activity)"
+      ],
+      "answer": 2,
+      "hint": "Setup dilakukan sekali untuk sekelompok produk, berapa pun jumlah unit dalam kelompok itu.",
+      "explanation": "Setup terjadi setiap kali satu batch diproses, sehingga jumlahnya bergantung pada banyaknya batch, bukan banyaknya unit; karena itu tergolong aras batch. Aras unit terjadi untuk setiap unit (misalnya jam mesin), aras produk menopang satu jenis produk (misalnya desain), dan aras fasilitas menopang pabrik secara umum."
+    },
+    {
+      "id": "am-028",
+      "session": 3,
+      "question": "Aktivitas merancang ulang desain dan membuat spesifikasi teknis untuk satu jenis produk tertentu, tanpa memandang berapa unit atau batch produk itu diproduksi, tergolong aktivitas ...",
+      "options": [
+        "aras batch (batch level activity)",
+        "aras fasilitas (facility sustaining level activity)",
+        "aras unit (unit level activity)",
+        "aras produk (product level activity)"
+      ],
+      "answer": 3,
+      "hint": "Aktivitas ini dilakukan demi keberadaan satu jenis produk, bukan per unit dan bukan per kelompok produksi.",
+      "explanation": "Aktivitas yang dilakukan untuk mendukung satu jenis produk tertentu, seperti desain dan spesifikasi teknis, tergolong aras produk; kosnya tidak berubah karena jumlah unit atau batch. Aras unit berubah per unit, aras batch per kelompok produksi, dan aras fasilitas menopang seluruh pabrik tanpa terkait produk tertentu."
+    },
+    {
+      "id": "am-029",
+      "session": 3,
+      "question": "ABC akan tepat diterapkan pada perusahaan yang memiliki karakteristik ...",
+      "options": [
+        "overhead pabrik yang sangat kecil dibanding kos bahan baku langsung",
+        "seluruh overhead berubah sebanding dengan jumlah unit yang diproduksi",
+        "hanya memproduksi satu jenis produk dengan proses yang seragam",
+        "porsi overhead non-unit yang besar dan keragaman produk (product diversity) yang mengonsumsi sumber daya dalam proporsi berbeda"
+      ],
+      "answer": 3,
+      "hint": "ABC unggul ketika dasar alokasi unit-level menghasilkan kos yang menyimpang. Kapan penyimpangan itu besar?",
+      "explanation": "Materi menyebut dua syarat: porsi non-unit overhead cost yang besar dan diversitas produk, yaitu produk-produk mengonsumsi sumber daya dengan proporsi berbeda. Jika produk hanya satu jenis, overhead kecil, atau overhead seluruhnya unit-level, sistem konvensional sudah cukup akurat sehingga manfaat ABC kecil."
+    },
+    {
+      "id": "am-030",
+      "session": 3,
+      "question": "Perbedaan activity-based management (ABM) dengan activity-based costing (ABC) yang tepat adalah ...",
+      "options": [
+        "ABM menekankan pengendalian kos, bukan pengendalian penyebab timbulnya kos",
+        "ABM merupakan sistem yang lebih komprehensif dan menekankan pertanggungjawaban terhadap aktivitas, sedangkan ABC berfokus pada penetapan kos ke objek kos",
+        "ABM hanya digunakan untuk pelaporan eksternal, sedangkan ABC untuk pengendalian internal",
+        "ABM membebankan overhead dengan dasar unit-level, sedangkan ABC dengan dasar aktivitas"
+      ],
+      "answer": 1,
+      "hint": "Ingat filosofi ABM: kos hanyalah akibat dari dilakukannya aktivitas.",
+      "explanation": "ABM adalah proses manajemen terintegrasi yang lebih komprehensif daripada ABC; ia menekankan pertanggungjawaban terhadap aktivitas dan mengalihkan fokus dari pengendalian kos ke pengendalian penyebab timbulnya kos. ABC adalah alat penetapan kos produk berbasis aktivitas. Pilihan yang menyebut ABM memakai dasar unit-level atau hanya mengendalikan kos bertentangan dengan filosofi tersebut."
+    },
+    {
+      "id": "am-031",
+      "session": 3,
+      "question": "Aktivitas yang tidak diperlukan baik oleh konsumen maupun oleh organisasi, misalnya memindahkan bahan bolak-balik antargudang dan menunggu mesin yang rusak, tergolong ...",
+      "options": [
+        "aktivitas penambah nilai bisnis (business value added activities/BVAA)",
+        "aktivitas tidak penambah nilai (non-value added activities/NVAA)",
+        "aktivitas penambah nilai real (real value added activities/RVAA)",
+        "aktivitas aras fasilitas (facility sustaining activities)"
+      ],
+      "answer": 1,
+      "hint": "Tanyakan dua hal: apakah konsumen membutuhkannya? Apakah organisasi membutuhkannya?",
+      "explanation": "NVAA adalah aktivitas yang tidak diperlukan konsumen maupun organisasi, sehingga sebaiknya dihilangkan. RVAA benar-benar menambah nilai bagi konsumen, BVAA tidak menambah nilai bagi konsumen tetapi dibutuhkan organisasi, sedangkan aras fasilitas adalah klasifikasi level aktivitas dalam ABC, bukan klasifikasi nilai tambah."
+    },
+    {
+      "id": "am-032",
+      "session": 3,
+      "question": "Penyusunan laporan pajak dan pencatatan akuntansi tidak menambah nilai bagi konsumen, tetapi sangat penting dan dibutuhkan oleh organisasi. Aktivitas seperti ini tergolong ...",
+      "options": [
+        "aktivitas penambah nilai real (RVAA)",
+        "aktivitas penambah nilai bisnis (BVAA)",
+        "aktivitas aras unit (unit level activity)",
+        "aktivitas tidak penambah nilai (NVAA)"
+      ],
+      "answer": 1,
+      "hint": "Aktivitas ini tidak dirasakan konsumen, tetapi organisasi tidak bisa menghapusnya.",
+      "explanation": "BVAA adalah aktivitas yang sebenarnya tidak menambah nilai bagi konsumen tetapi sangat penting dan dibutuhkan organisasi, seperti kepatuhan pajak dan akuntansi. RVAA menambah nilai bagi konsumen, NVAA tidak dibutuhkan siapa pun sehingga layak dihapus, dan aras unit adalah klasifikasi level aktivitas, bukan klasifikasi nilai tambah."
+    },
+    {
+      "id": "am-033",
+      "session": 3,
+      "question": "PT Prima Logam menganggarkan kos aktivitas setup sebesar Rp48.000.000 per tahun dengan pemicu 120 kali setup. Produk A membutuhkan 30 kali setup. Dengan ABC, kos setup yang dibebankan ke produk A adalah ...",
+      "options": [
+        "Rp24.000.000",
+        "Rp36.000.000",
+        "Rp1.600.000",
+        "Rp12.000.000"
+      ],
+      "answer": 3,
+      "hint": "Hitung dulu tarif pool per setup, lalu kalikan dengan jumlah setup yang dikonsumsi produk A.",
+      "explanation": "Tarif pool = Rp48.000.000 ÷ 120 setup = Rp400.000 per setup. Kos ke produk A = 30 × Rp400.000 = Rp12.000.000. Membagi total kos dengan setup produk A (Rp1.600.000) atau membagi rata ke dua produk tidak mencerminkan konsumsi pemicu yang sebenarnya."
+    },
+    {
+      "id": "am-034",
+      "session": 3,
+      "question": "PT Dwi Karya memproduksi produk X (10.000 unit) dan produk Y (2.000 unit). Pool setup Rp60.000.000 dengan pemicu 100 setup (X: 20, Y: 80); pool pemesinan Rp90.000.000 dengan pemicu 30.000 jam mesin (X: 18.000, Y: 12.000). Dengan ABC, overhead per unit produk Y adalah ...",
+      "options": [
+        "Rp42.000",
+        "Rp30.000",
+        "Rp75.000",
+        "Rp6.600"
+      ],
+      "answer": 0,
+      "hint": "Hitung tarif per setup dan tarif per jam mesin, bebankan ke Y sesuai pemicunya, lalu bagi dengan unit Y.",
+      "explanation": "Tarif setup = Rp60.000.000 ÷ 100 = Rp600.000; tarif pemesinan = Rp90.000.000 ÷ 30.000 = Rp3.000. Overhead Y = (80 × Rp600.000) + (12.000 × Rp3.000) = Rp48.000.000 + Rp36.000.000 = Rp84.000.000; per unit = ÷ 2.000 = Rp42.000. Angka Rp30.000 adalah hasil sistem konvensional (satu tarif jam mesin), sedangkan Rp6.600 adalah overhead per unit produk X."
+    },
+    {
+      "id": "am-035",
+      "session": 3,
+      "question": "Dibandingkan ABC, sistem konvensional yang membebankan seluruh overhead hanya dengan dasar unit-level cenderung membuat produk bervolume rendah yang banyak memerlukan setup ...",
+      "options": [
+        "dibebani kos terlalu rendah (undercosted)",
+        "tidak dibebani overhead sama sekali",
+        "dibebani kos yang sama persis dengan hasil ABC",
+        "dibebani kos terlalu tinggi (overcosted)"
+      ],
+      "answer": 0,
+      "hint": "Produk bervolume rendah menyerap sedikit jam mesin/jam kerja, padahal mengonsumsi banyak aktivitas batch seperti setup.",
+      "explanation": "Dengan dasar unit-level, produk bervolume rendah hanya menanggung overhead sebesar porsi unit/jamnya, padahal ia banyak mengonsumsi aktivitas non-unit (setup). Akibatnya kosnya terlalu rendah, sementara produk bervolume tinggi menanggung kos terlalu tinggi. Contohnya pada kasus produk X dan Y: overhead Y per unit Rp30.000 secara konvensional, tetapi Rp42.000 dengan ABC."
+    },
+    {
+      "id": "am-036",
+      "session": 4,
+      "question": "Marjin kontribusi (contribution margin) adalah ...",
+      "options": [
+        "laba operasi dikurangi total biaya tetap",
+        "selisih antara pendapatan penjualan dengan total biaya tetap",
+        "selisih antara pendapatan penjualan dengan harga pokok penjualan",
+        "selisih antara pendapatan penjualan dengan total biaya variabel"
+      ],
+      "answer": 3,
+      "hint": "Dalam laporan laba rugi pendekatan kontribusi, biaya dipisah menurut perilakunya. Biaya mana yang dikurangkan lebih dulu?",
+      "explanation": "Marjin kontribusi = pendapatan penjualan − total biaya variabel; jumlah ini 'berkontribusi' menutup biaya tetap lalu menghasilkan laba. Pendapatan dikurangi harga pokok penjualan adalah laba kotor (format SAK), dan marjin kontribusi justru sama dengan laba operasi ditambah biaya tetap, bukan dikurangi."
+    },
+    {
+      "id": "am-037",
+      "session": 4,
+      "question": "Titik impas (break even point) adalah kondisi ketika ...",
+      "options": [
+        "total pendapatan sama dengan total biaya sehingga perusahaan tidak memperoleh laba maupun menderita rugi",
+        "total biaya variabel sama dengan total biaya tetap",
+        "penjualan aktual sama dengan penjualan yang dianggarkan",
+        "marjin kontribusi per unit sama dengan nol"
+      ],
+      "answer": 0,
+      "hint": "Pada titik impas, berapa laba operasinya?",
+      "explanation": "Titik impas adalah titik di mana pendapatan sama dengan total biaya (variabel + tetap), sehingga laba operasi nol; pada titik ini total marjin kontribusi tepat sama dengan biaya tetap. Marjin kontribusi nol berarti tiap unit tidak menutup apa pun, kesamaan biaya variabel dan tetap tidak berarti impas, dan penjualan sesuai anggaran tidak otomatis impas."
+    },
+    {
+      "id": "am-038",
+      "session": 4,
+      "question": "PT Kursi Jati menjual kursi seharga Rp80.000 per unit dengan biaya variabel Rp50.000 per unit dan biaya tetap Rp240.000.000 per tahun. Titik impas dalam unit adalah ...",
+      "options": [
+        "4.800 unit",
+        "12.000 unit",
+        "8.000 unit",
+        "3.000 unit"
+      ],
+      "answer": 2,
+      "hint": "Biaya tetap harus ditutup oleh marjin kontribusi per unit, yaitu harga jual dikurangi biaya variabel per unit.",
+      "explanation": "BEP (unit) = Biaya tetap ÷ (H − V) = Rp240.000.000 ÷ (Rp80.000 − Rp50.000) = Rp240.000.000 ÷ Rp30.000 = 8.000 unit. Membagi biaya tetap dengan harga jual (3.000 unit) atau dengan biaya variabel (4.800 unit) mengabaikan konsep marjin kontribusi."
+    },
+    {
+      "id": "am-039",
+      "session": 4,
+      "question": "Harga jual produk Rp50.000 per unit, biaya variabel Rp35.000 per unit, dan biaya tetap Rp150.000.000. Titik impas dalam rupiah adalah ...",
+      "options": [
+        "Rp45.000.000",
+        "Rp350.000.000",
+        "Rp500.000.000",
+        "Rp214.285.714"
+      ],
+      "answer": 2,
+      "hint": "Hitung rasio marjin kontribusi = (H − V) ÷ H, lalu bagi biaya tetap dengan rasio tersebut.",
+      "explanation": "Rasio marjin kontribusi = (Rp50.000 − Rp35.000) ÷ Rp50.000 = 30%. BEP (Rp) = Rp150.000.000 ÷ 30% = Rp500.000.000, sama dengan BEP unit 10.000 × Rp50.000. Membagi dengan rasio biaya variabel 70% menghasilkan Rp214.285.714, sedangkan Rp350.000.000 adalah BEP unit dikalikan biaya variabel, bukan harga jual."
+    },
+    {
+      "id": "am-040",
+      "session": 4,
+      "question": "Harga jual Rp60.000 per unit, biaya variabel Rp36.000 per unit, biaya tetap Rp300.000.000. Perusahaan menargetkan laba sebelum pajak Rp180.000.000. Jumlah unit yang harus dijual adalah ...",
+      "options": [
+        "12.500 unit",
+        "20.000 unit",
+        "7.500 unit",
+        "8.000 unit"
+      ],
+      "answer": 1,
+      "hint": "Target laba diperlakukan seperti tambahan biaya tetap yang juga harus ditutup marjin kontribusi.",
+      "explanation": "Unit = (Biaya tetap + Target laba) ÷ MK per unit = (Rp300.000.000 + Rp180.000.000) ÷ Rp24.000 = Rp480.000.000 ÷ Rp24.000 = 20.000 unit. 12.500 unit hanyalah titik impas (laba nol), sedangkan 7.500 unit lupa bahwa biaya tetap juga harus ditutup."
+    },
+    {
+      "id": "am-041",
+      "session": 4,
+      "question": "Biaya tetap perusahaan Rp200.000.000 dan marjin kontribusi Rp25.000 per unit. Manajemen menargetkan laba setelah pajak Rp120.000.000 dengan tarif pajak 20%. Jumlah unit yang harus dijual adalah ...",
+      "options": [
+        "14.000 unit",
+        "8.000 unit",
+        "12.800 unit",
+        "13.760 unit"
+      ],
+      "answer": 0,
+      "hint": "Ubah dulu laba setelah pajak menjadi laba sebelum pajak dengan membaginya dengan (1 − tarif pajak).",
+      "explanation": "Laba sebelum pajak = Rp120.000.000 ÷ (1 − 20%) = Rp150.000.000. Unit = (Rp200.000.000 + Rp150.000.000) ÷ Rp25.000 = 14.000 unit. Memakai laba setelah pajak langsung menghasilkan 12.800 unit, dan mengalikan 120% (13.760 unit) bukan cara yang benar untuk 'mengembalikan' pajak."
+    },
+    {
+      "id": "am-042",
+      "session": 4,
+      "question": "Harga jual Rp100.000 per unit, biaya variabel Rp60.000 per unit, dan biaya tetap Rp120.000.000. Manajemen menargetkan laba sebesar 10% dari pendapatan penjualan. Jumlah unit yang harus dijual adalah ...",
+      "options": [
+        "3.000 unit",
+        "12.000 unit",
+        "4.000 unit",
+        "2.400 unit"
+      ],
+      "answer": 2,
+      "hint": "Tulis persamaan laba: (H × Q) − (V × Q) − Biaya tetap = 10% × (H × Q), lalu selesaikan untuk Q.",
+      "explanation": "100.000Q − 60.000Q − 120.000.000 = 10.000Q, sehingga 30.000Q = 120.000.000 dan Q = 4.000 unit. Target laba persentase mengurangi marjin per unit sebesar Rp10.000; 3.000 unit hanyalah titik impas, sedangkan 2.400 unit keliru karena menambah, bukan mengurangi, marjin per unit."
+    },
+    {
+      "id": "am-043",
+      "session": 4,
+      "question": "Rasio marjin kontribusi suatu perusahaan 35%. Jika pendapatan penjualan naik Rp100.000.000 dan biaya tetap tidak berubah, laba operasi akan naik sebesar ...",
+      "options": [
+        "Rp65.000.000",
+        "Rp135.000.000",
+        "Rp100.000.000",
+        "Rp35.000.000"
+      ],
+      "answer": 3,
+      "hint": "Rasio marjin kontribusi menunjukkan bagian dari setiap rupiah pendapatan yang tersisa setelah biaya variabel.",
+      "explanation": "Karena biaya tetap tidak berubah, seluruh tambahan marjin kontribusi menjadi tambahan laba: 35% × Rp100.000.000 = Rp35.000.000. Angka Rp65.000.000 adalah tambahan biaya variabel (rasio biaya variabel 65%), dan kenaikan laba tidak mungkin sama dengan seluruh kenaikan pendapatan karena ada biaya variabel."
+    },
+    {
+      "id": "am-044",
+      "session": 4,
+      "question": "Penjualan yang dianggarkan 12.000 unit dengan harga Rp50.000 per unit, sedangkan titik impasnya 9.000 unit. Persentase marjin pengaman (margin of safety) adalah ...",
+      "options": [
+        "75%",
+        "25%",
+        "33,33%",
+        "133,33%"
+      ],
+      "answer": 1,
+      "hint": "Marjin pengaman adalah selisih penjualan dianggarkan dengan penjualan titik impas, dinyatakan relatif terhadap penjualan dianggarkan.",
+      "explanation": "Marjin pengaman = 12.000 − 9.000 = 3.000 unit (Rp150.000.000). Persentasenya = 3.000 ÷ 12.000 = 25%, artinya penjualan boleh turun 25% sebelum rugi. 33,33% keliru karena membagi dengan penjualan titik impas, dan 75% adalah porsi penjualan titik impas terhadap anggaran."
+    },
+    {
+      "id": "am-045",
+      "session": 4,
+      "question": "Marjin kontribusi perusahaan Rp400.000.000 dan laba operasinya Rp100.000.000. Jika penjualan naik 10%, laba operasi diperkirakan naik sebesar ...",
+      "options": [
+        "25%",
+        "4%",
+        "10%",
+        "40%"
+      ],
+      "answer": 3,
+      "hint": "Hitung dulu degree of operating leverage (DOL) = marjin kontribusi ÷ laba operasi.",
+      "explanation": "DOL = Rp400.000.000 ÷ Rp100.000.000 = 4. Persentase kenaikan laba = DOL × persentase kenaikan penjualan = 4 × 10% = 40%. Laba tidak naik 10% karena biaya tetap tidak ikut naik; 25% adalah kebalikan DOL (laba ÷ marjin kontribusi), dan 4% salah membaca DOL sebagai persen."
+    },
+    {
+      "id": "am-046",
+      "session": 4,
+      "question": "Pernyataan yang tepat mengenai struktur biaya (cost structure) perusahaan adalah ...",
+      "options": [
+        "Struktur biaya tidak memengaruhi besarnya perubahan laba akibat perubahan pendapatan",
+        "Perusahaan dengan biaya tetap tinggi selalu memiliki marjin pengaman yang lebih besar",
+        "Perusahaan dengan proporsi biaya tetap lebih tinggi mengalami kenaikan laba yang lebih besar saat pendapatan naik, tetapi lebih cepat masuk ke daerah rugi saat pendapatan turun",
+        "Perusahaan dengan proporsi biaya variabel lebih tinggi selalu memiliki risiko laba yang lebih besar"
+      ],
+      "answer": 2,
+      "hint": "Kaitkan proporsi biaya tetap dengan degree of operating leverage.",
+      "explanation": "Struktur biaya adalah proporsi biaya tetap dan variabel. Biaya tetap yang tinggi menghasilkan operating leverage tinggi: kenaikan pendapatan menaikkan laba lebih besar, tetapi penurunan pendapatan membuat perusahaan lebih cepat merugi. Jadi risiko lebih besar justru pada biaya tetap tinggi, struktur biaya jelas memengaruhi perubahan laba, dan biaya tetap tinggi cenderung memperkecil marjin pengaman."
+    },
+    {
+      "id": "am-047",
+      "session": 4,
+      "question": "Salah satu asumsi yang harus dipenuhi dalam analisis kos-volume-laba adalah ...",
+      "options": [
+        "jumlah produksi sama dengan jumlah penjualan",
+        "biaya tetap total berubah sebanding dengan volume produksi",
+        "harga jual per unit turun setiap kali volume penjualan naik",
+        "bauran penjualan berubah-ubah setiap periode"
+      ],
+      "answer": 0,
+      "hint": "Analisis KVL memakai model linear sederhana dengan banyak hal dianggap konstan dan pasti.",
+      "explanation": "Asumsi analisis KVL: fungsi biaya dan pendapatan linear, harga dan biaya diketahui pasti, produksi sama dengan penjualan (tidak ada perubahan persediaan), dan bauran penjualan konstan. Harga yang turun saat volume naik membuat fungsi pendapatan tidak linear, biaya tetap yang berubah sebanding volume bukan lagi biaya tetap, dan bauran yang berubah melanggar asumsi bauran konstan."
+    },
+    {
+      "id": "am-048",
+      "session": 4,
+      "question": "Perusahaan menjual produk A (harga Rp40.000, biaya variabel Rp25.000) dan produk B (harga Rp70.000, biaya variabel Rp40.000) dengan bauran penjualan A : B = 3 : 1. Biaya tetap bersama Rp300.000.000. Titik impas produk A adalah ...",
+      "options": [
+        "12.000 unit",
+        "20.000 unit",
+        "4.000 unit",
+        "16.000 unit"
+      ],
+      "answer": 0,
+      "hint": "Bentuk satu 'paket' sesuai bauran (3 A + 1 B), hitung marjin kontribusi per paket, cari jumlah paket impas, lalu kalikan dengan porsi A.",
+      "explanation": "MK paket = 3 × Rp15.000 + 1 × Rp30.000 = Rp75.000. Paket impas = Rp300.000.000 ÷ Rp75.000 = 4.000 paket, sehingga A = 3 × 4.000 = 12.000 unit (dan B = 4.000 unit). 4.000 unit adalah jumlah paket/produk B, 20.000 unit mengabaikan kontribusi produk B, dan 16.000 unit adalah total kedua produk."
+    },
+    {
+      "id": "am-049",
+      "session": 4,
+      "question": "Data per unit: bahan baku langsung Rp12.000, tenaga kerja langsung Rp8.000, overhead variabel Rp5.000, overhead tetap Rp6.000, dan biaya penjualan variabel Rp3.000. Kos produk per unit menurut metode variable costing adalah ...",
+      "options": [
+        "Rp31.000",
+        "Rp28.000",
+        "Rp25.000",
+        "Rp34.000"
+      ],
+      "answer": 2,
+      "hint": "Dalam variable costing, kos produk hanya kos manufaktur yang bersifat variabel. Biaya nonmanufaktur tidak pernah menjadi kos produk.",
+      "explanation": "Variable costing memasukkan BBL + TKL + overhead variabel = Rp12.000 + Rp8.000 + Rp5.000 = Rp25.000; overhead tetap diperlakukan sebagai biaya periode. Rp31.000 adalah kos produk metode absorption costing, sedangkan biaya penjualan variabel tidak termasuk kos produk dalam metode mana pun."
+    },
+    {
+      "id": "am-050",
+      "session": 4,
+      "question": "Selama tahun berjalan perusahaan memproduksi 10.000 unit dan menjual 8.000 unit (tanpa persediaan awal). Overhead tetap Rp50.000.000. Laba operasi menurut variable costing Rp70.000.000. Laba operasi menurut absorption costing adalah ...",
+      "options": [
+        "Rp70.000.000",
+        "Rp80.000.000",
+        "Rp120.000.000",
+        "Rp60.000.000"
+      ],
+      "answer": 1,
+      "hint": "Bila produksi lebih besar dari penjualan, sebagian overhead tetap 'tertahan' di persediaan akhir pada metode absorpsi.",
+      "explanation": "Tarif overhead tetap = Rp50.000.000 ÷ 10.000 = Rp5.000 per unit. Selisih laba = Rp5.000 × (10.000 − 8.000) = Rp10.000.000. Karena produksi > penjualan, laba absorpsi lebih tinggi: Rp70.000.000 + Rp10.000.000 = Rp80.000.000. Mengurangkan selisih membalik arahnya, dan menambah seluruh overhead tetap keliru karena hanya bagian yang masuk persediaan akhir yang ditangguhkan."
+    },
+    {
+      "id": "am-051",
+      "session": 5,
+      "question": "Dalam materi penganggaran, anggaran didefinisikan sebagai ...",
+      "options": [
+        "catatan historis atas seluruh transaksi keuangan perusahaan selama satu periode",
+        "laporan realisasi pendapatan dan biaya yang telah diaudit",
+        "perencanaan keuangan perusahaan untuk masa yang akan datang yang sekaligus berperan sebagai alat pengendalian",
+        "daftar harga jual produk yang ditetapkan oleh bagian pemasaran"
+      ],
+      "answer": 2,
+      "hint": "Anggaran memandang ke depan dan dipakai untuk membandingkan rencana dengan realisasi.",
+      "explanation": "Anggaran adalah perencanaan keuangan untuk masa datang yang juga berfungsi sebagai alat pengendalian, berisi rencana rinci pengalokasian sumber daya untuk periode tertentu. Catatan historis dan laporan realisasi yang diaudit menggambarkan masa lalu, sedangkan daftar harga jual hanyalah salah satu masukan anggaran penjualan."
+    },
+    {
+      "id": "am-052",
+      "session": 5,
+      "question": "Melalui penyusunan anggaran, rencana bagian penjualan, produksi, dan pembelian diselaraskan sehingga setiap bagian mengetahui target dan peran bagian lain. Manfaat anggaran yang paling tepat menggambarkan kondisi ini adalah ...",
+      "options": [
+        "komunikasi dan koordinasi",
+        "pengambilan keputusan",
+        "pengendalian",
+        "penilaian kinerja"
+      ],
+      "answer": 0,
+      "hint": "Fokus pada kata 'diselaraskan' dan 'mengetahui peran bagian lain'.",
+      "explanation": "Manfaat anggaran meliputi perencanaan, pengambilan keputusan, pengendalian, komunikasi dan koordinasi, serta penilaian kinerja. Menyelaraskan rencana antarbagian dan menyampaikan target ke seluruh unit adalah fungsi komunikasi dan koordinasi. Penilaian kinerja dan pengendalian terjadi saat realisasi dibandingkan dengan anggaran, sedangkan pengambilan keputusan berkaitan dengan memilih alternatif."
+    },
+    {
+      "id": "am-053",
+      "session": 5,
+      "question": "Kelemahan anggaran yang disusun dengan pendekatan top-down tanpa melibatkan partisipasi bawahan adalah ...",
+      "options": [
+        "menyebabkan bawahan terlalu banyak memengaruhi angka anggaran",
+        "mendorong bawahan sengaja menurunkan target agar mudah dicapai",
+        "membutuhkan waktu penyusunan paling lama karena seluruh karyawan dilibatkan",
+        "cenderung subjektif dan terlalu menyederhanakan fakta lapangan sehingga mengabaikan kompleksitas yang dihadapi manajer"
+      ],
+      "answer": 3,
+      "hint": "Dalam top-down, siapa yang menyusun angka, dan informasi siapa yang tidak ikut dipakai?",
+      "explanation": "Materi menyebut anggaran top-down yang tidak melibatkan bawahan sering bersifat subjektif dan terlalu menyederhanakan fakta lapangan sehingga mengabaikan kompleksitas yang dihadapi manajer. Menurunkan target dan pengaruh bawahan yang besar adalah risiko anggaran partisipatif (bottom-up), dan keterlibatan seluruh karyawan bukan ciri top-down."
+    },
+    {
+      "id": "am-054",
+      "session": 5,
+      "question": "Manajemen puncak meminta bawahan menyusun usulan anggaran, tetapi hanya sebagai formalitas karena anggaran akhirnya tetap ditetapkan berdasarkan keputusan manajer puncak. Fenomena ini disebut ...",
+      "options": [
+        "pseudoparticipation (partisipasi semu)",
+        "anggaran partisipatif murni",
+        "perilaku myopic",
+        "management by exception"
+      ],
+      "answer": 0,
+      "hint": "Partisipasinya ada di atas kertas, tetapi tidak benar-benar memengaruhi hasil.",
+      "explanation": "Pseudoparticipation adalah sikap manajemen puncak yang hanya formalitas mendelegasikan penyusunan anggaran kepada bawahan, sementara keputusan akhir tetap di tangan manajer puncak. Perilaku myopic adalah mengejar target jangka pendek dengan mengorbankan jangka panjang, partisipatif murni berarti bawahan benar-benar berpengaruh, dan management by exception adalah prinsip pelaporan."
+    },
+    {
+      "id": "am-055",
+      "session": 5,
+      "question": "Untuk mencapai target laba kuartal ini, seorang manajer menunda perawatan mesin dan memangkas pelatihan karyawan, padahal tindakan itu merugikan perusahaan dalam jangka panjang. Perilaku ini disebut ...",
+      "options": [
+        "perilaku myopic",
+        "keselarasan tujuan (goal congruence)",
+        "partisipasi anggaran",
+        "pseudoparticipation"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan cara pandang manajer: hanya melihat target dekat dan mengabaikan dampak jangka panjang.",
+      "explanation": "Perilaku myopic muncul ketika kinerja hanya diukur dengan ukuran keuangan, sehingga manajer mencari jalan pintas yang berhasil jangka pendek tetapi berdampak negatif jangka panjang. Pseudoparticipation menyangkut partisipasi semu dalam penyusunan anggaran, sedangkan keselarasan tujuan justru kondisi ideal ketika tujuan manajer sejalan dengan tujuan perusahaan."
+    },
+    {
+      "id": "am-056",
+      "session": 5,
+      "question": "Master anggaran disebut sebagai rencana keuangan yang komprehensif karena mencakup dua komponen, yaitu ...",
+      "options": [
+        "anggaran penjualan dan anggaran kas",
+        "anggaran operasional (fungsional) dan anggaran keuangan",
+        "anggaran statis dan anggaran fleksibel",
+        "anggaran top-down dan anggaran bottom-up"
+      ],
+      "answer": 1,
+      "hint": "Satu komponen berisi rencana kegiatan operasi, komponen lainnya berisi rencana kas dan posisi keuangan.",
+      "explanation": "Master anggaran terdiri atas anggaran operasional (penjualan, produksi, bahan baku, tenaga kerja, overhead, persediaan akhir, kos produk terjual, biaya penjualan dan administratif) dan anggaran keuangan (anggaran kas, neraca dianggarkan, dan sebagainya). Statis vs fleksibel adalah jenis anggaran menurut level aktivitas, penjualan dan kas hanya bagian dari masing-masing komponen, dan top-down vs bottom-up adalah pendekatan penyusunan."
+    },
+    {
+      "id": "am-057",
+      "session": 5,
+      "question": "Dalam urutan penyusunan anggaran operasional, anggaran yang disusun pertama kali dan menjadi dasar anggaran lainnya adalah ...",
+      "options": [
+        "anggaran kas",
+        "anggaran pembelian bahan baku langsung",
+        "anggaran penjualan",
+        "anggaran produksi"
+      ],
+      "answer": 2,
+      "hint": "Jumlah yang harus diproduksi dan dibeli bergantung pada berapa yang diperkirakan akan terjual.",
+      "explanation": "Anggaran operasional disusun berurutan, dimulai dari anggaran penjualan, lalu anggaran produksi, pembelian bahan baku langsung, tenaga kerja langsung, overhead, persediaan barang jadi akhir, kos produk terjual, serta biaya penjualan dan administratif. Anggaran produksi dan pembelian membutuhkan angka penjualan, sedangkan anggaran kas adalah bagian anggaran keuangan yang disusun belakangan."
+    },
+    {
+      "id": "am-058",
+      "session": 5,
+      "question": "PT Gantungan Jaya memperkirakan penjualan kuartal I sebanyak 150.000 unit. Persediaan barang jadi awal 18.000 unit dan target persediaan akhir 10.000 unit. Jumlah unit yang harus diproduksi adalah ...",
+      "options": [
+        "178.000 unit",
+        "122.000 unit",
+        "158.000 unit",
+        "142.000 unit"
+      ],
+      "answer": 3,
+      "hint": "Produksi harus cukup untuk penjualan dan target persediaan akhir, tetapi sebagian sudah tersedia dari persediaan awal.",
+      "explanation": "Unit diproduksi = Penjualan + Target persediaan akhir − Persediaan awal = 150.000 + 10.000 − 18.000 = 142.000 unit. Jawaban 158.000 membalik peran persediaan awal dan akhir, sedangkan pilihan lain menjumlahkan atau mengurangkan keduanya sekaligus."
+    },
+    {
+      "id": "am-059",
+      "session": 5,
+      "question": "Anggaran produksi menunjukkan 40.000 unit. Setiap unit membutuhkan 3 kg bahan baku seharga Rp4.000 per kg. Persediaan awal bahan 6.000 kg dan target persediaan akhir bahan 9.000 kg. Anggaran pembelian bahan baku dalam rupiah adalah ...",
+      "options": [
+        "Rp480.000.000",
+        "Rp468.000.000",
+        "Rp540.000.000",
+        "Rp492.000.000"
+      ],
+      "answer": 3,
+      "hint": "Hitung kebutuhan bahan untuk produksi, tambah target persediaan akhir bahan, kurangi persediaan awal bahan, lalu kalikan harga per kg.",
+      "explanation": "Kebutuhan produksi = 40.000 × 3 = 120.000 kg. Pembelian = 120.000 + 9.000 − 6.000 = 123.000 kg × Rp4.000 = Rp492.000.000. Rp480.000.000 mengabaikan perubahan persediaan bahan, dan Rp468.000.000 membalik persediaan awal dan akhir."
+    },
+    {
+      "id": "am-060",
+      "session": 5,
+      "question": "Penjualan dianggarkan 50.000 unit, persediaan barang jadi awal 6.000 unit, dan target persediaan akhir 4.000 unit. Setiap unit membutuhkan 30 menit jam tenaga kerja langsung dengan tarif Rp22.000 per jam. Anggaran biaya tenaga kerja langsung adalah ...",
+      "options": [
+        "Rp550.000.000",
+        "Rp572.000.000",
+        "Rp528.000.000",
+        "Rp1.056.000.000"
+      ],
+      "answer": 2,
+      "hint": "Anggaran TKL didasarkan pada unit yang diproduksi (bukan yang dijual), dan 30 menit = 0,5 jam.",
+      "explanation": "Produksi = 50.000 + 4.000 − 6.000 = 48.000 unit. Jam TKL = 48.000 × 0,5 = 24.000 jam. Anggaran TKL = 24.000 × Rp22.000 = Rp528.000.000. Memakai unit penjualan menghasilkan Rp550.000.000, dan lupa mengubah 30 menit menjadi 0,5 jam menghasilkan Rp1.056.000.000."
+    },
+    {
+      "id": "am-061",
+      "session": 5,
+      "question": "Penjualan kredit kuartal I Rp300.000.000 dan kuartal II Rp400.000.000. Sebanyak 60% penjualan ditagih pada kuartal terjadinya penjualan dan 40% ditagih pada kuartal berikutnya. Penerimaan kas dari penjualan pada kuartal II adalah ...",
+      "options": [
+        "Rp340.000.000",
+        "Rp400.000.000",
+        "Rp360.000.000",
+        "Rp240.000.000"
+      ],
+      "answer": 2,
+      "hint": "Penerimaan kuartal II berasal dari dua sumber: sebagian penjualan kuartal II dan sisa tagihan penjualan kuartal I.",
+      "explanation": "Penerimaan kuartal II = 60% × Rp400.000.000 + 40% × Rp300.000.000 = Rp240.000.000 + Rp120.000.000 = Rp360.000.000. Menganggap seluruh penjualan kuartal II langsung diterima (Rp400.000.000) atau melupakan tagihan dari kuartal I (Rp240.000.000) tidak sesuai pola penagihan."
+    },
+    {
+      "id": "am-062",
+      "session": 5,
+      "question": "Anggaran kas bulan Maret: saldo kas awal Rp50.000.000, penerimaan kas Rp400.000.000, dan pengeluaran kas Rp480.000.000. Perusahaan menetapkan saldo kas minimum Rp40.000.000. Jumlah pinjaman yang perlu diajukan adalah ...",
+      "options": [
+        "Rp30.000.000",
+        "Rp120.000.000",
+        "Rp40.000.000",
+        "Rp70.000.000"
+      ],
+      "answer": 3,
+      "hint": "Hitung kas tersedia (saldo awal + penerimaan), kurangi pengeluaran, lalu tentukan berapa yang dibutuhkan agar saldo akhir mencapai saldo minimum.",
+      "explanation": "Kas tersedia = Rp50.000.000 + Rp400.000.000 = Rp450.000.000; dikurangi pengeluaran Rp480.000.000 = defisit Rp30.000.000. Agar saldo akhir minimal Rp40.000.000, pinjaman = Rp30.000.000 + Rp40.000.000 = Rp70.000.000. Meminjam Rp30.000.000 hanya menutup defisit tanpa saldo minimum, sedangkan Rp120.000.000 lupa memperhitungkan saldo kas awal."
+    },
+    {
+      "id": "am-063",
+      "session": 6,
+      "question": "Dalam penilaian kinerja dengan anggaran, suatu variansi dikatakan menguntungkan (favorable) apabila ...",
+      "options": [
+        "variansi tersebut berpengaruh meningkatkan laba operasi",
+        "level aktivitas aktual sama persis dengan level yang dianggarkan",
+        "variansi tersebut berpengaruh menurunkan laba operasi",
+        "kos aktual lebih besar daripada kos yang dianggarkan"
+      ],
+      "answer": 0,
+      "hint": "Kaitkan label favorable/unfavorable dengan dampaknya terhadap laba.",
+      "explanation": "Materi menyatakan variansi favorable bila berpengaruh meningkatkan laba operasi, misalnya kos aktual lebih rendah dari anggaran; unfavorable bila menurunkan laba operasi. Kos aktual yang lebih besar dari anggaran justru unfavorable, dan level aktivitas yang sama tidak menentukan arah variansi."
+    },
+    {
+      "id": "am-064",
+      "session": 6,
+      "question": "Mengapa penilaian kinerja manajer produksi menggunakan anggaran statis dapat menjadi tidak adil?",
+      "options": [
+        "Karena anggaran statis baru disusun setelah periode berakhir",
+        "Karena kos aktual dibandingkan dengan kos yang dianggarkan pada level output yang berbeda",
+        "Karena anggaran statis tidak memuat kos tetap sama sekali",
+        "Karena anggaran statis hanya dapat digunakan oleh perusahaan jasa"
+      ],
+      "answer": 1,
+      "hint": "Anggaran statis disusun untuk satu level aktivitas tertentu. Apa jadinya bila output aktual berbeda dari level itu?",
+      "explanation": "Anggaran statis disusun pada satu level aktivitas yang direncanakan. Jika output aktual berbeda, kos variabel aktual tentu ikut berbeda, sehingga membandingkannya dengan anggaran statis tidak apple-to-apple dan tidak adil bagi manajer. Anggaran statis tetap memuat kos tetap, disusun sebelum periode berjalan, dan dapat dipakai di perusahaan apa pun."
+    },
+    {
+      "id": "am-065",
+      "session": 6,
+      "question": "Anggaran fleksibel yang disusun pada level aktivitas aktual, yaitu setelah output periode berjalan diketahui, disebut anggaran fleksibel ...",
+      "options": [
+        "sebelum fakta (before-the-fact)",
+        "statis berbasis aktivitas",
+        "sesudah fakta (after-the-fact)",
+        "master (master budget)"
+      ],
+      "answer": 2,
+      "hint": "Bedakan anggaran yang disiapkan untuk berbagai kemungkinan level dengan anggaran yang disiapkan untuk level yang benar-benar terjadi.",
+      "explanation": "Ada dua tipe anggaran fleksibel: sebelum fakta, yaitu anggaran pada berbagai level aktivitas untuk perencanaan, dan sesudah fakta, yaitu anggaran pada level aktual untuk menilai kinerja. Anggaran statis berbasis aktivitas dan master anggaran disusun pada satu level yang direncanakan, bukan level aktual."
+    },
+    {
+      "id": "am-066",
+      "session": 6,
+      "question": "Pernyataan yang tepat mengenai kegunaan anggaran statis dan anggaran fleksibel dalam penilaian kinerja adalah ...",
+      "options": [
+        "Anggaran statis menunjukkan apakah target unit tercapai (efektivitas), sedangkan anggaran fleksibel menunjukkan seberapa baik manajer mengendalikan kos pada level aktual (efisiensi)",
+        "Anggaran fleksibel hanya berguna untuk menyusun anggaran kas",
+        "Anggaran statis sama sekali tidak berguna dalam penilaian kinerja",
+        "Anggaran statis menunjukkan efisiensi pengendalian kos, sedangkan anggaran fleksibel menunjukkan pencapaian target unit"
+      ],
+      "answer": 0,
+      "hint": "Anggaran statis menggambarkan tujuan yang ingin dicapai; anggaran fleksibel menyesuaikan tolok ukur dengan level aktual.",
+      "explanation": "Anggaran fleksibel memberi informasi tentang efisiensi, yaitu seberapa baik manajer mengendalikan kos pada level aktual. Anggaran statis tetap berguna karena menggambarkan target perusahaan, sehingga dapat menunjukkan apakah manajer efektif mencapai atau melebihi target unit. Pilihan yang membalik peran keduanya atau menyebut anggaran statis tidak berguna bertentangan dengan materi."
+    },
+    {
+      "id": "am-067",
+      "session": 6,
+      "question": "Standar per unit PT Melati Indah: bahan baku 2 kg @ Rp125, tenaga kerja langsung 1 jam @ Rp9.000, overhead variabel 1 jam @ Rp4.500. Overhead tetap: pemeliharaan mesin Rp8.000.000 dan depresiasi Rp2.500.000. Anggaran master disusun untuk 5.000 unit. Total kos produksi pada anggaran fleksibel untuk level 3.000 unit adalah ...",
+      "options": [
+        "Rp47.550.000",
+        "Rp51.750.000",
+        "Rp41.250.000",
+        "Rp79.250.000"
+      ],
+      "answer": 1,
+      "hint": "Dalam anggaran fleksibel, kos variabel disesuaikan dengan level output, sedangkan kos tetap tetap sama di semua level.",
+      "explanation": "Kos variabel per unit = (2 × Rp125) + (1 × Rp9.000) + (1 × Rp4.500) = Rp13.750. Untuk 3.000 unit: Rp13.750 × 3.000 = Rp41.250.000, ditambah overhead tetap Rp10.500.000 = Rp51.750.000. Menyesuaikan seluruh anggaran master secara proporsional (Rp47.550.000) keliru karena kos tetap ikut dikurangi, sedangkan Rp79.250.000 adalah anggaran statis untuk 5.000 unit."
+    },
+    {
+      "id": "am-068",
+      "session": 6,
+      "question": "Kos variabel standar Rp8.300 per unit. Anggaran master disusun untuk 5.000 unit, tetapi output aktual hanya 4.000 unit dengan kos variabel aktual Rp35.000.000. Variansi kos variabel berdasarkan anggaran fleksibel adalah ...",
+      "options": [
+        "Rp6.500.000 tidak menguntungkan (unfavorable)",
+        "Rp1.800.000 menguntungkan (favorable)",
+        "Rp1.800.000 tidak menguntungkan (unfavorable)",
+        "Rp6.500.000 menguntungkan (favorable)"
+      ],
+      "answer": 2,
+      "hint": "Bandingkan kos aktual dengan kos yang seharusnya terjadi pada output aktual, bukan pada output yang direncanakan.",
+      "explanation": "Anggaran fleksibel pada output aktual = 4.000 × Rp8.300 = Rp33.200.000. Variansi = Rp35.000.000 − Rp33.200.000 = Rp1.800.000; karena kos aktual lebih besar, variansinya unfavorable. Perbandingan dengan anggaran statis (Rp41.500.000) memberi kesan Rp6.500.000 favorable yang menyesatkan, karena selisih itu terjadi akibat output yang lebih rendah, bukan efisiensi."
+    },
+    {
+      "id": "am-069",
+      "session": 6,
+      "question": "Anggaran berbasis aktivitas (activity-based budgeting) adalah anggaran yang ...",
+      "options": [
+        "disusun hanya dengan unit produksi sebagai satu-satunya dasar perhitungan",
+        "didasarkan pada aktivitas dan pemicu kos (cost driver) untuk menyusun anggaran kos setiap aktivitas",
+        "disusun pada satu level output tanpa memperhatikan aktivitas yang dilakukan",
+        "hanya mencakup kos tetap yang tidak dapat dikendalikan manajer"
+      ],
+      "answer": 1,
+      "hint": "Nama anggarannya sudah memberi petunjuk; ingat juga bahwa biasanya dipakai oleh perusahaan yang menerapkan ABC.",
+      "explanation": "Anggaran berbasis aktivitas disusun berdasarkan aktivitas dan pemicu kosnya, dan umumnya dipakai perusahaan yang sudah menerapkan ABC. Dasar unit produksi tunggal adalah ciri anggaran konvensional, satu level output adalah ciri anggaran statis, dan anggaran berbasis aktivitas mencakup kos variabel maupun tetap."
+    },
+    {
+      "id": "am-070",
+      "session": 6,
+      "question": "Aktivitas pembelian PT Sinar diperkirakan memproses 12.000 pesanan pembelian per tahun. Sumber daya yang dibutuhkan: agen pembelian yang masing-masing mampu memproses 3.000 pesanan per tahun dengan gaji Rp45.000.000 per agen; perlengkapan Rp1.500 per pesanan; depresiasi peralatan Rp4.000.000; serta sewa dan utilitas Rp7.000.000. Anggaran statis berbasis aktivitas untuk aktivitas pembelian adalah ...",
+      "options": [
+        "Rp254.000.000",
+        "Rp191.000.000",
+        "Rp209.000.000",
+        "Rp29.000.000"
+      ],
+      "answer": 2,
+      "hint": "Tentukan dulu jumlah agen yang dibutuhkan (pesanan ÷ kapasitas per agen), lalu jumlahkan gaji, perlengkapan, depresiasi, serta sewa dan utilitas.",
+      "explanation": "Agen dibutuhkan = 12.000 ÷ 3.000 = 4 orang; gaji = 4 × Rp45.000.000 = Rp180.000.000. Perlengkapan = 12.000 × Rp1.500 = Rp18.000.000. Total = Rp180.000.000 + Rp18.000.000 + Rp4.000.000 + Rp7.000.000 = Rp209.000.000. Pilihan lain melupakan perlengkapan, menghitung kelebihan satu agen, atau melupakan gaji agen."
+    },
+    {
+      "id": "am-071",
+      "session": 6,
+      "question": "Dalam anggaran fleksibel berbasis aktivitas, kos aktivitas inspeksi dirumuskan Rp20.000.000 (komponen tetap) ditambah Rp2.500 per jam inspeksi. Jika pemakaian aktivitas inspeksi 6.000 jam, anggaran kos inspeksi adalah ...",
+      "options": [
+        "Rp20.000.000",
+        "Rp35.000.000",
+        "Rp15.000.000",
+        "Rp27.500.000"
+      ],
+      "answer": 1,
+      "hint": "Anggaran fleksibel aktivitas = komponen tetap + (tarif variabel × level pemicu aktivitas).",
+      "explanation": "Kos inspeksi = Rp20.000.000 + (Rp2.500 × 6.000 jam) = Rp20.000.000 + Rp15.000.000 = Rp35.000.000. Rp15.000.000 hanya komponen variabel, Rp20.000.000 hanya komponen tetap; anggaran fleksibel aktivitas memprediksi kos dengan menggabungkan keduanya pada level pemakaian aktivitas."
+    },
+    {
+      "id": "am-072",
+      "session": 6,
+      "question": "Salah satu keunggulan analisis variansi dalam kerangka anggaran fleksibel berbasis aktivitas adalah ...",
+      "options": [
+        "seluruh kos aktivitas dapat diperlakukan sebagai kos tetap",
+        "manajer tidak perlu lagi menghitung variansi kos aktivitas",
+        "anggaran cukup disusun pada satu level aktivitas saja",
+        "manajer dapat memecah kos aktivitas menjadi bagian yang bernilai tambah (value-added) dan tidak bernilai tambah (non-value-added)"
+      ],
+      "answer": 3,
+      "hint": "Anggaran fleksibel berbasis aktivitas merupakan bagian dari dimensi proses activity-based management.",
+      "explanation": "Materi menyebut analisis varians dalam kerangka aktivitas memungkinkan manajer memecah aktivitas menjadi value-added dan non-value-added, serta menelusuri varians sampai ke pemicu kosnya sehingga tindakan korektif lebih tepat. Variansi justru tetap dihitung, kos aktivitas tidak semuanya tetap, dan anggaran fleksibel disusun pada berbagai level aktivitas."
+    },
+    {
+      "id": "am-073",
+      "session": 7,
+      "question": "Kos standar per unit adalah ...",
+      "options": [
+        "harga jual minimum per unit agar perusahaan mencapai titik impas",
+        "total kos dibagi total unit yang terjual",
+        "kos aktual rata-rata yang terjadi pada periode lalu",
+        "kos yang seharusnya dikeluarkan untuk menghasilkan satu unit produk jadi"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan kata 'seharusnya': standar adalah tolok ukur, bukan realisasi.",
+      "explanation": "Kos standar per unit adalah kos yang seharusnya terjadi untuk menghasilkan satu unit produk jadi, diperoleh dari harga standar dikalikan kuantitas standar, dan menjadi tolok ukur pengendalian kos. Kos aktual masa lalu bisa mengandung inefisiensi, harga jual impas adalah konsep KVL, dan kos per unit dihitung dari unit yang diproduksi, bukan yang terjual."
+    },
+    {
+      "id": "am-074",
+      "session": 7,
+      "question": "Standar untuk satu unit produk: bahan baku 2,5 kg @ Rp8.000 per kg dan tenaga kerja langsung 1,5 jam @ Rp20.000 per jam. Kos standar utama (bahan baku langsung + tenaga kerja langsung) per unit adalah ...",
+      "options": [
+        "Rp50.000",
+        "Rp112.000",
+        "Rp28.000",
+        "Rp62.000"
+      ],
+      "answer": 0,
+      "hint": "Untuk setiap input, kos standar = harga standar × kuantitas standar. Jumlahkan hasil kedua input.",
+      "explanation": "Bahan baku = 2,5 × Rp8.000 = Rp20.000; tenaga kerja = 1,5 × Rp20.000 = Rp30.000; total = Rp50.000. Menjumlahkan harga saja (Rp28.000) mengabaikan kuantitas standar, sedangkan Rp62.000 salah memasangkan kuantitas dan harga."
+    },
+    {
+      "id": "am-075",
+      "session": 7,
+      "question": "Standar yang dapat dicapai dalam kondisi operasi yang efisien, tetapi masih memberi kelonggaran untuk kerusakan mesin normal, waktu istirahat, dan keterampilan rata-rata pekerja disebut ...",
+      "options": [
+        "standar rekayasa maksimum",
+        "ideal standards",
+        "kos aktual historis",
+        "currently attainable standards"
+      ],
+      "answer": 3,
+      "hint": "Materi membagi standar menjadi dua jenis; satu menuntut kondisi sempurna, satu lagi realistis.",
+      "explanation": "Currently attainable standards dapat dicapai dalam kondisi efisien dengan memberi kelonggaran untuk kejadian normal seperti kerusakan mesin dan istirahat. Ideal standards hanya dapat dicapai dalam kondisi sempurna tanpa toleransi apa pun. Kos aktual historis bukan standar, dan standar rekayasa yang sangat ketat cenderung mendekati standar ideal."
+    },
+    {
+      "id": "am-076",
+      "session": 7,
+      "question": "Informasi mengenai tarif upah per jam sesuai kualifikasi tenaga kerja, untuk menetapkan harga standar tenaga kerja langsung, paling tepat diperoleh dari ...",
+      "options": [
+        "Departemen Penelitian dan Pengembangan",
+        "manajer personalia",
+        "manajer pemasaran",
+        "manajer pembelian"
+      ],
+      "answer": 1,
+      "hint": "Siapa yang paling mengetahui kualifikasi pekerja dan tarif upahnya?",
+      "explanation": "Untuk keputusan harga, materi menyebut tiga sumber: manajer akuntansi (pengalaman masa lalu), manajer pembelian (harga bahan dari vendor), dan manajer personalia (kualifikasi dan tarif upah tenaga kerja). Departemen Litbang adalah sumber keputusan kuantitas melalui studi rekayasa, sedangkan manajer pemasaran tidak menetapkan standar input produksi."
+    },
+    {
+      "id": "am-077",
+      "session": 7,
+      "question": "PT Kayu Indah membeli 5.000 kg bahan baku dengan harga Rp10.500 per kg (harga standar Rp10.000 per kg). Bahan yang dipakai 4.300 kg untuk memproduksi 1.000 unit, dengan kuantitas standar 4 kg per unit. Variansi harga dicatat pada saat pembelian. Variansi harga bahan baku (materials price variance) adalah ...",
+      "options": [
+        "Rp2.150.000 tidak menguntungkan (unfavorable)",
+        "Rp3.000.000 tidak menguntungkan (unfavorable)",
+        "Rp2.500.000 menguntungkan (favorable)",
+        "Rp2.500.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 3,
+      "hint": "Variansi harga = (harga aktual − harga standar) × kuantitas. Kuantitas mana yang dipakai jika variansi dicatat saat pembelian?",
+      "explanation": "Karena dicatat saat pembelian, kuantitas yang dipakai adalah kuantitas yang dibeli: (Rp10.500 − Rp10.000) × 5.000 kg = Rp2.500.000. Harga aktual lebih tinggi dari standar sehingga unfavorable. Memakai 4.300 kg (kuantitas yang digunakan) menghasilkan Rp2.150.000, dan Rp3.000.000 adalah variansi pemakaian, bukan variansi harga."
+    },
+    {
+      "id": "am-078",
+      "session": 7,
+      "question": "PT Kayu Indah membeli 5.000 kg bahan baku dengan harga Rp10.500 per kg (harga standar Rp10.000 per kg). Bahan yang dipakai 4.300 kg untuk memproduksi 1.000 unit, dengan kuantitas standar 4 kg per unit. Variansi harga dicatat pada saat pembelian. Variansi pemakaian bahan baku (materials usage variance) adalah ...",
+      "options": [
+        "Rp10.000.000 tidak menguntungkan (unfavorable)",
+        "Rp3.000.000 menguntungkan (favorable)",
+        "Rp3.000.000 tidak menguntungkan (unfavorable)",
+        "Rp3.150.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 2,
+      "hint": "Variansi pemakaian membandingkan kuantitas yang benar-benar dipakai dengan kuantitas standar untuk output aktual, dinilai dengan harga standar.",
+      "explanation": "Kuantitas standar = 1.000 unit × 4 kg = 4.000 kg. MUV = (4.300 − 4.000) × Rp10.000 = Rp3.000.000, unfavorable karena pemakaian melebihi standar. Menilai dengan harga aktual (Rp3.150.000) mencampur efek harga, dan memakai kuantitas yang dibeli (5.000 kg) keliru karena bahan yang dibeli belum tentu dipakai."
+    },
+    {
+      "id": "am-079",
+      "session": 7,
+      "question": "PT Kaos Bintang menetapkan standar tenaga kerja langsung 0,2 jam per kaos dengan tarif Rp25.000 per jam. Bulan ini diproduksi 3.000 kaos dengan 640 jam kerja aktual dan tarif aktual Rp27.000 per jam. Variansi tarif tenaga kerja langsung (labor rate variance) adalah ...",
+      "options": [
+        "Rp1.280.000 tidak menguntungkan (unfavorable)",
+        "Rp2.280.000 tidak menguntungkan (unfavorable)",
+        "Rp1.280.000 menguntungkan (favorable)",
+        "Rp1.200.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 0,
+      "hint": "Variansi tarif = (tarif aktual − tarif standar) × jam aktual.",
+      "explanation": "LRV = (Rp27.000 − Rp25.000) × 640 jam aktual = Rp1.280.000, unfavorable karena tarif aktual lebih tinggi. Memakai jam standar (600 jam) menghasilkan Rp1.200.000 dan keliru, sedangkan Rp2.280.000 adalah total variansi tenaga kerja (tarif + efisiensi)."
+    },
+    {
+      "id": "am-080",
+      "session": 7,
+      "question": "PT Kaos Bintang menetapkan standar tenaga kerja langsung 0,2 jam per kaos dengan tarif Rp25.000 per jam. Bulan ini diproduksi 3.000 kaos dengan 640 jam kerja aktual dan tarif aktual Rp27.000 per jam. Variansi efisiensi tenaga kerja langsung (labor efficiency variance) adalah ...",
+      "options": [
+        "Rp1.000.000 tidak menguntungkan (unfavorable)",
+        "Rp1.000.000 menguntungkan (favorable)",
+        "Rp2.280.000 tidak menguntungkan (unfavorable)",
+        "Rp1.080.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 0,
+      "hint": "Hitung jam standar untuk output aktual terlebih dahulu, lalu bandingkan dengan jam aktual dan nilai dengan tarif standar.",
+      "explanation": "Jam standar = 3.000 × 0,2 = 600 jam. LEV = (640 − 600) × Rp25.000 = Rp1.000.000, unfavorable karena jam aktual melebihi standar. Menilai dengan tarif aktual (Rp1.080.000) mencampur efek tarif. Cek: LRV Rp1.280.000 + LEV Rp1.000.000 = total variansi Rp2.280.000."
+    },
+    {
+      "id": "am-081",
+      "session": 7,
+      "question": "Kos overhead pabrik sering dianggap sumber masalah dalam penentuan kos produksi karena karakteristiknya, yaitu ...",
+      "options": [
+        "jumlahnya kecil dan stabil dari bulan ke bulan",
+        "seluruhnya terdiri atas bahan baku langsung dan upah langsung",
+        "bersifat campuran, insidental, fluktuatif, periodik, dan signifikan",
+        "selalu bersifat variabel dan mudah ditelusuri ke setiap unit produk"
+      ],
+      "answer": 2,
+      "hint": "Bayangkan overhead seperti listrik, perbaikan mesin, dan penyusutan: apakah sifatnya sederhana dan mudah ditelusuri?",
+      "explanation": "Materi menyebut lima karakteristik overhead: campuran, insidental, fluktuatif, periodik, dan signifikan; karena itu overhead sulit dibebankan dan standarnya harus dipisah menjadi variabel dan tetap. Overhead justru tidak mudah ditelusuri ke unit produk, tidak selalu kecil dan stabil, dan tidak mencakup bahan baku langsung maupun upah langsung."
+    },
+    {
+      "id": "am-082",
+      "session": 7,
+      "question": "Overhead tetap dianggarkan Rp120.000.000 dengan volume denominator 40.000 jam standar. Jam standar yang diperbolehkan untuk output aktual 36.000 jam, dan overhead tetap aktual Rp124.000.000. Variansi volume overhead tetap adalah ...",
+      "options": [
+        "Rp12.000.000 menguntungkan (favorable)",
+        "Rp4.000.000 tidak menguntungkan (unfavorable)",
+        "Rp12.000.000 tidak menguntungkan (unfavorable)",
+        "Rp16.000.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 2,
+      "hint": "Tarif overhead tetap = anggaran ÷ jam denominator. Variansi volume = overhead tetap dianggarkan − overhead tetap dibebankan (jam standar × tarif).",
+      "explanation": "Tarif = Rp120.000.000 ÷ 40.000 = Rp3.000 per jam; dibebankan = 36.000 × Rp3.000 = Rp108.000.000. Variansi volume = Rp120.000.000 − Rp108.000.000 = Rp12.000.000, unfavorable karena kapasitas yang terpakai di bawah denominator. Rp4.000.000 adalah variansi pengeluaran (aktual − anggaran), dan Rp16.000.000 adalah total variansi overhead tetap."
+    },
+    {
+      "id": "am-083",
+      "session": 7,
+      "question": "Tarif standar overhead variabel Rp5.000 per jam tenaga kerja langsung. Jam aktual 10.500 jam, jam standar untuk output aktual 10.000 jam, dan overhead variabel aktual Rp54.600.000. Variansi efisiensi overhead variabel adalah ...",
+      "options": [
+        "Rp4.600.000 tidak menguntungkan (unfavorable)",
+        "Rp2.500.000 tidak menguntungkan (unfavorable)",
+        "Rp2.500.000 menguntungkan (favorable)",
+        "Rp2.100.000 tidak menguntungkan (unfavorable)"
+      ],
+      "answer": 1,
+      "hint": "Variansi efisiensi overhead variabel dihitung seperti variansi efisiensi tenaga kerja: selisih jam aktual dan jam standar dikali tarif standar.",
+      "explanation": "Variansi efisiensi = (10.500 − 10.000) × Rp5.000 = Rp2.500.000, unfavorable karena jam aktual melebihi standar. Variansi pengeluaran = Rp54.600.000 − (10.500 × Rp5.000) = Rp2.100.000, dan total variansi overhead variabel = Rp54.600.000 − (10.000 × Rp5.000) = Rp4.600.000; keduanya bukan variansi efisiensi."
+    },
+    {
+      "id": "am-084",
+      "session": 7,
+      "question": "Pada akhir periode, variansi overhead yang jumlahnya material diperlakukan dengan cara ...",
+      "options": [
+        "langsung ditutup seluruhnya ke Kos Produk Terjual",
+        "dibiarkan sebagai saldo akun overhead untuk periode berikutnya",
+        "dicatat sebagai pendapatan atau beban di luar usaha",
+        "dialokasikan secara prorata ke Sediaan Barang Dalam Proses, Sediaan Barang Jadi, dan Kos Produk Terjual"
+      ],
+      "answer": 3,
+      "hint": "Perlakuannya dibedakan menurut material atau tidaknya variansi.",
+      "explanation": "Menurut materi, variansi overhead yang tidak material langsung ditutup ke kos produk terjual, sedangkan yang material dibagi prorata ke Sediaan Barang Dalam Proses, Sediaan Barang Jadi, dan Kos Produk Terjual. Akun overhead aktual dan dibebankan harus ditutup setiap akhir periode, dan variansi produksi bukan pos di luar usaha."
+    },
+    {
+      "id": "am-085",
+      "session": 8,
+      "question": "Berdasarkan jangka waktunya, keputusan taktis tergolong ...",
+      "options": [
+        "keputusan jangka pendek, bersama keputusan rutin dan keputusan nonrutin",
+        "keputusan yang tidak memerlukan informasi kos",
+        "keputusan jangka panjang, bersama keputusan strategik",
+        "keputusan jangka panjang yang selalu bersifat rutin"
+      ],
+      "answer": 0,
+      "hint": "Materi membagi keputusan menjadi jangka panjang dan jangka pendek; keputusan strategik berada di satu sisi.",
+      "explanation": "Materi membagi keputusan menjadi jangka panjang (keputusan strategik) dan jangka pendek (keputusan rutin, taktis, dan nonrutin). Keputusan taktis seperti make-or-buy dan pesanan khusus justru sangat bergantung pada informasi kos yang relevan, sehingga pilihan yang menyebutnya jangka panjang atau tanpa informasi kos keliru."
+    },
+    {
+      "id": "am-086",
+      "session": 8,
+      "question": "Dalam model pengambilan keputusan taktis, setelah mengidentifikasi kos dan manfaat yang berkaitan dengan setiap alternatif, langkah berikutnya adalah ...",
+      "options": [
+        "mengidentifikasi berbagai alternatif",
+        "mendefinisikan masalah",
+        "mengumpulkan data serta menjumlahkan kos dan manfaat yang relevan untuk tiap alternatif",
+        "mengambil keputusan"
+      ],
+      "answer": 2,
+      "hint": "Susun ulang keenam langkah model keputusan taktis dari awal sampai akhir, lalu cari langkah yang tepat berada setelah kos dan manfaat diidentifikasi.",
+      "explanation": "Langkahnya: (1) mendefinisikan masalah, (2) mengidentifikasi alternatif, (3) mengidentifikasi kos dan manfaat tiap alternatif, (4) mengumpulkan data dan menjumlahkan kos serta manfaat yang relevan, (5) mempertimbangkan faktor kualitatif, dan (6) mengambil keputusan. Mendefinisikan masalah dan mengidentifikasi alternatif terjadi sebelumnya, sedangkan mengambil keputusan adalah langkah terakhir."
+    },
+    {
+      "id": "am-087",
+      "session": 8,
+      "question": "PT Maju Elektrik membutuhkan 10.000 unit komponen per tahun. Kos produksi sendiri per unit Rp60.000, terdiri atas bahan baku Rp25.000, tenaga kerja langsung Rp15.000, overhead variabel Rp8.000, dan overhead tetap dialokasikan Rp12.000 (tetap terjadi walaupun komponen dibeli). Pemasok menawarkan harga Rp55.000 per unit. Keputusan yang tepat adalah ...",
+      "options": [
+        "Membeli dari pemasok, karena lebih hemat Rp50.000.000",
+        "Membeli dari pemasok, karena lebih hemat Rp70.000.000",
+        "Memproduksi sendiri, karena lebih hemat Rp70.000.000",
+        "Memproduksi sendiri, karena lebih hemat Rp50.000.000"
+      ],
+      "answer": 2,
+      "hint": "Bandingkan hanya kos yang dapat dihindari bila komponen dibeli. Overhead tetap yang tetap terjadi tidak relevan.",
+      "explanation": "Kos relevan membuat sendiri = Rp25.000 + Rp15.000 + Rp8.000 = Rp48.000 per unit; overhead tetap Rp12.000 tidak relevan karena tetap terjadi. Membeli Rp55.000 lebih mahal Rp7.000 per unit, sehingga memproduksi sendiri hemat Rp7.000 × 10.000 = Rp70.000.000. Membandingkan kos penuh Rp60.000 dengan harga pemasok menghasilkan keputusan keliru (beli, hemat Rp50.000.000)."
+    },
+    {
+      "id": "am-088",
+      "session": 8,
+      "question": "Perusahaan masih memiliki kapasitas menganggur. Seorang pelanggan menawarkan pesanan khusus 2.000 unit dengan harga Rp40.000 per unit. Kos variabel per unit Rp32.000, sedangkan kos penuh per unit Rp45.000 (termasuk alokasi kos tetap Rp13.000 yang tidak berubah karena pesanan ini). Keputusan yang tepat adalah ...",
+      "options": [
+        "Diterima, karena laba bertambah Rp16.000.000",
+        "Ditolak, karena rugi Rp26.000.000",
+        "Ditolak, karena rugi Rp10.000.000",
+        "Diterima, karena laba bertambah Rp80.000.000"
+      ],
+      "answer": 0,
+      "hint": "Dengan kapasitas menganggur, kos tetap tidak berubah. Bandingkan pendapatan tambahan dengan kos tambahan saja.",
+      "explanation": "Pendapatan tambahan = 2.000 × Rp40.000 = Rp80.000.000; kos tambahan = 2.000 × Rp32.000 = Rp64.000.000. Laba bertambah Rp16.000.000, jadi pesanan diterima. Menolak karena harga di bawah kos penuh keliru, sebab alokasi kos tetap Rp13.000 per unit tidak berubah; menganggap seluruh pendapatan sebagai laba juga keliru."
+    },
+    {
+      "id": "am-089",
+      "session": 8,
+      "question": "Lini produk C melaporkan penjualan Rp300.000.000, kos variabel Rp210.000.000, kos tetap langsung yang dapat dihindari Rp50.000.000, dan alokasi kos tetap umum Rp70.000.000 yang tetap terjadi walau lini C dihentikan. Laporan menunjukkan lini C rugi Rp30.000.000. Keputusan yang tepat adalah ...",
+      "options": [
+        "Dipertahankan, karena jika dihentikan laba perusahaan turun Rp90.000.000",
+        "Dipertahankan, karena jika dihentikan laba perusahaan turun Rp40.000.000",
+        "Dihentikan, karena laba perusahaan naik Rp40.000.000",
+        "Dihentikan, karena laba perusahaan naik Rp30.000.000"
+      ],
+      "answer": 1,
+      "hint": "Kos tetap umum yang dialokasikan tetap ada walaupun lini dihentikan. Hitung marjin yang benar-benar hilang bila lini C ditutup.",
+      "explanation": "Jika lini C dihentikan, perusahaan kehilangan marjin kontribusi Rp90.000.000 tetapi hanya menghemat kos tetap langsung Rp50.000.000, sehingga laba turun Rp40.000.000. Alokasi kos tetap umum Rp70.000.000 tidak relevan karena tetap terjadi. Kerugian Rp30.000.000 di laporan hanyalah akibat alokasi tersebut, dan Rp90.000.000 lupa memperhitungkan penghematan kos tetap langsung."
+    },
+    {
+      "id": "am-090",
+      "session": 8,
+      "question": "Produk K dihasilkan dari proses bersama dengan alokasi kos bersama Rp12.000 per unit. Sebanyak 5.000 unit dapat dijual pada titik pisah seharga Rp20.000, atau diproses lebih lanjut dengan kos tambahan Rp6.000 per unit lalu dijual Rp28.000. Keputusan yang tepat adalah ...",
+      "options": [
+        "Dijual pada titik pisah, karena kos bersama membuat pemrosesan lanjutan tidak menguntungkan",
+        "Diproses lebih lanjut, karena laba bertambah Rp40.000.000",
+        "Diproses lebih lanjut, karena laba bertambah Rp10.000.000",
+        "Dijual pada titik pisah, karena pemrosesan lanjutan rugi Rp50.000.000"
+      ],
+      "answer": 2,
+      "hint": "Kos bersama sudah terjadi sebelum titik pisah, apa pun keputusannya. Bandingkan tambahan pendapatan dengan tambahan kos pemrosesan.",
+      "explanation": "Tambahan pendapatan = Rp28.000 − Rp20.000 = Rp8.000 per unit; tambahan kos = Rp6.000; tambahan laba = Rp2.000 × 5.000 = Rp10.000.000. Kos bersama Rp12.000 tidak relevan karena tidak berbeda di antara kedua alternatif, dan Rp40.000.000 lupa mengurangkan kos pemrosesan tambahan."
+    },
+    {
+      "id": "am-091",
+      "session": 8,
+      "question": "Dalam analisis kos diferensial, kos yang sudah terjadi di masa lalu dan tidak dapat diubah oleh keputusan apa pun (sunk cost) ...",
+      "options": [
+        "hanya relevan untuk keputusan membuat sendiri atau membeli",
+        "tidak relevan karena jumlahnya tidak berbeda di antara alternatif keputusan",
+        "menjadi relevan bila jumlahnya material",
+        "harus selalu dimasukkan karena merupakan kos aktual"
+      ],
+      "answer": 1,
+      "hint": "Kos relevan adalah kos masa depan yang berbeda di antara alternatif.",
+      "explanation": "Kos yang relevan untuk keputusan taktis adalah kos masa depan yang berbeda di antara alternatif (kos diferensial). Sunk cost sudah terjadi dan sama untuk semua alternatif, sehingga tidak relevan berapa pun besarnya dan apa pun jenis keputusannya."
+    },
+    {
+      "id": "am-092",
+      "session": 8,
+      "question": "Jam mesin perusahaan terbatas. Produk A memiliki marjin kontribusi Rp30.000 per unit dan membutuhkan 3 jam mesin; produk B memiliki marjin kontribusi Rp24.000 per unit dan membutuhkan 2 jam mesin. Permintaan kedua produk melebihi kapasitas. Produk yang sebaiknya diprioritaskan adalah ...",
+      "options": [
+        "Produk A, karena marjin kontribusi per unitnya lebih tinggi",
+        "Produk B, karena kebutuhan jam mesinnya lebih sedikit sehingga kos tetapnya lebih rendah",
+        "Produk A dan B diproduksi dalam jumlah unit yang sama agar jam mesin terbagi rata",
+        "Produk B, karena marjin kontribusi per jam mesinnya Rp12.000, lebih tinggi daripada produk A Rp10.000"
+      ],
+      "answer": 3,
+      "hint": "Bila ada sumber daya terbatas, ukur marjin kontribusi per unit sumber daya yang langka, bukan per unit produk.",
+      "explanation": "Marjin per jam mesin: A = Rp30.000 ÷ 3 = Rp10.000; B = Rp24.000 ÷ 2 = Rp12.000. Dengan jam mesin terbatas, setiap jam menghasilkan laba lebih besar bila dipakai untuk B. Marjin per unit A yang lebih tinggi menyesatkan karena A memakai lebih banyak jam, dan kebutuhan jam mesin tidak mengubah kos tetap."
+    },
+    {
+      "id": "am-093",
+      "session": 8,
+      "question": "Dimensi kualitas yang mengukur kemudahan dalam merawat atau memperbaiki produk adalah ...",
+      "options": [
+        "reliability",
+        "durability",
+        "serviceability",
+        "aesthetics"
+      ],
+      "answer": 2,
+      "hint": "Bedakan dimensi tentang seberapa lama produk bertahan, seberapa andal produk berfungsi, seberapa menarik tampilannya, dan seberapa mudah produk ditangani saat rusak.",
+      "explanation": "Serviceability mengukur kemudahan merawat atau memperbaiki produk. Reliability adalah probabilitas produk berkinerja sesuai fungsinya selama jangka waktu tertentu, durability adalah lamanya fungsi produk bertahan, dan aesthetics berkaitan dengan penampilan produk."
+    },
+    {
+      "id": "am-094",
+      "session": 8,
+      "question": "Metode yang dapat digunakan untuk mengukur kos kualitas tersembunyi (hidden quality costs) adalah ...",
+      "options": [
+        "metode garis lurus, saldo menurun, dan unit produksi",
+        "metode FIFO, LIFO, dan rata-rata tertimbang",
+        "metode titik tertinggi–terendah, diagram pencar, dan kuadrat terkecil",
+        "metode multiplier, metode riset pasar, dan fungsi kerugian kualitas Taguchi"
+      ],
+      "answer": 3,
+      "hint": "Kos kualitas tersembunyi (misalnya kehilangan penjualan) tidak tercatat di akuntansi, sehingga perlu diestimasi dengan metode khusus.",
+      "explanation": "Kos kualitas yang dapat diobservasi diukur dari bukti transaksi dan catatan akuntansi, sedangkan kos tersembunyi diestimasi dengan metode multiplier, metode riset pasar, dan Taguchi quality loss function. Titik tertinggi–terendah adalah metode pemisahan kos campuran, FIFO/LIFO adalah metode persediaan, dan garis lurus adalah metode penyusutan."
+    },
+    {
+      "id": "am-095",
+      "session": 8,
+      "question": "Biaya perbaikan produk dalam masa garansi dan hilangnya penjualan akibat produk cacat yang sudah sampai ke tangan pelanggan termasuk kategori kos kualitas ...",
+      "options": [
+        "kos kegagalan eksternal (external failure cost)",
+        "kos kegagalan internal (internal failure cost)",
+        "kos penilaian (appraisal cost)",
+        "kos pencegahan (prevention cost)"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan kapan cacat itu ditemukan: sebelum atau sesudah produk dikirim ke pelanggan?",
+      "explanation": "Kos kegagalan eksternal timbul karena produk cacat ditemukan setelah sampai ke pelanggan, misalnya klaim garansi, retur, dan kehilangan penjualan. Kegagalan internal ditemukan sebelum produk dikirim (pengerjaan ulang, sisa), kos pencegahan dikeluarkan untuk mencegah cacat (pelatihan, desain), dan kos penilaian untuk mendeteksi cacat (inspeksi, pengujian)."
+    },
+    {
+      "id": "am-096",
+      "session": 8,
+      "question": "Salah satu alasan perusahaan melakukan desentralisasi adalah ...",
+      "options": [
+        "memudahkan perolehan dan pemanfaatan informasi lokal oleh manajer yang paling dekat dengan masalah",
+        "melindungi segmen dari persaingan dan kekuatan pasar",
+        "mengurangi kebutuhan pelatihan dan motivasi bagi manajer segmen",
+        "memusatkan seluruh wewenang keputusan pada manajer level paling atas"
+      ],
+      "answer": 0,
+      "hint": "Desentralisasi berarti sebagian wewenang dilimpahkan ke manajer di level bawah. Apa keuntungannya?",
+      "explanation": "Alasan desentralisasi menurut materi: kemudahan memperoleh dan memanfaatkan informasi lokal, memberikan fokus pada manajemen pusat, melatih dan memotivasi manajer segmen, serta mendorong kompetisi sehat dan membuka segmen pada kekuatan pasar. Memusatkan wewenang adalah ciri sentralisasi, sedangkan dua pilihan lainnya bertolak belakang dengan alasan desentralisasi."
+    },
+    {
+      "id": "am-097",
+      "session": 8,
+      "question": "Manajer suatu divisi bertanggung jawab atas pendapatan, kos, dan juga keputusan investasi aset di divisinya. Divisi tersebut merupakan ...",
+      "options": [
+        "pusat laba (profit center)",
+        "pusat biaya (cost center)",
+        "pusat investasi (investment center)",
+        "pusat pendapatan (revenue center)"
+      ],
+      "answer": 2,
+      "hint": "Lihat cakupan tanggung jawabnya: apakah hanya kos, hanya pendapatan, laba, atau sampai ke aset yang diinvestasikan?",
+      "explanation": "Pusat investasi bertanggung jawab atas pendapatan, kos, dan investasi aset sehingga kinerjanya dinilai dengan ukuran seperti tingkat pengembalian atas investasi. Pusat laba bertanggung jawab atas pendapatan dan kos tanpa keputusan investasi, pusat biaya hanya atas kos, dan pusat pendapatan hanya atas pendapatan."
+    },
+    {
+      "id": "am-098",
+      "session": 8,
+      "question": "Kondisi yang diperlukan agar akuntansi pertanggungjawaban berhasil diterapkan dalam suatu organisasi antara lain ...",
+      "options": [
+        "sentralisasi seluruh wewenang, audit eksternal, dan laporan keuangan konsolidasi",
+        "struktur organisasi, anggaran, penggolongan biaya, sistem akuntansi, dan sistem pelaporan biaya",
+        "zero defect, just in time, dan lean manufacturing",
+        "harga jual tetap, produk tunggal, dan bauran penjualan konstan"
+      ],
+      "answer": 1,
+      "hint": "Akuntansi pertanggungjawaban mengaitkan sistem akuntansi dengan pusat-pusat pertanggungjawaban. Apa yang dibutuhkan agar kaitan itu berjalan?",
+      "explanation": "Materi menyebut kondisi pendukung akuntansi pertanggungjawaban: struktur organisasi (yang memperjelas wewenang dan tanggung jawab), anggaran, penggolongan biaya, sistem akuntansi, dan sistem pelaporan biaya. Sentralisasi justru bertentangan dengan pelimpahan tanggung jawab, harga tetap dan bauran konstan adalah asumsi KVL, sedangkan zero defect dan JIT adalah tema perkembangan akuntansi manajemen."
+    },
+    {
+      "id": "am-099",
+      "session": 8,
+      "question": "Prinsip penyajian laporan untuk manajemen yang menekankan agar laporan memusatkan perhatian manajemen pada penyimpangan signifikan dari rencana disebut prinsip ...",
+      "options": [
+        "keterbandingan",
+        "peringkasan",
+        "pertanggungjawaban",
+        "manajemen pengecualian (management by exception)"
+      ],
+      "answer": 3,
+      "hint": "Manajer sibuk; yang perlu disorot adalah hal yang 'tidak biasa'.",
+      "explanation": "Prinsip management by exception membuat laporan menyorot penyimpangan signifikan sehingga manajer tidak perlu memeriksa semua hal yang berjalan sesuai rencana. Prinsip keterbandingan menyajikan angka yang dapat dibandingkan (misalnya dengan anggaran), peringkasan menyajikan informasi secara ringkas, dan pertanggungjawaban menyesuaikan laporan dengan pihak yang bertanggung jawab."
+    },
+    {
+      "id": "am-100",
+      "session": 8,
+      "question": "Laporan pengendalian periode berjalan dan laporan analitis termasuk dalam kelompok laporan untuk manajemen yang disebut ...",
+      "options": [
+        "laporan keuangan untuk pihak eksternal",
+        "laporan-laporan pengawasan (control report)",
+        "laporan-laporan perencanaan (planning report)",
+        "laporan-laporan informasi (information report)"
+      ],
+      "answer": 1,
+      "hint": "Tiga kelompok laporan menurut fungsi atau tujuan: perencanaan, pengawasan, dan informasi.",
+      "explanation": "Laporan untuk manajemen menurut fungsi atau tujuan dibagi menjadi laporan perencanaan, laporan pengawasan, dan laporan informasi. Laporan pengawasan (control report) terdiri atas laporan pengendalian periode berjalan dan laporan analitis. Laporan perencanaan berisi rencana jangka pendek, studi khusus segmen, dan rencana jangka menengah/panjang, sedangkan laporan keuangan eksternal bukan bagian klasifikasi ini."
+    }
+  ]
+}

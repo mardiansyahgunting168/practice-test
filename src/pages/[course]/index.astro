@@ -1,0 +1,184 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { courses, type Course } from '../../lib/courses';
+import { href } from '../../lib/links';
+
+export function getStaticPaths() {
+  return courses.map((course) => ({ params: { course: course.slug }, props: { course } }));
+}
+
+const { course } = Astro.props as { course: Course };
+const countBySession = (n: number) => course.questions.filter((q) => q.session === n).length;
+---
+
+<Layout title={course.title} description={course.description} back={{ label: 'Semua mata kuliah', path: '' }}>
+  <span class="tag">{course.code}</span>
+  <h1 class="title">{course.title}</h1>
+  <p class="muted">{course.description}</p>
+
+  <div class="card cta">
+    <div>
+      <strong>Latihan {course.questions.length} soal</strong>
+      <p class="muted small">Pilihan ganda. Salah? Langsung ada hint &amp; logika jawabannya.</p>
+    </div>
+    <a class="btn primary" href={href(`${course.slug}/latihan/`)}>Mulai latihan</a>
+  </div>
+
+  <h2 class="section-title">Materi per sesi</h2>
+  <p class="muted small">Ketuk sesi untuk membuka ringkasannya.</p>
+
+  <div class="sessions">
+    {
+      course.sessions.map((s) => (
+        <details class="session" id={`sesi-${s.number}`}>
+          <summary>
+            <span class="num">Sesi {s.number}</span>
+            <span class="s-title">{s.title}</span>
+          </summary>
+          <div class="body">
+            {s.summary.map((p) => (
+              <p>{p}</p>
+            ))}
+
+            <h3>Poin penting</h3>
+            <ul>
+              {s.keyPoints.map((k) => (
+                <li>{k}</li>
+              ))}
+            </ul>
+
+            {s.formulas && s.formulas.length > 0 && (
+              <>
+                <h3>Rumus</h3>
+                <dl class="formulas">
+                  {s.formulas.map((f) => (
+                    <div>
+                      <dt>{f.name}</dt>
+                      <dd>{f.formula}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </>
+            )}
+
+            {s.links.length > 0 && (
+              <>
+                <h3>Tautan belajar</h3>
+                <ul class="links">
+                  {s.links.map((l) => (
+                    <li>
+                      <a href={l.url} target="_blank" rel="noopener noreferrer">
+                        {l.label} ↗
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+
+            {countBySession(s.number) > 0 && (
+              <a class="btn block" href={`${href(`${course.slug}/latihan/`)}?sesi=${s.number}`}>
+                Latihan soal sesi {s.number} ({countBySession(s.number)} soal)
+              </a>
+            )}
+          </div>
+        </details>
+      ))
+    }
+  </div>
+</Layout>
+
+<style>
+  .title {
+    margin-top: 0.6rem;
+  }
+  .cta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem 1rem;
+    margin: 1.5rem 0 2rem;
+  }
+  .cta p {
+    margin: 0.2rem 0 0;
+  }
+  .section-title {
+    margin-bottom: 0.25rem;
+  }
+  .sessions {
+    border-top: 1px solid var(--line);
+  }
+  .session {
+    border-bottom: 1px solid var(--line);
+  }
+  .session summary {
+    display: flex;
+    gap: 0.9rem;
+    align-items: baseline;
+    padding: 1rem 0;
+    cursor: pointer;
+    list-style: none;
+    font-weight: 600;
+  }
+  .session summary::-webkit-details-marker {
+    display: none;
+  }
+  .session summary::after {
+    content: '+';
+    margin-left: auto;
+    font-weight: 400;
+    font-size: 1.3rem;
+    line-height: 1;
+  }
+  .session[open] summary::after {
+    content: '−';
+  }
+  .num {
+    flex: none;
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-weight: 500;
+    min-width: 3.6rem;
+  }
+  .body {
+    padding: 0 0 1.5rem;
+  }
+  .body h3 {
+    font-size: 1rem;
+    margin-top: 1.25rem;
+  }
+  .body ul {
+    padding-left: 1.2rem;
+    margin: 0 0 0.75rem;
+  }
+  .body li {
+    margin-bottom: 0.35rem;
+  }
+  .formulas {
+    margin: 0 0 1rem;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .formulas div {
+    background: var(--soft);
+    border-radius: 10px;
+    padding: 0.7rem 0.9rem;
+  }
+  .formulas dt {
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .formulas dd {
+    margin: 0.15rem 0 0;
+    font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+  .links a {
+    overflow-wrap: anywhere;
+  }
+  .body .btn {
+    margin-top: 1rem;
+  }
+</style>

@@ -1,0 +1,1761 @@
+{
+  "slug": "manajemen-rantai-pasokan",
+  "title": "Manajemen Rantai Pasokan",
+  "code": "EKMA4371",
+  "description": "Mata kuliah 3 SKS yang mempelajari konsep manajemen rantai pasokan: distribusi dan transportasi, peramalan permintaan, persediaan, strategi dan kolaborasi, risiko dan gangguan rantai pasok, tingkat ketersediaan produk optimal, serta teknologi informasi dalam rantai pasokan.",
+  "sessions": [
+    {
+      "number": 1,
+      "title": "Pengantar Manajemen Rantai Pasokan",
+      "summary": [
+        "Rantai pasok tidak hanya terdiri atas pabrik dan pemasok, tetapi juga perusahaan transportasi, gudang, retailer, bahkan konsumen. Di dalam satu organisasi (misalnya pabrik), rantai pasok mencakup semua fungsi yang menerima dan memenuhi permintaan konsumen: pengembangan produk baru, pemasaran, operasi, distribusi, keuangan, dan layanan pelanggan.",
+        "Manajemen rantai pasok (supply chain management) adalah usaha mengoordinasikan dan mengintegrasikan aktivitas yang terkait dengan produk di dalam rantai pasok untuk meningkatkan efisiensi operasi, kualitas, dan layanan pelanggan sehingga semua organisasi yang berkolaborasi memperoleh keunggulan bersaing yang berkelanjutan. Tujuannya: biaya minimum dan tingkat pelayanan maksimum. Menurut Hugos (2011), keputusan dalam rantai pasok mencakup lima bidang utama: produksi, persediaan, lokasi, transportasi, dan informasi.",
+        "Proses bisnis rantai pasok meliputi delapan proses: Customer Relationship Management, Customer Service Management, Demand Management, Customer Demand Fulfillment, Manufacturing Flow Management, Procurement, Pengembangan Produk dan Komersialisasi, serta Retur. Setiap proses punya fokus berbeda, misalnya Demand Management menyeimbangkan kebutuhan pelanggan dengan kemampuan pasokan, sedangkan Procurement membina hubungan jangka panjang (win-win) dengan pemasok.",
+        "Kinerja rantai pasok sering dikaitkan dengan ukuran keuangan. Pertimbangan pengelolaan rantai pasok meliputi sasaran lingkup pasar, perilaku pembelian pelanggan, dan tipe distribusi (intensif, selektif, eksklusif), serta sembilan karakteristik produk. Pemain utama rantai pasok tersusun dari supplier, manufacturer, distributor, retail outlet, hingga customer (chain 1-5).",
+        "Persediaan diukur dengan tiga bentuk dasar: nilai agregat rata-rata persediaan, minggu pasokan, dan perputaran persediaan. Contoh: persediaan rata-rata Rp20 juta dengan penjualan (at cost) Rp100 juta per tahun dan 52 minggu kerja menghasilkan 10,4 minggu pasokan dan perputaran 5 kali per tahun."
+      ],
+      "keyPoints": [
+        "Tujuan manajemen rantai pasok: mencapai biaya minimum dan tingkat pelayanan maksimum.",
+        "Lima bidang keputusan rantai pasok (Hugos, 2011): produksi, persediaan, lokasi, transportasi, informasi.",
+        "Jenis persediaan dalam rantai pasok: bahan baku, barang setengah jadi (work in process), barang komoditas, dan barang proyek.",
+        "Delapan proses bisnis: CRM, Customer Service Management, Demand Management, Customer Demand Fulfillment, Manufacturing Flow Management, Procurement, Pengembangan Produk & Komersialisasi, Retur.",
+        "Distribusi intensif = dijual ke sebanyak mungkin retail/grosir; selektif = toko terbatas; eksklusif = satu toko diberi hak tunggal di suatu daerah (meningkatkan image dan memungkinkan harga tinggi).",
+        "Tujuan pengukuran kinerja: penyampaian fisik lancar (persediaan tidak terlalu tinggi), streamlining information flow, dan cash flow yang baik di setiap saluran.",
+        "Pemain utama: supplier (chain 1), manufacturer yang mengonversi/menyelesaikan barang (chain 2), distributor/wholesaler (chain 3), retail outlet (chain 4), customer sebagai end-user (chain 5).",
+        "Minggu pasokan = nilai agregat rata-rata persediaan ÷ penjualan per minggu (at cost); perputaran persediaan = penjualan tahunan (at cost) ÷ nilai agregat rata-rata persediaan."
+      ],
+      "formulas": [
+        {
+          "name": "Minggu pasokan",
+          "formula": "Nilai agregat rata-rata persediaan ÷ Penjualan per minggu (berdasarkan biaya)"
+        },
+        {
+          "name": "Perputaran persediaan",
+          "formula": "Penjualan tahunan (berdasarkan biaya) ÷ Nilai agregat rata-rata persediaan"
+        }
+      ],
+      "links": [
+        {
+          "label": "Blog: Pengertian dan Manfaat Manajemen Rantai Pasokan",
+          "url": "https://www.hashmicro.com/id/blog/supply-chain-management/"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Distribusi dan Transportasi",
+      "summary": [
+        "Distribusi adalah langkah-langkah untuk memindahkan dan menyimpan produk dari tahap pemasok sampai tahap konsumen. Struktur jaringan distribusi dipengaruhi oleh response time, product variety, product availability, customer experience, dan time to market. Kegiatan operasional yang menghubungkan produksi dan distribusi meliputi desain produk, penjadwalan produksi, manajemen pemesanan, dan penjadwalan penyerahan.",
+        "Penjadwalan produksi menyeimbangkan sasaran yang saling bersaing: pemanfaatan skala ekonomi, tingkat persediaan rendah, dan layanan terbaik bagi pelanggan. Penjadwalan penyerahan mengenal dua metode: penyerahan langsung (jalur terpendek, koordinasi sederhana) dan penyerahan milk run (dari satu titik awal ke beberapa titik penerima secara berurutan).",
+        "Model pasar dibagi menjadi empat kuadran berdasarkan permintaan dan penawaran: pasar berkembang (permintaan dan penawaran rendah serta tidak pasti), pasar tumbuh (permintaan lebih tinggi dari persediaan; pelanggan mau membayar premi untuk keandalan), pasar mapan (permintaan dan penawaran tinggi dan dapat diramalkan), dan pasar dewasa (persediaan lebih tinggi dari permintaan/oversupply). Pencapaiannya diukur dengan layanan pelanggan, efisiensi internal, fleksibilitas permintaan, dan pengembangan produk.",
+        "Ada lima model generik distribusi produk: drop shipping, direct shipping and in-transit merge, distributor storage with package carrier delivery, distributor storage with last mile delivery, dan manufacturer/distributor storage with customer pickup. Desain jaringan rantai pasok memutuskan peran fasilitas, lokasi fasilitas, alokasi kapasitas, serta alokasi pasar dan pasokan; dipengaruhi faktor strategik, teknologi, makroekonomi, politik, infrastruktur, pesaing, waktu respon, serta biaya logistik dan fasilitas. Kerangka desainnya terdiri atas empat fase: strategi rantai pasok, konfigurasi fasilitas regional, lokasi yang diinginkan, dan pemilihan lokasi.",
+        "Ada lima mode transportasi dasar: jalan darat (fleksibel), kereta api (murah tetapi perlu truk untuk sampai tujuan), air (kapasitas besar dan murah, tidak semua area terjangkau), pipa (khusus cair/gas, tanpa kemasan, biaya kirim murah tetapi pembangunan mahal), dan udara (cepat tetapi mahal). Value density (nilai barang per satuan berat) dipakai untuk menentukan di mana barang disimpan dan bagaimana dikirim, seperti kasus Intel memilih pengiriman mikroprosesor lewat udara atau darat."
+      ],
+      "keyPoints": [
+        "Distribusi = memindahkan dan menyimpan produk dari tahap pemasok sampai konsumen; muncul di setiap pergantian tahap rantai pasok.",
+        "Penjadwalan produksi menyeimbangkan skala ekonomi, persediaan rendah, dan layanan terbaik bagi pelanggan.",
+        "Penyerahan langsung: jalur terpendek, koordinasi sederhana. Milk run: dari satu titik awal ke beberapa titik penerima dalam satu rute.",
+        "Kuadran pasar: (1) berkembang, (2) tumbuh, (3) mapan, (4) dewasa.",
+        "Kategori pengukuran pasar: layanan pelanggan, efisiensi internal, fleksibilitas permintaan, pengembangan produk.",
+        "Desain jaringan: peran fasilitas, lokasi fasilitas, alokasi kapasitas, alokasi pasar dan pasokan.",
+        "Fase desain jaringan: I strategi rantai pasok, II konfigurasi fasilitas regional, III lokasi yang diinginkan, IV pemilihan lokasi (lokasi pasti + alokasi kapasitas).",
+        "Lima bidang pengendalian biaya logistik: renegosiasi tarif, kurangi biaya transportasi, rampingkan pengiriman/penerimaan, bekerja lebih dekat dengan pemasok, teknologi baru.",
+        "Lima mode transportasi: darat, kereta api, air, pipa, udara.",
+        "Value density = nilai barang per satuan berat; dasar keputusan lokasi simpan dan cara pengiriman."
+      ],
+      "formulas": [
+        {
+          "name": "Value density",
+          "formula": "Nilai barang ÷ Berat barang (nilai per satuan berat)"
+        }
+      ],
+      "links": [
+        {
+          "label": "Blog: Model Jaringan Distribusi",
+          "url": "https://supplychainindonesia.com/model-jaringan-distribusi-dalam-rantai-pasok/"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Peramalan Permintaan",
+      "summary": [
+        "Peramalan adalah gabungan seni dan ilmu untuk memprediksi kejadian masa datang berdasarkan kejadian masa lalu. Peramalan berkaitan erat dengan pengelolaan permintaan, yang bertujuan mengoordinasikan dan mengawasi sumber permintaan agar sistem produksi efisien dan produk terkirim tepat waktu. Permintaan dibedakan menjadi permintaan terikat (dependent demand, disebabkan permintaan produk lain) dan permintaan bebas (independent demand), serta dipengaruhi faktor internal dan eksternal.",
+        "Pola permintaan ada tiga: tren (naik/turun bertahap jangka panjang), siklus (naik-turun berulang lebih dari satu tahun), dan musiman (berulang periodik jangka pendek). Karakteristik peramalan: selalu mengandung kesalahan, jangka panjang kurang akurat dibanding jangka pendek, peramalan agregat lebih akurat dari disagregat, dan semakin jauh dari pelanggan distorsi informasi makin besar (bullwhip effect). Kekurangan peramalan diakomodasi dengan teknik yang lebih baik, fleksibilitas operasi, dan menurunkan lead time.",
+        "Pendekatan peramalan terdiri atas kualitatif (subjektif, cocok saat data historis sedikit) dan kuantitatif (model matematis berdasarkan data historis/sebab-akibat). Teknik kualitatif (Heizer & Render): jury of executive opinion, metode Delphi, sales force composite, dan consumer market survey. Teknik kuantitatif: naive approach, moving average, exponential smoothing (time series), serta trend projection dan regresi linier (associative/causal).",
+        "Moving average merata-ratakan n data terakhir; weighted moving average memberi bobot lebih besar pada data terbaru (jumlah bobot = 1); exponential smoothing memakai rumus Ft = Ft-1 + α(At-1 − Ft-1). Trend projection memakai metode least-square ŷ = a + bx dengan x = waktu, sedangkan regresi linier (berganda) memakai variabel bebas selain waktu, misalnya pendapatan atau suku bunga.",
+        "Akurasi peramalan dinilai dari kesalahan (error = aktual − ramalan) dengan MAD (rata-rata kesalahan absolut), MSE (rata-rata kesalahan kuadrat), dan MAPE (rata-rata persentase kesalahan absolut). Metode atau nilai α terbaik adalah yang menghasilkan MAD, MSE, dan MAPE terkecil."
+      ],
+      "keyPoints": [
+        "Permintaan terikat (dependent) disebabkan permintaan produk lain; permintaan bebas (independent) tidak terikat produk lain.",
+        "Pola permintaan: tren, siklus (> 1 tahun, berulang), musiman (periodik jangka pendek).",
+        "Peramalan selalu salah; jangka panjang kurang akurat; agregat lebih akurat dari disagregat; makin jauh dari pelanggan makin besar distorsi.",
+        "Kualitatif: jury of executive opinion, Delphi (hindari dominasi individu; peserta: pengambil keputusan, staf, responden), sales force composite, consumer market survey.",
+        "Kuantitatif: naive approach, moving average, exponential smoothing, trend projection, regresi linier (associative).",
+        "Time series: masa depan fungsi dari masa lalu; associative/causal: memasukkan variabel lain yang memengaruhi permintaan.",
+        "Error = aktual − ramalan (et = At − Ft).",
+        "Ukuran akurasi: MAD, MSE, MAPE — pilih metode/α dengan nilai terkecil."
+      ],
+      "formulas": [
+        {
+          "name": "Naive approach",
+          "formula": "Ft+1 = At (ramalan = permintaan periode terakhir)"
+        },
+        {
+          "name": "Moving average",
+          "formula": "Ft = Σ(permintaan n periode terakhir) ÷ n"
+        },
+        {
+          "name": "Weighted moving average",
+          "formula": "Ft = w1·At-1 + w2·At-2 + … + wn·At-n, dengan Σw = 1"
+        },
+        {
+          "name": "Exponential smoothing",
+          "formula": "Ft = Ft-1 + α(At-1 − Ft-1)"
+        },
+        {
+          "name": "Trend projection / regresi linier",
+          "formula": "ŷ = a + bx; b = (Σxy − n·x̄·ȳ) ÷ (Σx² − n·x̄²); a = ȳ − b·x̄"
+        },
+        {
+          "name": "Regresi linier berganda",
+          "formula": "ŷ = a + b1x1 + b2x2"
+        },
+        {
+          "name": "Kesalahan peramalan",
+          "formula": "et = At − Ft"
+        },
+        {
+          "name": "MAD",
+          "formula": "Σ|At − Ft| ÷ n"
+        },
+        {
+          "name": "MSE",
+          "formula": "Σ(At − Ft)² ÷ n"
+        },
+        {
+          "name": "MAPE",
+          "formula": "[Σ(|At − Ft| ÷ At) × 100%] ÷ n"
+        }
+      ],
+      "links": [
+        {
+          "label": "Blog: Peramalan/Forecasting",
+          "url": "https://zahiraccounting.com/id/blog/forecasting-dalam-sektor-industri/"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Persediaan (Inventory)",
+      "summary": [
+        "Tujuan pengelolaan persediaan adalah menentukan jumlah stok, berapa banyak yang harus dipesan, dan kapan pemesanan dilakukan. Persediaan berfungsi menghilangkan risiko keterlambatan pasokan, risiko bahan yang tidak baik, risiko kenaikan harga, menyimpan bahan musiman, memperoleh potongan kuantitas, dan melayani pelanggan. Jenis persediaan: fluctuation stock, anticipation stock, lot-size inventory, dan pipeline inventory.",
+        "Rantai pasok memiliki tiga aliran: barang/jasa, informasi, dan keuangan (arus kas). Kegagalan memperkirakan permintaan dan terbatasnya pertukaran informasi membuat persediaan membengkak di seluruh sistem sehingga permintaan ke pabrik tampak sangat besar — inilah bullwhip effect (Burt et al., 2010). Taylor (2004) menyebut sumber variabilitas terbesar adalah demand lumping (akumulasi permintaan secara drastis), yang dapat dikurangi dengan diskon berdasarkan agregat pesanan, sistem turn and earn, dan promosi saat permintaan lesu.",
+        "Kebijakan persediaan dipengaruhi permintaan pelanggan, waktu pesanan, banyaknya produk berbeda, monitoring, biaya persediaan, dan tingkat layanan. Biaya yang dipertimbangkan: biaya penyimpanan (bunga, asuransi, pajak, penyusutan, keusangan, pergudangan, opportunity cost), biaya pemesanan (pengiriman, faktur, pemeriksaan saat barang diterima, pemindahan ke gudang; untuk produksi sendiri disamakan dengan biaya setup), dan biaya kekurangan (penjualan hilang, kepercayaan konsumen turun).",
+        "EOQ menentukan jumlah pesanan paling ekonomis yang meminimumkan total biaya pemesanan dan penyimpanan: Q* = √(2DS/H). Pada model diskon kuantitas, biaya simpan dinyatakan sebagai persentase harga (IP), Q* dihitung per tingkat diskon, Q* yang terlalu kecil dinaikkan ke batas minimum diskon, lalu dipilih Q dengan biaya total (termasuk biaya pembelian PD) terendah. Safety stock adalah persediaan minimum untuk menghindari kekurangan barang.",
+        "Sistem persediaan meliputi sistem reorder point (pesan saat stok mencapai kebutuhan selama lead time), sistem periodik/periodic review (cek stok berkala lalu pesan sampai target inventory level), sistem persediaan dasar/base stock (kebutuhan selama lead time + safety stock; cocok untuk barang mahal dan jarang diperlukan), dan sistem visual (memakai warna faktur sebagai tanda)."
+      ],
+      "keyPoints": [
+        "Fluctuation stock: menghadapi fluktuasi permintaan tak terduga; anticipation stock: permintaan yang dapat diramalkan (musim puncak); lot-size inventory: beli lebih banyak demi diskon/hemat angkut; pipeline inventory: barang dalam perjalanan.",
+        "Bullwhip effect: distorsi permintaan yang membesar dari hilir ke hulu akibat estimasi yang tidak akurat dan informasi yang terbatas.",
+        "Demand lumping (Taylor, 2004) dikurangi dengan diskon agregat, turn and earn, dan promosi saat permintaan lesu.",
+        "Biaya pemesanan termasuk biaya pemeriksaan barang saat diterima; biaya penyimpanan termasuk opportunity cost dana.",
+        "EOQ: Q* = √(2DS/H); N = D/Q*; TC = (D/Q)S + (Q/2)H.",
+        "Diskon kuantitas: Q* = √(2DS/IP); jika Q* di bawah batas diskon, naikkan ke jumlah minimum kelompok diskon; pilih biaya total terendah.",
+        "Reorder point = rata-rata kebutuhan per hari × lead time (hari).",
+        "Base stock = kebutuhan selama procurement lead time + safety stock; pesan segera setelah barang diambil.",
+        "Permintaan bebas: tidak tergantung produk lain; permintaan terikat: tergantung jumlah produk yang dibuat (mis. 2 ban per sepeda)."
+      ],
+      "formulas": [
+        {
+          "name": "EOQ",
+          "formula": "Q* = √(2DS / H)"
+        },
+        {
+          "name": "Jumlah pesanan per tahun",
+          "formula": "N = D / Q*"
+        },
+        {
+          "name": "Waktu antar pesanan",
+          "formula": "T = Jumlah hari kerja per tahun / N"
+        },
+        {
+          "name": "Biaya total (EOQ)",
+          "formula": "TC = (D/Q)·S + (Q/2)·H"
+        },
+        {
+          "name": "Biaya total (diskon kuantitas)",
+          "formula": "TC = (D/Q)·S + (Q/2)·H + P·D"
+        },
+        {
+          "name": "Q* model diskon kuantitas",
+          "formula": "Q* = √(2DS / IP)"
+        },
+        {
+          "name": "Siklus persediaan",
+          "formula": "Q / 2"
+        },
+        {
+          "name": "Reorder point",
+          "formula": "ROP = rata-rata kebutuhan per hari × lead time (hari)"
+        },
+        {
+          "name": "Base stock",
+          "formula": "Kebutuhan selama lead time + safety stock"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Strategi Rantai Pasokan",
+          "url": "https://www.youtube.com/watch?v=uzWZEfRwats"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Strategi, Kolaborasi, dan Integrasi dalam Rantai Pasokan",
+      "summary": [
+        "Strategi rantai pasok harus selaras dengan strategi kompetitif perusahaan. Rantai nilai dimulai dari pengembangan produk baru, lalu pemasaran, operasi, distribusi, dan pelayanan pelanggan. Menurut Chopra dan Meindl (2013), strategic fit dicapai melalui tiga langkah: memahami pelanggan dan ketidakpastian rantai pasok, memahami kemampuan rantai pasok, dan mencapai strategi yang tepat — yaitu tingkat responsiveness yang konsisten dengan implied uncertainty.",
+        "Lead-time dipandang berbeda: bagi pelanggan, lead-time adalah order to delivery cycle (waktu menunggu sejak order sampai barang dikirim, sering disebut order cycle time/OCT); bagi pemasok, lead-time adalah cash to cash cycle (sejak material dibeli sampai pembayaran pelanggan diterima). Elemen OCT: customer order place, order entry, order processing, order assembly, transport, dan order received. Lead-time gap terjadi bila waktu membeli, membuat, dan mengirim lebih panjang dari waktu tunggu yang bersedia diterima pelanggan.",
+        "Logistic lead time diturunkan dengan pendekatan Optimized Production Technology (OPT) dari Goldratt — perbaikan difokuskan pada bottleneck (aktivitas paling lambat), bukan pada non-bottleneck — serta dengan improved visibility of demand, yaitu mendapatkan peringatan lebih awal atas perubahan permintaan dan mengurangi non-value adding time.",
+        "Integrasi rantai pasok dimulai dari identifikasi partner dagang, strategi proses utama, pengembangan kinerja internal, lalu integrasi eksternal (setelah integrasi internal layak), dan diperluas ke partner tingkat kedua (second-tier). CPFR (Collaborative Planning, Forecasting and Replenishment) adalah proses peramalan berbasis web untuk berbagi informasi antar partner; elemennya collaborative demand planning, joint capacity planning, dan synchronized order fulfillment. Hambatan terbesarnya adalah kurangnya kepercayaan antar partner.",
+        "Bullwhip effect muncul karena kurangnya koordinasi (tujuan antar tingkatan bertentangan, informasi tertunda atau berubah). Pemusatan informasi permintaan mengurangi bullwhip effect karena setiap pihak memakai data permintaan pelanggan yang nyata. Metode mengatasinya: mengurangi ketidakpastian, mengurangi variabilitas permintaan, mengurangi lead-time, dan bekerja secara partnership."
+      ],
+      "keyPoints": [
+        "Tiga langkah strategic fit (Chopra & Meindl, 2013): pahami pelanggan & ketidakpastian → pahami kemampuan rantai pasok → capai strategi yang tepat.",
+        "Responsiveness: respon permintaan beragam, memperpendek lead time, variasi produk besar, produk inovatif, layanan tinggi, menangani ketidakpastian pasokan.",
+        "Implied uncertainty tinggi → butuh rantai pasok responsif; rendah → rantai pasok efisien.",
+        "Lead-time versi pelanggan = order to delivery cycle (OCT); versi pemasok = cash to cash cycle.",
+        "OPT (Goldratt): perbaiki bottleneck; perbaikan non-bottleneck tidak berpengaruh pada keseluruhan aktivitas.",
+        "Improved visibility of demand: early warning atas perubahan permintaan, kurangi non-value adding time.",
+        "Integrasi eksternal dilakukan setelah integrasi internal yang layak tercapai.",
+        "CPFR: collaborative demand planning, joint capacity planning, synchronized order fulfillment; hambatan utama = kurang percaya antar partner.",
+        "Kurangi bullwhip: pusatkan informasi permintaan, kurangi ketidakpastian, variabilitas, dan lead-time, bangun partnership."
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "Supply Chain Risk Management dan Supply Chain Disruption",
+      "summary": [
+        "Risiko adalah ketidakpastian yang dihubungkan dengan potensi terjadinya suatu kejadian. Menurut Beck (1992), risiko memiliki tiga komponen: kejadian (event), probabilitas kejadian, dan dampak. Waters (2007) membagi risiko rantai pasok menjadi risiko internal (operasional, dapat dikontrol manajer, misalnya diatasi dengan multi-sourcing) dan risiko eksternal (bencana alam, perang, terorisme; di luar kontrol, manajer hanya dapat meminimalkan dampaknya), serta lima level integrasi manajemen risiko. Christopher & Peck (2004) dan Manuj & Mentzer (2008) mengklasifikasikan risiko menjadi risiko suplai, permintaan, operasional, dan keamanan.",
+        "Standar manajemen risiko antara lain SOLVENCY II (asuransi), ISO 31000:2009 (prinsip dan pedoman), OCEG Red Book 2.0, BS 31100:2008, AS/NZS 4360:2004, COSO ERM 2004, dan FERMA 2002. Identifikasi risiko dapat memakai five whys, diagram sebab-akibat (fishbone/Ishikawa), analisis Pareto (80% risiko dari 20% sebab), dan checklist. RapAgRisk (Jaffe, 2010) adalah metode penilaian risiko cepat untuk rantai pasok pertanian.",
+        "Strategi rantai pasok memiliki tiga tujuan: cost reduction, capital reduction, dan service improvement. Manuj & Mentzer (2008) menyebut enam strategi menangani risiko: postponement, spekulasi, hedging, control/share/transfer, sekuritas, dan avoidance. Analisis pendukung lainnya: struktur biaya logistik, rasio profit margin (gross, net, operating profit margin, dan operating ratio), serta value chain analysis yang membagi aktivitas menjadi primer dan pendukung.",
+        "Supply chain disruption dipicu oleh lingkungan kompetitif, kompleksitas, outsourcing, single sourcing, cadangan persediaan terbatas, terlalu fokus pada efisiensi, dan perencanaan buruk (Kouvelis et al., 2012). Dampaknya berupa tactical loss (hilangnya penjualan jangka pendek) dan strategic loss (hilangnya pangsa pasar jangka panjang karena konsumen beralih ke pesaing).",
+        "Strategi mengurangi disruption dikelompokkan menjadi pencegahan (peramalan dan pengurangan risiko), respons, proteksi (inventory, kapasitas, informasi), dan recovery (meningkatkan loyalitas konsumen, asuransi, perencanaan pasca-disruption). Bila risiko kecil tetapi mitigasinya mahal, dipakai acceptance strategy. Strategi sourcing untuk supply disruption adalah diversifikasi dan supply backup (Gurnani et al., 2012)."
+      ],
+      "keyPoints": [
+        "Komponen risiko (Beck, 1992): event, probability of occurrence, impact.",
+        "Waters (2007): risiko internal (dapat dikontrol) dan eksternal (di luar kontrol); lima level integrasi SCRM.",
+        "Klasifikasi risiko (Christopher & Peck; Manuj & Mentzer): suplai (inbound), permintaan (outbound), operasional (internal), keamanan (SDM, operasi, sistem informasi).",
+        "ISO 31000:2009 = prinsip dan pedoman manajemen risiko; SOLVENCY II = perusahaan asuransi; COSO 2004 = Enterprise Risk Management.",
+        "Analisis Pareto: 80% risiko berasal dari 20% sebab.",
+        "Strategi risiko (Manuj & Mentzer): postponement, speculation, hedging (pemasok/fasilitas tersebar global), control/share/transfer, security, avoidance.",
+        "Tujuan strategi SCM: cost reduction, capital reduction, service improvement.",
+        "Tactical loss = kehilangan penjualan jangka pendek; strategic loss = kehilangan market share jangka panjang.",
+        "Strategi pencegahan: forecasting dan risk reduction; proteksi: inventory, kapasitas, informasi; recovery: loyalitas konsumen, asuransi, perencanaan pasca-disruption.",
+        "Acceptance strategy: risiko kecil tetapi mitigasi mahal; sourcing: diversifikasi dan supply backup."
+      ],
+      "links": [
+        {
+          "label": "YouTube: Risk Management in Supply Chain",
+          "url": "https://www.youtube.com/watch?v=bi5_fubyyHE"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Tingkat Ketersediaan Produk yang Optimal",
+      "summary": [
+        "Tingkat ketersediaan produk diukur dengan cycle service level (CSL) atau fill rate. Ketersediaan tinggi meningkatkan responsiveness dan menarik konsumen, tetapi membutuhkan persediaan besar yang menaikkan biaya. Karena itu rantai pasok harus menyeimbangkan ketersediaan produk dengan biaya persediaan untuk memaksimalkan keuntungan. Dua faktor penentunya adalah cost of overstocking (Co) dan cost of understocking (Cu).",
+        "Untuk barang musiman dengan satu kali pemesanan per musim (harga p, biaya c, salvage value s): Co = c − s dan Cu = p − c. CSL* optimal = Cu / (Cu + Co), yaitu peluang permintaan selama musim ≤ ukuran pesanan optimal O*. Contoh Sportmart: p = $250, c = $100, nilai jual akhir musim $85 dikurangi biaya simpan $5 sehingga s = $80; Cu = 150, Co = 20, CSL* = 150/170 ≈ 0,88.",
+        "Untuk barang persediaan yang diisi ulang, ada dua kasus ekstrem: permintaan ditunda (backlogged) selama persediaan habis, dan permintaan hilang (lost sales). Safety inventory dihitung ss = ROP − D·L. Pada umumnya CSL optimal lebih tinggi bila penjualan hilang dibandingkan bila penjualan tertunda.",
+        "Tindakan manajerial untuk meningkatkan keuntungan: meningkatkan salvage value per unit, menurunkan margin kerugian akibat stockout, dan mengurangi ketidakpastian permintaan. Semakin kecil rasio Co terhadap Cu, semakin tinggi tingkat ketersediaan optimal. Ketidakpastian dikurangi dengan memperbaiki peramalan, tanggapan cepat (quick response, memperpendek replenishment lead time), penundaan diferensiasi produk (postponement), dan tailored sourcing (kombinasi pemasok murah dan pemasok fleksibel)."
+      ],
+      "keyPoints": [
+        "Ukuran ketersediaan produk: cycle service level dan fill rate.",
+        "Co = c − s (biaya kelebihan satu unit); Cu = p − c (biaya kekurangan satu unit).",
+        "CSL* = Cu / (Cu + Co) = P(permintaan ≤ O*).",
+        "Salvage value dikurangi biaya simpan bila ada biaya menyimpan barang sisa.",
+        "Ukuran pesanan optimal untuk permintaan normal: O* = μ + z·σ, dengan z sesuai CSL*.",
+        "Safety inventory: ss = ROP − D·L.",
+        "CSL optimal lebih tinggi pada kasus penjualan hilang daripada penjualan tertunda.",
+        "Rasio Co/Cu makin kecil → tingkat ketersediaan optimal makin tinggi.",
+        "Cara mengurangi ketidakpastian: perbaiki peramalan, quick response, postponement, tailored sourcing."
+      ],
+      "formulas": [
+        {
+          "name": "Cost of overstocking",
+          "formula": "Co = c − s"
+        },
+        {
+          "name": "Cost of understocking",
+          "formula": "Cu = p − c"
+        },
+        {
+          "name": "CSL optimal (barang musiman)",
+          "formula": "CSL* = P(permintaan ≤ O*) = Cu / (Cu + Co)"
+        },
+        {
+          "name": "Ukuran pesanan optimal (distribusi normal)",
+          "formula": "O* = μ + z·σ"
+        },
+        {
+          "name": "Safety inventory",
+          "formula": "ss = ROP − D·L"
+        },
+        {
+          "name": "Biaya simpan per unit",
+          "formula": "H = h·C"
+        },
+        {
+          "name": "CSL optimal, permintaan ditunda",
+          "formula": "CSL* = 1 − HQ / (D·Cu)"
+        },
+        {
+          "name": "CSL optimal, permintaan hilang",
+          "formula": "CSL* = 1 − HQ / (HQ + D·Cu)"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: Optimalisasi Tingkat Ketersediaan Produk 1",
+          "url": "https://www.youtube.com/watch?v=ZhQJUVdVsJU"
+        },
+        {
+          "label": "YouTube: Optimalisasi Tingkat Ketersediaan Produk 2",
+          "url": "https://www.youtube.com/watch?v=XBOW0YwH7xY"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Teknologi Informasi dalam Rantai Pasokan",
+      "summary": [
+        "Agar berguna untuk keputusan rantai pasok, informasi harus akurat, dapat diakses tepat waktu, dan merupakan jenis informasi yang benar. Informasi dipakai untuk berbagai keputusan mengenai persediaan, transportasi, dan fasilitas. Teknologi informasi (TI) dibutuhkan untuk menangkap dan menganalisis informasi tersebut.",
+        "Dari sudut pandang perusahaan, proses rantai pasok dikelompokkan menjadi tiga proses makro: Customer Relationship Management (CRM) yang berfokus pada interaksi aliran bawah dengan pelanggan, Internal Supply Chain Management (ISCM) yang berfokus pada operasi internal, dan Supplier Relationship Management (SRM) yang berfokus pada interaksi aliran atas dengan pemasok. Ketiganya didukung Transaction Management Foundation (TMF), yaitu sistem dasar ERP, software infrastruktur, dan software integrasi.",
+        "Proses kunci CRM: pemasaran, penjualan, manajemen pemesanan, dan pusat panggilan/pelayanan. Proses ISCM: perencanaan strategik, perencanaan permintaan, perencanaan penawaran, pemenuhan, dan bidang pelayanan. Proses SRM: desain kolaborasi, sumber (seleksi, kontrak, evaluasi pemasok), pembelian, negosiasi (dimulai dengan RFQ), dan kolaborasi penawaran.",
+        "Kegagalan pasar B2B tahun 1999-2000 (misalnya Ariba dan Commerce One kehilangan 95% kapitalisasi pasar) terjadi karena tidak fokus pada proses makro. Keberhasilan perusahaan software ditentukan oleh kinerja fungsional, integrasi dengan proses makro lainnya, dan kekuatan ekosistem. Pemain baru dapat masuk lewat fungsionalitas superior atau produk terintegrasi. Praktik TI yang baik: pilih sistem yang sejalan dengan faktor kunci keberhasilan, gunakan TI untuk mendukung (bukan membuat) keputusan, selaraskan tingkat kecanggihan dengan kebutuhan, ambil langkah tepat dan ukur nilainya, serta berpikir tentang masa depan."
+      ],
+      "keyPoints": [
+        "Karakteristik informasi yang berguna: akurat, tepat waktu, dan jenis yang benar.",
+        "Tiga proses makro: CRM (aliran bawah/pelanggan), ISCM (internal), SRM (aliran atas/pemasok).",
+        "TMF = sistem dasar ERP (keuangan, SDM), software infrastruktur, software integrasi.",
+        "Proses CRM: pemasaran, penjualan, manajemen pemesanan, pusat panggilan/pelayanan.",
+        "Proses ISCM: perencanaan strategik, perencanaan permintaan, perencanaan penawaran, pemenuhan, bidang pelayanan.",
+        "Proses SRM: desain kolaborasi, sumber, pembelian, negosiasi (RFQ), kolaborasi penawaran.",
+        "Faktor keberhasilan software proses makro: kinerja fungsional, integrasi dengan proses makro lain, kekuatan ekosistem.",
+        "Area SRM diperkirakan akan didominasi pemain ISCM dan ERP.",
+        "Praktik TI: sistem TI mendukung pengambilan keputusan, bukan membuat keputusan."
+      ],
+      "links": [
+        {
+          "label": "Blog: Teknologi Informasi dalam Manajemen Rantai Pasokan",
+          "url": "https://student-activity.binus.ac.id/himtri/2019/11/24/teknologi-informasi-sebagai-penggerak-utama-supply-chain-management/"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "mrp-001",
+      "session": 1,
+      "question": "Manajemen rantai pasok dapat diartikan sebagai ...",
+      "options": [
+        "Usaha mengelola aktivitas pemasaran agar pangsa pasar produk perusahaan terus meningkat",
+        "Usaha mengoordinasikan dan mengintegrasikan aktivitas terkait produk di dalam rantai pasok untuk meningkatkan efisiensi operasi, kualitas, dan layanan pelanggan demi keunggulan bersaing berkelanjutan",
+        "Usaha mengendalikan arus kas perusahaan dari pemasok hingga konsumen tanpa melibatkan pihak lain",
+        "Usaha mengatur proses produksi di dalam pabrik agar biaya produksi per unit menjadi minimum"
+      ],
+      "answer": 1,
+      "hint": "Ingat bahwa manajemen rantai pasok bersifat lintas organisasi dan menekankan kata kunci koordinasi serta integrasi.",
+      "explanation": "Definisi dalam materi menekankan koordinasi dan integrasi aktivitas di sepanjang rantai pasok untuk efisiensi, kualitas, dan layanan pelanggan bagi semua organisasi yang berkolaborasi. Pilihan lain hanya menyoroti satu fungsi (pemasaran, produksi, atau keuangan) sehingga terlalu sempit."
+    },
+    {
+      "id": "mrp-002",
+      "session": 1,
+      "question": "Tujuan utama dari manajemen rantai pasok adalah mencapai ...",
+      "options": [
+        "Biaya yang minimum dan tingkat pelayanan yang maksimum",
+        "Persediaan yang maksimum dan biaya transportasi yang minimum",
+        "Harga jual yang maksimum dan tingkat pelayanan yang standar",
+        "Volume produksi yang maksimum dan jumlah pemasok yang minimum"
+      ],
+      "answer": 0,
+      "hint": "Pikirkan dua sasaran yang sering saling tarik-menarik: sisi biaya dan sisi pelanggan.",
+      "explanation": "Materi menyatakan tujuan manajemen rantai pasok adalah biaya minimum dan tingkat pelayanan maksimum. Persediaan maksimum justru menambah biaya, sedangkan volume produksi atau harga jual maksimum bukan tujuan yang disebutkan."
+    },
+    {
+      "id": "mrp-003",
+      "session": 1,
+      "question": "Menurut Hugos (2011), pertanyaan \"Seberapa banyak data harus dikumpulkan dan seberapa banyak informasi dapat dibagikan?\" termasuk dalam bidang keputusan rantai pasok ...",
+      "options": [
+        "Lokasi",
+        "Transportasi",
+        "Informasi",
+        "Persediaan"
+      ],
+      "answer": 2,
+      "hint": "Cocokkan kata kunci 'data' dan 'dibagikan' dengan salah satu dari lima bidang keputusan Hugos.",
+      "explanation": "Lima bidang keputusan Hugos adalah produksi, persediaan, lokasi, transportasi, dan informasi. Pertanyaan tentang pengumpulan dan berbagi data termasuk bidang informasi. Persediaan membahas jumlah stok, transportasi membahas perpindahan barang, dan lokasi membahas letak fasilitas."
+    },
+    {
+      "id": "mrp-004",
+      "session": 1,
+      "question": "Proses bisnis rantai pasok yang berperan sebagai sumber tunggal informasi pelanggan, mengurus persetujuan produk dan jasa, serta memberitahukan tanggal pengiriman dan ketersediaan produk adalah ...",
+      "options": [
+        "Customer Service Management",
+        "Demand Management",
+        "Customer Relationship Management",
+        "Customer Demand Fulfillment"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan frasa 'sumber tunggal informasi pelanggan' dan layanan setelah penjualan.",
+      "explanation": "Customer Service Management adalah sumber tunggal informasi pelanggan yang menginformasikan tanggal pengiriman dan ketersediaan produk serta memberi layanan purna jual. CRM berfokus mengidentifikasi pelanggan kritis, Demand Management menyeimbangkan permintaan dengan kemampuan pasokan, dan Customer Demand Fulfillment berfokus pada penyelesaian pesanan."
+    },
+    {
+      "id": "mrp-005",
+      "session": 1,
+      "question": "Proses bisnis rantai pasok yang menyeimbangkan kebutuhan pelanggan dengan kemampuan pasokan perusahaan serta memanfaatkan data point-of-sale untuk mengurangi ketidakpastian adalah ...",
+      "options": [
+        "Procurement",
+        "Customer Service Management",
+        "Manufacturing Flow Management",
+        "Demand Management"
+      ],
+      "answer": 3,
+      "hint": "Cari proses yang menentukan apa yang akan dibeli pelanggan dan kapan.",
+      "explanation": "Demand Management menyeimbangkan kebutuhan pelanggan dengan kemampuan pasokan, menentukan apa yang dibeli pelanggan dan kapan, dengan data point-of-sale. Manufacturing Flow Management mengatur produksi berdasarkan kebutuhan pelanggan, Procurement mengelola hubungan dengan pemasok, dan Customer Service Management menjadi sumber informasi pelanggan."
+    },
+    {
+      "id": "mrp-006",
+      "session": 1,
+      "question": "PT Sinar Elektronik mengganti sistem beli tradisional dengan membina hubungan jangka panjang yang saling menguntungkan dengan sekelompok pemasok, melibatkan pemasok sejak tahap desain, dan memakai EDI untuk mempercepat transaksi. Proses bisnis rantai pasok yang dijalankan adalah ...",
+      "options": [
+        "Retur",
+        "Customer Demand Fulfillment",
+        "Procurement",
+        "Manufacturing Flow Management"
+      ],
+      "answer": 2,
+      "hint": "Proses mana yang berhubungan langsung dengan aktivitas pembelian dari pemasok?",
+      "explanation": "Procurement dalam materi digambarkan sebagai hubungan jangka panjang win-win dengan pemasok yang mengubah sistem beli tradisional, melibatkan pemasok sejak desain, dan menggunakan EDI. Retur mengelola pengembalian barang, Manufacturing Flow Management mengatur aliran produksi, dan Customer Demand Fulfillment menyelesaikan pesanan pelanggan."
+    },
+    {
+      "id": "mrp-007",
+      "session": 1,
+      "question": "Sebuah merek jam tangan mewah hanya menunjuk satu butik di setiap kota sebagai satu-satunya penjual resmi agar citra produknya terjaga dan harga eceran tetap tinggi. Tipe distribusi yang digunakan adalah ...",
+      "options": [
+        "Distribusi eksklusif",
+        "Distribusi selektif",
+        "Distribusi langsung (drop shipping)",
+        "Distribusi intensif"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan kata 'satu-satunya penjual' di suatu daerah dan tujuan menjaga citra.",
+      "explanation": "Distribusi eksklusif terjadi bila satu toko diberi hak eksklusif menjual produk di daerah tertentu, yang meningkatkan image produk dan memungkinkan harga retail tinggi. Distribusi intensif menjual ke sebanyak mungkin pengecer, distribusi selektif memakai sejumlah toko terbatas tetapi tidak eksklusif, dan drop shipping adalah model pengiriman, bukan tipe cakupan distribusi."
+    },
+    {
+      "id": "mrp-008",
+      "session": 1,
+      "question": "Suatu perusahaan memiliki rata-rata nilai persediaan Rp30.000.000 dan penjualan tahunan (berdasarkan biaya) Rp156.000.000 dengan 52 minggu kerja per tahun. Berapa minggu pasokan dalam persediaan perusahaan tersebut?",
+      "options": [
+        "10 minggu",
+        "5,2 minggu",
+        "17,3 minggu",
+        "3 minggu"
+      ],
+      "answer": 0,
+      "hint": "Ubah dulu penjualan tahunan menjadi penjualan per minggu, lalu bandingkan dengan nilai persediaan rata-rata.",
+      "explanation": "Penjualan per minggu = Rp156.000.000 / 52 = Rp3.000.000. Minggu pasokan = Rp30.000.000 / Rp3.000.000 = 10 minggu. Angka 5,2 adalah perputaran persediaan (156/30), angka 3 adalah penjualan per minggu dalam juta, dan 17,3 berasal dari pembagian 52/3 yang keliru."
+    },
+    {
+      "id": "mrp-009",
+      "session": 1,
+      "question": "Rata-rata nilai agregat persediaan sebuah toko adalah Rp25.000.000, sedangkan penjualan tahunannya (berdasarkan biaya) Rp200.000.000. Perputaran persediaan toko tersebut adalah ...",
+      "options": [
+        "4 kali per tahun",
+        "0,125 kali per tahun",
+        "6,5 kali per tahun",
+        "8 kali per tahun"
+      ],
+      "answer": 3,
+      "hint": "Perputaran persediaan membandingkan penjualan tahunan (at cost) dengan nilai rata-rata persediaan.",
+      "explanation": "Perputaran persediaan = penjualan tahunan / nilai agregat rata-rata persediaan = 200.000.000 / 25.000.000 = 8 kali. Angka 6,5 adalah minggu pasokan (25 juta / (200 juta/52)), sedangkan 0,125 diperoleh jika rumusnya dibalik."
+    },
+    {
+      "id": "mrp-010",
+      "session": 1,
+      "question": "Berikut ini yang termasuk tujuan pengukuran kinerja rantai pasok menurut materi adalah ...",
+      "options": [
+        "Menaikkan harga jual di setiap mata rantai agar margin tiap pihak meningkat",
+        "Memaksimalkan jumlah persediaan di setiap saluran agar tidak pernah terjadi kehabisan barang",
+        "Menciptakan aliran informasi yang ramping dan lancar (streamlining information flow) di antara setiap saluran",
+        "Mengurangi jumlah pemasok menjadi satu pemasok tunggal untuk semua bahan"
+      ],
+      "answer": 2,
+      "hint": "Tujuan pengukuran kinerja terkait tiga aliran: barang, informasi, dan kas.",
+      "explanation": "Tujuan pengukuran kinerja adalah penyampaian fisik yang lancar dengan persediaan tidak terlalu tinggi, streamlining information flow, dan cash flow yang baik di setiap saluran. Memaksimalkan persediaan bertentangan dengan 'persediaan tidak terlalu tinggi', sedangkan pemasok tunggal dan kenaikan harga bukan tujuan yang disebutkan."
+    },
+    {
+      "id": "mrp-011",
+      "session": 1,
+      "question": "Dalam pola pemain utama rantai pasok, rantai kedua (chain 1-2) yaitu manufacturer berperan untuk ...",
+      "options": [
+        "Melakukan transaksi langsung dengan konsumen akhir sebagai end-user",
+        "Menyediakan bahan baku, bahan penolong, dan suku cadang",
+        "Menyalurkan barang jadi dalam jumlah besar kepada pengecer",
+        "Mengonversi atau menyelesaikan barang (finishing)"
+      ],
+      "answer": 3,
+      "hint": "Urutkan pemainnya: supplier, lalu pihak yang mengolah barang, lalu penyalur, pengecer, dan pelanggan.",
+      "explanation": "Manufacturer (chain 2) adalah tempat mengonversi atau menyelesaikan barang. Menyalurkan barang dalam jumlah besar adalah peran distributor/wholesaler (chain 3), menyediakan bahan adalah peran supplier (chain 1), dan transaksi dengan end-user terjadi antara retailer dan pelanggan."
+    },
+    {
+      "id": "mrp-012",
+      "session": 1,
+      "question": "Berikut ini yang termasuk salah satu dari sembilan karakteristik produk yang perlu dianalisis oleh perancang rantai pasok adalah ...",
+      "options": [
+        "Tingkat suku bunga pinjaman bank",
+        "Jumlah karyawan pada bagian produksi",
+        "Tingkat kemampuan substitusi (degree of substitutability)",
+        "Struktur organisasi perusahaan pemasok"
+      ],
+      "answer": 2,
+      "hint": "Karakteristik produk melekat pada produknya sendiri, misalnya nilai, bulk, musiman, atau mudah rusaknya.",
+      "explanation": "Sembilan karakteristik produk meliputi nilai produk, dasar teknis, tingkat dukungan pasar, tingkat kemampuan substitusi, bulk, perishability, konsentrasi pasar, musiman, serta lebar dan kedalaman lini produk. Suku bunga, jumlah karyawan, dan struktur organisasi pemasok bukan karakteristik produk."
+    },
+    {
+      "id": "mrp-013",
+      "session": 2,
+      "question": "Dalam rantai pasok, distribusi diartikan sebagai ...",
+      "options": [
+        "Kegiatan mengubah bahan baku menjadi barang jadi di dalam pabrik",
+        "Langkah-langkah untuk memindahkan dan menyimpan produk dari tahap pemasok sampai tahap konsumen",
+        "Kegiatan memprediksi permintaan konsumen di masa mendatang",
+        "Proses negosiasi harga dan kontrak dengan pemasok bahan baku"
+      ],
+      "answer": 1,
+      "hint": "Distribusi muncul di setiap pergantian tahap dalam rantai pasok; fokusnya pada pergerakan dan penyimpanan.",
+      "explanation": "Distribusi adalah langkah memindahkan dan menyimpan produk dari tahap pemasok sampai tahap konsumen. Mengubah bahan baku adalah produksi, memprediksi permintaan adalah peramalan, dan negosiasi kontrak adalah bagian dari pengadaan."
+    },
+    {
+      "id": "mrp-014",
+      "session": 2,
+      "question": "Penjadwalan produksi meliputi proses menemukan keseimbangan antara beberapa sasaran yang kompetitif, yaitu ...",
+      "options": [
+        "Kapasitas minimum, lead time panjang, dan biaya iklan rendah",
+        "Pemanfaatan skala ekonomi, tingkat persediaan rendah, dan layanan terbaik bagi pelanggan",
+        "Harga jual tinggi, persediaan tinggi, dan jumlah pemasok yang banyak",
+        "Desain, pengadaan, dan pabrikasi"
+      ],
+      "answer": 1,
+      "hint": "Bedakan sasaran penjadwalan produksi dengan tiga perspektif dalam desain produk.",
+      "explanation": "Materi menyebut penjadwalan produksi menyeimbangkan pemanfaatan skala ekonomi, tingkat persediaan rendah, dan layanan terbaik bagi pelanggan. Desain, pengadaan, dan pabrikasi adalah tiga perspektif yang dikoordinasikan dalam desain produk, sedangkan dua pilihan lain bukan sasaran yang disebutkan."
+    },
+    {
+      "id": "mrp-015",
+      "session": 2,
+      "question": "Sebuah truk perusahaan distribusi berangkat dari satu gudang dan mengantarkan barang secara berurutan ke lima minimarket dalam satu rute perjalanan. Metode penyerahan ini disebut ...",
+      "options": [
+        "Penyerahan langsung",
+        "Distribusi eksklusif",
+        "Drop shipping",
+        "Penyerahan milk run"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan bahwa satu titik asal melayani beberapa titik penerima dalam satu perjalanan.",
+      "explanation": "Penyerahan milk run menyalurkan produk dari satu titik awal ke berbagai titik penerima dalam satu rute. Penyerahan langsung memindahkan produk langsung lewat jalur terpendek ke satu tujuan, drop shipping adalah model distribusi berbasis pesanan ke manufaktur, dan distribusi eksklusif adalah tipe cakupan pasar."
+    },
+    {
+      "id": "mrp-016",
+      "session": 2,
+      "question": "Pada suatu pasar, permintaan lebih tinggi daripada persediaan sehingga pasokan sering tidak pasti, dan pelanggan bersedia membayar harga premi untuk keandalan pengiriman. Kondisi ini termasuk kuadran ...",
+      "options": [
+        "Pasar mapan (kuadran ketiga)",
+        "Pasar dewasa (kuadran keempat)",
+        "Pasar berkembang (kuadran pertama)",
+        "Pasar tumbuh (kuadran kedua)"
+      ],
+      "answer": 3,
+      "hint": "Bandingkan posisi permintaan terhadap penawaran pada setiap kuadran.",
+      "explanation": "Pasar tumbuh terjadi ketika permintaan lebih tinggi dari persediaan, dan peluangnya adalah layanan tepat waktu karena pelanggan mau membayar premi untuk keandalan. Pasar berkembang memiliki permintaan dan penawaran rendah, pasar mapan seimbang dan dapat diramalkan, sedangkan pasar dewasa justru kelebihan pasokan."
+    },
+    {
+      "id": "mrp-017",
+      "session": 2,
+      "question": "Pada pasar mapan (kuadran ketiga), di mana permintaan dan penawaran tinggi serta dapat diramalkan, perusahaan sebaiknya memusatkan upaya pada ...",
+      "options": [
+        "Membentuk persekutuan antarpemain karena pasar baru muncul",
+        "Menetapkan harga premi karena pelanggan sangat mengutamakan keandalan",
+        "Menaikkan persediaan setinggi mungkin untuk menghadapi kelebihan permintaan",
+        "Meminimalkan persediaan dan biaya penjualan dengan tetap memelihara tingkat pelayanan"
+      ],
+      "answer": 3,
+      "hint": "Pada pasar yang seimbang dan stabil, keunggulan biasanya datang dari efisiensi.",
+      "explanation": "Di pasar mapan, permintaan dan penawaran seimbang sehingga fokusnya adalah meminimalkan persediaan dan biaya penjualan sambil menjaga pelayanan. Persekutuan antarpemain adalah peluang pasar berkembang, harga premi untuk keandalan adalah ciri pasar tumbuh, dan menaikkan persediaan bertentangan dengan efisiensi."
+    },
+    {
+      "id": "mrp-018",
+      "session": 2,
+      "question": "Kategori pengukuran pencapaian pasar yang mengacu pada kemampuan perusahaan atau rantai persediaan untuk beroperasi sehingga menghasilkan tingkat profitabilitas yang sesuai disebut ...",
+      "options": [
+        "Layanan pelanggan",
+        "Fleksibilitas permintaan",
+        "Efisiensi internal",
+        "Pengembangan produk"
+      ],
+      "answer": 2,
+      "hint": "Cari kategori yang berbicara tentang cara beroperasi dan profitabilitas, bukan tentang pelanggan atau produk baru.",
+      "explanation": "Efisiensi internal mengacu pada kemampuan beroperasi untuk menghasilkan profitabilitas yang sesuai. Layanan pelanggan mengukur pemenuhan harapan pelanggan, fleksibilitas permintaan mengukur reaksi terhadap ketidakpastian permintaan, dan pengembangan produk mengukur kemampuan bersama meningkatkan pelayanan pasar."
+    },
+    {
+      "id": "mrp-019",
+      "session": 2,
+      "question": "Model distribusi yang menuntut konsumen ikut aktif mengambil pesanannya pada titik yang telah ditentukan dan mengombinasikan cara cross docking seperti yang diperkenalkan Wal-Mart adalah ...",
+      "options": [
+        "Distributor storage with last mile delivery",
+        "Direct shipping and in-transit merge",
+        "Manufacturer/distributor storage with customer pickup",
+        "Distributor storage with package carrier delivery"
+      ],
+      "answer": 2,
+      "hint": "Kata kunci: konsumen datang sendiri mengambil barang.",
+      "explanation": "Model customer pickup mewajibkan konsumen mengambil pesanan di titik tertentu dan mengombinasikan cross docking. Last mile delivery mengantar barang sampai ke konsumen lewat gudang distributor yang terdesentralisasi, package carrier delivery bersifat top-down melalui agen/distributor, dan in-transit merge menggabungkan pengiriman dalam perjalanan."
+    },
+    {
+      "id": "mrp-020",
+      "session": 2,
+      "question": "Dalam desain jaringan rantai pasok, keputusan tentang \"pasar mana saja yang harus dilayani oleh setiap fasilitas dan dari mana sumber pasokan untuk setiap fasilitas\" termasuk keputusan ...",
+      "options": [
+        "Lokasi fasilitas",
+        "Peran masing-masing fasilitas",
+        "Alokasi pasar dan pasokan",
+        "Alokasi kapasitas"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan bahwa pertanyaannya menghubungkan fasilitas dengan pasar dan sumber pasokannya.",
+      "explanation": "Alokasi pasar dan pasokan memutuskan pasar yang dilayani tiap fasilitas dan sumber pasokannya. Alokasi kapasitas menyangkut besarnya kapasitas di tiap fasilitas, lokasi fasilitas menyangkut tempat pembangunan, dan peran fasilitas menyangkut proses yang dijalankan di setiap fasilitas."
+    },
+    {
+      "id": "mrp-021",
+      "session": 2,
+      "question": "Sebuah perusahaan mempertimbangkan pajak, tarif impor, dan nilai tukar mata uang sebelum memutuskan lokasi pabrik barunya. Faktor yang memengaruhi keputusan desain jaringan tersebut adalah faktor ...",
+      "options": [
+        "Infrastruktur",
+        "Makroekonomi",
+        "Strategik",
+        "Politik"
+      ],
+      "answer": 1,
+      "hint": "Pajak, tarif, dan kurs adalah faktor ekonomi eksternal.",
+      "explanation": "Faktor makroekonomi meliputi pajak, tarif, nilai tukar mata uang, dan faktor ekonomi eksternal lainnya. Faktor politik terkait stabilitas politik suatu negara, faktor infrastruktur terkait kesiapan sarana, dan faktor strategik terkait strategi bersaing perusahaan."
+    },
+    {
+      "id": "mrp-022",
+      "session": 2,
+      "question": "Dalam kerangka desain jaringan rantai pasok, fase yang bertujuan memilih lokasi yang pasti serta alokasi kapasitas untuk setiap fasilitas dengan memaksimalkan keuntungan total adalah ...",
+      "options": [
+        "Fase I: Menentukan strategi rantai pasok",
+        "Fase IV: Pemilihan lokasi",
+        "Fase II: Menentukan konfigurasi fasilitas regional",
+        "Fase III: Menentukan lokasi yang diinginkan"
+      ],
+      "answer": 1,
+      "hint": "Urutkan fase dari yang paling umum (strategi) hingga yang paling spesifik (lokasi final).",
+      "explanation": "Fase IV memilih lokasi pasti dan alokasi kapasitas tiap fasilitas berdasarkan hasil fase III untuk memaksimalkan keuntungan total. Fase I menentukan strategi rantai pasok, fase II mengidentifikasi wilayah, fungsi, dan perkiraan kapasitas fasilitas, sedangkan fase III memilih beberapa alternatif lokasi berdasarkan infrastruktur."
+    },
+    {
+      "id": "mrp-023",
+      "session": 2,
+      "question": "Mengurangi biaya penyimpanan dan biaya persediaan sering kali TIDAK termasuk dalam lima bidang utama yang digunakan manajer untuk mengendalikan biaya logistik. Alasannya adalah ...",
+      "options": [
+        "Biaya penyimpanan dan persediaan tidak termasuk biaya logistik",
+        "Biaya persediaan sepenuhnya ditanggung oleh pemasok",
+        "Penghematan di bidang tersebut sangat sulit dilakukan dan memerlukan waktu yang cukup lama",
+        "Biaya penyimpanan selalu lebih kecil daripada biaya transportasi"
+      ],
+      "answer": 2,
+      "hint": "Materi menjelaskan alasan yang berhubungan dengan tingkat kesulitan dan waktu.",
+      "explanation": "Menurut materi, pengurangan biaya penyimpanan dan persediaan jarang menjadi fokus karena penghematannya sulit dan memakan waktu lama. Biaya tersebut tetap bagian dari biaya logistik, tidak selalu lebih kecil dari biaya transportasi, dan tidak sepenuhnya ditanggung pemasok."
+    },
+    {
+      "id": "mrp-024",
+      "session": 2,
+      "question": "Sebuah perusahaan semen ingin mengirim produknya dengan biaya murah antarkota. Namun, moda yang dipilih tidak dapat mengantar langsung ke gudang pelanggan sehingga masih memerlukan truk untuk tahap akhir. Moda transportasi yang dimaksud adalah ...",
+      "options": [
+        "Jalan darat (trucking)",
+        "Udara",
+        "Kereta api",
+        "Saluran pipa"
+      ],
+      "answer": 2,
+      "hint": "Ingat kelebihan dan kelemahan setiap moda: mana yang murah tetapi butuh moda lain untuk sampai tujuan?",
+      "explanation": "Kereta api unggul dalam biaya murah, tetapi barang tidak bisa langsung diantar ke tujuan sehingga perlu trucking. Udara cepat tetapi mahal, pipa hanya untuk cairan/gas, dan trucking justru fleksibel bisa sampai ke hampir semua lokasi."
+    },
+    {
+      "id": "mrp-025",
+      "session": 2,
+      "question": "Intel harus memutuskan apakah mikroprosesor dikirim lewat udara atau darat. Pertimbangan yang tepat menurut konsep value density adalah ...",
+      "options": [
+        "Value density hanya dipakai untuk menentukan harga jual, bukan cara pengiriman",
+        "Barang bernilai tinggi per satuan berat sebaiknya dikirim lewat air agar kapasitasnya besar",
+        "Semua barang elektronik harus dikirim lewat darat karena biaya transportasinya paling murah",
+        "Barang bernilai tinggi per satuan berat cenderung layak dikirim cepat lewat udara karena penghematan waktu dan biaya persediaan dapat mengimbangi biaya kirim yang lebih mahal"
+      ],
+      "answer": 3,
+      "hint": "Value density = nilai barang per satuan berat. Bandingkan biaya kirim dengan biaya menahan persediaan selama perjalanan.",
+      "explanation": "Value density dipakai untuk menentukan di mana barang disimpan dan bagaimana dikirim. Mikroprosesor bernilai sangat tinggi per satuan berat sehingga pengiriman cepat lewat udara dapat dibenarkan bila pengurangan waktu dan biaya persediaan sepadan dengan kenaikan biaya kirim. Pilihan lain mengabaikan trade-off tersebut atau salah memahami fungsi value density."
+    },
+    {
+      "id": "mrp-026",
+      "session": 3,
+      "question": "Permintaan terhadap layar sentuh di pabrik ponsel ditentukan oleh jumlah ponsel yang direncanakan akan diproduksi. Jenis permintaan layar sentuh tersebut adalah ...",
+      "options": [
+        "Permintaan terikat (dependent demand)",
+        "Permintaan bebas (independent demand)",
+        "Permintaan musiman",
+        "Permintaan siklus"
+      ],
+      "answer": 0,
+      "hint": "Apakah permintaan komponen itu muncul sendiri, atau karena ada permintaan produk lain?",
+      "explanation": "Permintaan terikat adalah permintaan yang disebabkan oleh permintaan produk lain; kebutuhan layar bergantung pada jumlah ponsel yang dibuat. Permintaan bebas tidak terikat produk lain, sedangkan musiman dan siklus adalah pola perilaku permintaan, bukan sumber permintaan."
+    },
+    {
+      "id": "mrp-027",
+      "session": 3,
+      "question": "Pola permintaan yang bergerak naik dan turun secara berulang dalam jangka panjang (lebih dari satu tahun) disebut ...",
+      "options": [
+        "Tren",
+        "Siklus",
+        "Acak",
+        "Musiman"
+      ],
+      "answer": 1,
+      "hint": "Bedakan berdasarkan jangka waktu: bertahap satu arah, berulang lebih dari setahun, atau berulang jangka pendek.",
+      "explanation": "Siklus adalah pergerakan naik-turun berulang dalam jangka panjang lebih dari satu tahun. Tren adalah pergerakan naik atau turun bertahap jangka panjang, musiman berulang secara periodik dalam jangka pendek, dan pola acak tidak berulang secara teratur."
+    },
+    {
+      "id": "mrp-028",
+      "session": 3,
+      "question": "Pernyataan berikut yang sesuai dengan karakteristik peramalan menurut materi adalah ...",
+      "options": [
+        "Peramalan jangka panjang seringkali kurang akurat dibandingkan peramalan jangka pendek",
+        "Peramalan disagregat umumnya lebih akurat daripada peramalan agregat",
+        "Semakin jauh posisi dalam rantai pasok dari pelanggan, semakin kecil distorsi informasi",
+        "Peramalan yang baik selalu tepat sehingga tidak memerlukan pengukuran kesalahan"
+      ],
+      "answer": 0,
+      "hint": "Ingat empat karakteristik: peramalan selalu salah, horizon waktu, tingkat agregasi, dan jarak dari pelanggan.",
+      "explanation": "Materi menyebut peramalan jangka panjang kurang akurat dibanding jangka pendek. Peramalan justru selalu mengandung kesalahan, peramalan agregat lebih akurat dari disagregat, dan semakin jauh dari pelanggan distorsi informasi semakin besar (bullwhip effect)."
+    },
+    {
+      "id": "mrp-029",
+      "session": 3,
+      "question": "Metode peramalan kualitatif yang merupakan teknik terstruktur untuk mendapatkan kesepakatan para ahli melalui serangkaian kuesioner serta menghindari dominasi satu individu disebut ...",
+      "options": [
+        "Sales force composite",
+        "Metode Delphi",
+        "Jury of executive opinion",
+        "Consumer market survey"
+      ],
+      "answer": 1,
+      "hint": "Kata kuncinya adalah kuesioner berulang dan mencegah satu orang mendominasi.",
+      "explanation": "Metode Delphi memakai kuesioner terstruktur untuk mencapai kesepakatan ahli tanpa dominasi individu, dengan tiga partisipan: pengambil keputusan, staf, dan responden. Jury of executive opinion mengumpulkan opini manajer dalam satu kelompok, sales force composite memakai perkiraan tenaga penjual, dan consumer market survey memakai input konsumen."
+    },
+    {
+      "id": "mrp-030",
+      "session": 3,
+      "question": "Setiap tenaga penjual PT Maju memperkirakan penjualan di wilayahnya masing-masing. Perkiraan itu direviu agar realistis, lalu dijumlahkan hingga tingkat nasional. Teknik peramalan yang digunakan adalah ...",
+      "options": [
+        "Metode Delphi",
+        "Sales force composite",
+        "Naive approach",
+        "Consumer market survey"
+      ],
+      "answer": 1,
+      "hint": "Siapa sumber perkiraan dalam kasus ini?",
+      "explanation": "Sales force composite mengumpulkan perkiraan dari setiap tenaga penjual per wilayah, mereviunya, lalu menjumlahkannya ke tingkat yang lebih tinggi. Consumer market survey bersumber dari konsumen, Delphi dari panel ahli melalui kuesioner, dan naive approach adalah metode kuantitatif yang memakai data periode terakhir."
+    },
+    {
+      "id": "mrp-031",
+      "session": 3,
+      "question": "Permintaan mesin pemotong rumput diramalkan dengan mempertimbangkan pembangunan rumah baru, anggaran promosi, dan harga produk pesaing. Model peramalan yang sesuai adalah ...",
+      "options": [
+        "Naive approach",
+        "Time-series model",
+        "Moving average",
+        "Associative (causal) model"
+      ],
+      "answer": 3,
+      "hint": "Apakah peramalan hanya berdasar data masa lalu dari permintaan itu sendiri, atau juga variabel lain?",
+      "explanation": "Associative/causal model seperti regresi linier memasukkan variabel lain yang memengaruhi permintaan. Time-series (termasuk naive approach dan moving average) hanya memakai pola data permintaan masa lalu."
+    },
+    {
+      "id": "mrp-032",
+      "session": 3,
+      "question": "Permintaan sebuah produk lima periode terakhir berturut-turut adalah 120, 135, 128, 140, dan 132 unit. Dengan moving average tiga periode, ramalan permintaan periode ke-6 adalah ...",
+      "options": [
+        "133,33 unit",
+        "132,00 unit",
+        "127,67 unit",
+        "131,00 unit"
+      ],
+      "answer": 0,
+      "hint": "Moving average n periode hanya memakai n data terakhir sebelum periode yang diramalkan.",
+      "explanation": "MA3 periode ke-6 = (128 + 140 + 132) / 3 = 400 / 3 = 133,33 unit. Angka 131 adalah rata-rata kelima data, 127,67 adalah rata-rata tiga data pertama, dan 132 adalah hasil naive approach."
+    },
+    {
+      "id": "mrp-033",
+      "session": 3,
+      "question": "Penjualan sepatu di sebuah toko pada bulan 1 sampai 4 adalah 310, 330, 350, dan 340 pasang. Ternyata penjualan aktual bulan ke-5 adalah 360 pasang. Dengan moving average 4 bulanan, ramalan bulan ke-6 adalah ...",
+      "options": [
+        "332,5 pasang",
+        "345 pasang",
+        "338 pasang",
+        "350 pasang"
+      ],
+      "answer": 1,
+      "hint": "Saat data aktual terbaru tersedia, geser jendela rata-rata agar mencakup data terbaru dan buang data tertua.",
+      "explanation": "Ramalan bulan ke-6 = (330 + 350 + 340 + 360) / 4 = 1.380 / 4 = 345 pasang. Angka 332,5 adalah ramalan bulan ke-5 (belum memasukkan data terbaru), 338 adalah rata-rata lima bulan, dan 350 adalah rata-rata tiga bulan terakhir."
+    },
+    {
+      "id": "mrp-034",
+      "session": 3,
+      "question": "Permintaan periode 1 sampai 4 adalah 50, 54, 58, dan 62 unit. Dengan weighted moving average berbobot 0,4 untuk periode terbaru, lalu 0,3; 0,2; dan 0,1 untuk periode sebelumnya, ramalan periode ke-5 adalah ...",
+      "options": [
+        "54,0 unit",
+        "62,0 unit",
+        "56,0 unit",
+        "58,0 unit"
+      ],
+      "answer": 3,
+      "hint": "Bobot terbesar harus dipasangkan dengan data periode paling baru.",
+      "explanation": "F5 = 0,4(62) + 0,3(58) + 0,2(54) + 0,1(50) = 24,8 + 17,4 + 10,8 + 5 = 58,0 unit. Angka 54,0 muncul jika bobot dibalik (0,4 untuk data tertua), 56,0 adalah rata-rata biasa, dan 62,0 adalah naive approach."
+    },
+    {
+      "id": "mrp-035",
+      "session": 3,
+      "question": "Ramalan periode lalu adalah 200 unit, sedangkan permintaan aktual periode lalu 220 unit. Dengan exponential smoothing α = 0,2, ramalan periode ini adalah ...",
+      "options": [
+        "220 unit",
+        "196 unit",
+        "204 unit",
+        "216 unit"
+      ],
+      "answer": 2,
+      "hint": "Gunakan Ft = Ft-1 + α(At-1 − Ft-1); perhatikan urutan pengurangan aktual dan ramalan.",
+      "explanation": "Ft = 200 + 0,2(220 − 200) = 200 + 4 = 204 unit. Angka 216 muncul jika memakai bobot 0,8, angka 196 jika selisihnya dibalik (200 − 220), dan 220 adalah naive approach."
+    },
+    {
+      "id": "mrp-036",
+      "session": 3,
+      "question": "Data peramalan empat periode (aktual; ramalan): (100; 96), (105; 108), (98; 100), dan (110; 104). Nilai MAD (mean absolute deviation) adalah ...",
+      "options": [
+        "15",
+        "3,75",
+        "16,25",
+        "1,25"
+      ],
+      "answer": 1,
+      "hint": "MAD memakai nilai absolut setiap kesalahan sebelum dirata-ratakan.",
+      "explanation": "Kesalahan: 4, −3, −2, 6; nilai absolut: 4 + 3 + 2 + 6 = 15. MAD = 15 / 4 = 3,75. Angka 1,25 adalah rata-rata kesalahan bertanda (tanpa absolut), 16,25 adalah MSE, dan 15 adalah jumlah kesalahan absolut yang belum dibagi n."
+    },
+    {
+      "id": "mrp-037",
+      "session": 3,
+      "question": "Kesalahan peramalan (aktual − ramalan) selama lima periode adalah 3, −5, 2, −4, dan 6. Nilai MSE (mean squared error) adalah ...",
+      "options": [
+        "0,4",
+        "4",
+        "18",
+        "90"
+      ],
+      "answer": 2,
+      "hint": "Kuadratkan setiap kesalahan, jumlahkan, lalu bagi dengan jumlah periode.",
+      "explanation": "Kuadrat kesalahan: 9 + 25 + 4 + 16 + 36 = 90. MSE = 90 / 5 = 18. Angka 4 adalah MAD (20/5), 0,4 adalah rata-rata kesalahan bertanda, dan 90 adalah jumlah kuadrat yang belum dibagi n."
+    },
+    {
+      "id": "mrp-038",
+      "session": 3,
+      "question": "Data empat periode: permintaan aktual 200, 250, 400, dan 500 unit dengan kesalahan absolut masing-masing 10, 25, 20, dan 50 unit. Nilai MAPE adalah ...",
+      "options": [
+        "7,5%",
+        "7,78%",
+        "26,25%",
+        "30%"
+      ],
+      "answer": 0,
+      "hint": "Hitung persentase kesalahan absolut tiap periode terhadap aktualnya, lalu rata-ratakan.",
+      "explanation": "Persentase tiap periode: 10/200 = 5%, 25/250 = 10%, 20/400 = 5%, 50/500 = 10%. MAPE = (5 + 10 + 5 + 10) / 4 = 7,5%. Angka 30% adalah jumlahnya sebelum dibagi n, 7,78% diperoleh dari total kesalahan dibagi total aktual (105/1.350), dan 26,25 adalah MAD dalam unit."
+    },
+    {
+      "id": "mrp-039",
+      "session": 3,
+      "question": "Permintaan lima tahun terakhir (x = 1 sampai 5) adalah 20, 24, 27, 31, dan 33 ribu unit. Dengan metode trend projection least-square diperoleh Σx = 15, Σy = 135, Σx² = 55, dan Σxy = 438. Ramalan permintaan tahun ke-6 adalah ...",
+      "options": [
+        "33,0 ribu unit",
+        "30,3 ribu unit",
+        "36,9 ribu unit",
+        "40,2 ribu unit"
+      ],
+      "answer": 2,
+      "hint": "Hitung b = (Σxy − n·x̄·ȳ) / (Σx² − n·x̄²), lalu a = ȳ − b·x̄, kemudian substitusi x untuk tahun yang diramalkan.",
+      "explanation": "x̄ = 3 dan ȳ = 27. b = (438 − 5·3·27) / (55 − 5·9) = 33 / 10 = 3,3; a = 27 − 3,3·3 = 17,1. Ramalan x = 6: 17,1 + 3,3·6 = 36,9 ribu unit. Angka 33,0 adalah naive approach, 40,2 memakai x = 7, dan 30,3 memakai x = 4."
+    },
+    {
+      "id": "mrp-040",
+      "session": 3,
+      "question": "Sebuah perusahaan memiliki model regresi linier berganda ŷ = 120 + 3x1 − 4x2, dengan ŷ = penjualan (unit), x1 = tingkat upah (indeks), dan x2 = suku bunga (%). Jika x1 = 20 dan x2 = 5, ramalan penjualannya adalah ...",
+      "options": [
+        "180 unit",
+        "200 unit",
+        "160 unit",
+        "140 unit"
+      ],
+      "answer": 2,
+      "hint": "Substitusikan setiap variabel bebas ke koefisiennya masing-masing; perhatikan tanda koefisien x2.",
+      "explanation": "ŷ = 120 + 3(20) − 4(5) = 120 + 60 − 20 = 160 unit. Angka 200 muncul jika tanda koefisien x2 diabaikan (+20), 180 jika suku x2 dilupakan, dan 140 jika suku x1 dihitung 40 (salah substitusi)."
+    },
+    {
+      "id": "mrp-041",
+      "session": 4,
+      "question": "Barang jadi yang sedang dikirim dari pabrik menuju toko-toko penjualan dan memakan waktu beberapa hari termasuk jenis persediaan ...",
+      "options": [
+        "Lot-size inventory",
+        "Anticipation stock",
+        "Fluctuation stock",
+        "Pipeline inventory"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan bahwa barangnya sedang berada di perjalanan.",
+      "explanation": "Pipeline inventory adalah persediaan yang sedang dalam proses pengiriman dari tempat asal ke tempat penggunaan. Fluctuation stock untuk fluktuasi tak terduga, anticipation stock untuk permintaan yang dapat diramalkan, dan lot-size inventory dibeli dalam jumlah besar untuk diskon atau hemat ongkos angkut."
+    },
+    {
+      "id": "mrp-042",
+      "session": 4,
+      "question": "Produsen sirup menambah stok dua bulan sebelum Ramadan karena permintaan pada musim itu dapat diramalkan akan melonjak, sementara kapasitas produksi saat puncak tidak mencukupi. Jenis persediaan ini adalah ...",
+      "options": [
+        "Pipeline inventory",
+        "Safety stock untuk kesalahan pengiriman",
+        "Anticipation stock",
+        "Fluctuation stock"
+      ],
+      "answer": 2,
+      "hint": "Apakah lonjakan permintaannya diketahui sebelumnya atau tidak terduga?",
+      "explanation": "Anticipation stock disiapkan untuk permintaan yang dapat diramalkan, misalnya musim permintaan tinggi ketika kapasitas produksi tidak mampu memenuhinya. Fluctuation stock untuk fluktuasi yang tidak diperkirakan, pipeline inventory adalah barang dalam perjalanan, dan safety stock untuk kesalahan pengiriman bukan konteks kasus ini."
+    },
+    {
+      "id": "mrp-043",
+      "session": 4,
+      "question": "Menurut Taylor (2004), variabilitas terbesar di dalam rantai pasok adalah fenomena akumulasi permintaan secara drastis karena pengecer melakukan re-order dalam jumlah besar, misalnya untuk mengejar diskon. Fenomena ini disebut ...",
+      "options": [
+        "Turn and earn",
+        "Demand lumping",
+        "Pipeline inventory",
+        "Lead-time gap"
+      ],
+      "answer": 1,
+      "hint": "Istilahnya menggambarkan permintaan yang 'menggumpal' pada saat tertentu.",
+      "explanation": "Demand lumping adalah akumulasi permintaan secara drastis yang menjadi sumber variabilitas terbesar menurut Taylor (2004). Turn and earn adalah salah satu cara mengurangi demand lumping, lead-time gap adalah selisih waktu pasokan dengan waktu tunggu pelanggan, dan pipeline inventory adalah barang dalam perjalanan."
+    },
+    {
+      "id": "mrp-044",
+      "session": 4,
+      "question": "Salah satu cara yang dapat ditempuh untuk mengurangi demand lumping dalam rantai pasok adalah ...",
+      "options": [
+        "Memberikan diskon berdasarkan agregat pesanan, bukan per produk",
+        "Membebaskan pengecer memesan produk laku tanpa batasan",
+        "Melakukan promosi besar-besaran pada saat permintaan sedang tinggi",
+        "Memberikan diskon per produk agar pengecer memesan dalam jumlah lebih besar"
+      ],
+      "answer": 0,
+      "hint": "Cari kebijakan yang membuat pesanan lebih merata, bukan menumpuk pada satu waktu.",
+      "explanation": "Cara mengurangi demand lumping: diskon berdasarkan agregat pesanan, turn and earn (pembelian produk laku dibatasi sebagai proporsi penjualan), dan promosi saat permintaan lesu. Diskon per produk dan promosi saat permintaan tinggi justru memperbesar penumpukan, dan pemesanan tanpa batas bertentangan dengan turn and earn."
+    },
+    {
+      "id": "mrp-045",
+      "session": 4,
+      "question": "Biaya pemeriksaan kualitas dan kuantitas barang saat barang diterima di gudang termasuk ke dalam ...",
+      "options": [
+        "Biaya pemesanan",
+        "Biaya keusangan",
+        "Biaya penyimpanan",
+        "Biaya kekurangan"
+      ],
+      "answer": 0,
+      "hint": "Biaya ini muncul setiap kali ada pesanan yang datang, bukan karena barang disimpan lama.",
+      "explanation": "Biaya pemesanan mencakup biaya pengiriman, penyiapan faktur, pemeriksaan saat barang diterima, dan pemindahan ke gudang. Biaya penyimpanan terkait kepemilikan fisik barang (bunga, asuransi, sewa gudang), biaya kekurangan muncul saat permintaan melebihi stok, dan keusangan adalah bagian biaya penyimpanan."
+    },
+    {
+      "id": "mrp-046",
+      "session": 4,
+      "question": "Sebuah toko bangunan memeriksa stok setiap dua minggu sekali, kemudian memesan sejumlah barang agar persediaan kembali mencapai tingkat persediaan maksimum yang telah ditetapkan. Sistem persediaan yang digunakan adalah ...",
+      "options": [
+        "Sistem persediaan dasar (base stock)",
+        "Sistem periodik (periodic review system)",
+        "Sistem visual",
+        "Sistem reorder point"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan bahwa pemeriksaan dilakukan pada interval waktu tetap dengan target tingkat persediaan.",
+      "explanation": "Sistem periodik memeriksa persediaan pada interval tertentu dan memesan hingga target inventory level. Sistem reorder point memesan ketika stok mencapai titik pemesanan kembali, base stock memesan segera setelah barang diambil, dan sistem visual memakai tanda warna."
+    },
+    {
+      "id": "mrp-047",
+      "session": 4,
+      "question": "Rumah sakit menyimpan suku cadang mesin MRI yang mahal dan jarang diperlukan. Setiap kali satu suku cadang dipakai, rumah sakit langsung memesan penggantinya sehingga persediaan kembali ke jumlah semula (kebutuhan selama lead time ditambah safety stock). Sistem ini disebut ...",
+      "options": [
+        "Sistem persediaan dasar (base stock system)",
+        "Sistem reorder point dengan EOQ",
+        "Sistem visual",
+        "Sistem periodik"
+      ],
+      "answer": 0,
+      "hint": "Ciri khasnya: pemesanan segera setelah barang diambil, cocok untuk barang mahal yang jarang dipakai.",
+      "explanation": "Base stock system mempertahankan persediaan sebanyak kebutuhan selama procurement lead time ditambah safety stock, dengan pemesanan segera setelah barang dipakai, dan biasa dipakai untuk barang mahal yang jarang diperlukan. Sistem periodik memesan pada interval tetap, reorder point memesan dalam jumlah EOQ saat titik pemesanan tercapai, dan sistem visual memakai warna faktur."
+    },
+    {
+      "id": "mrp-048",
+      "session": 4,
+      "question": "Permintaan tahunan suatu bahan adalah 4.500 unit, biaya pemesanan Rp100.000 per pesanan, dan biaya penyimpanan Rp10.000 per unit per tahun. Besarnya EOQ adalah ...",
+      "options": [
+        "212 unit",
+        "90.000 unit",
+        "300 unit",
+        "30 unit"
+      ],
+      "answer": 2,
+      "hint": "Gunakan Q* = √(2DS/H); pastikan biaya pemesanan di pembilang dan biaya simpan di penyebut.",
+      "explanation": "EOQ = √(2 × 4.500 × 100.000 / 10.000) = √90.000 = 300 unit. Angka 212 muncul jika angka 2 dilupakan, 30 jika S dan H tertukar, dan 90.000 jika lupa menarik akar."
+    },
+    {
+      "id": "mrp-049",
+      "session": 4,
+      "question": "Permintaan tahunan sebuah produk 20.000 unit dan EOQ-nya 800 unit. Jumlah pemesanan dalam satu tahun (N) adalah ...",
+      "options": [
+        "25 kali",
+        "0,04 kali",
+        "50 kali",
+        "400 kali"
+      ],
+      "answer": 0,
+      "hint": "Jumlah pesanan per tahun membandingkan permintaan tahunan dengan ukuran setiap pesanan.",
+      "explanation": "N = D / Q* = 20.000 / 800 = 25 kali. Angka 50 muncul jika dibagi rata-rata persediaan (Q/2 = 400), 400 adalah Q/2 itu sendiri, dan 0,04 muncul jika rumusnya dibalik (Q/D)."
+    },
+    {
+      "id": "mrp-050",
+      "session": 4,
+      "question": "Sebuah perusahaan memiliki 250 hari kerja per tahun. Permintaan tahunan 10.000 unit dan setiap pesanan sebesar 500 unit. Waktu di antara pesanan (T) adalah ...",
+      "options": [
+        "50 hari",
+        "25 hari",
+        "12,5 hari",
+        "20 hari"
+      ],
+      "answer": 2,
+      "hint": "Hitung dahulu jumlah pesanan per tahun, lalu bagikan jumlah hari kerja dengan angka tersebut.",
+      "explanation": "N = 10.000 / 500 = 20 kali; T = 250 / 20 = 12,5 hari. Angka 20 adalah N (bukan hari), 25 hari muncul dari 250/10, dan 50 hari muncul dari 250/5."
+    },
+    {
+      "id": "mrp-051",
+      "session": 4,
+      "question": "Permintaan tahunan 7.200 unit, biaya pemesanan Rp50.000 per pesanan, dan biaya penyimpanan Rp2.000 per unit per tahun. Jika perusahaan memesan sebesar EOQ, biaya total tahunan (biaya pemesanan + biaya penyimpanan) adalah ...",
+      "options": [
+        "Rp1.800.000",
+        "Rp1.200.000",
+        "Rp600.000",
+        "Rp2.400.000"
+      ],
+      "answer": 1,
+      "hint": "Cari EOQ dulu, lalu hitung TC = (D/Q)S + (Q/2)H. Ingat rata-rata persediaan adalah Q/2.",
+      "explanation": "EOQ = √(2 × 7.200 × 50.000 / 2.000) = √360.000 = 600 unit. TC = (7.200/600)(50.000) + (600/2)(2.000) = 600.000 + 600.000 = Rp1.200.000. Rp600.000 hanya satu komponen biaya, dan Rp1.800.000 muncul jika biaya simpan dihitung dari Q, bukan Q/2."
+    },
+    {
+      "id": "mrp-052",
+      "session": 4,
+      "question": "Pada model diskon kuantitas, permintaan tahunan 8.000 unit, biaya pemesanan Rp45.000 per pesanan, harga per unit Rp8.000, dan biaya simpan 25% dari harga per tahun. Jumlah pemesanan optimal (Q*) pada tingkat harga tersebut adalah ...",
+      "options": [
+        "360.000 unit",
+        "300 unit",
+        "424 unit",
+        "600 unit"
+      ],
+      "answer": 3,
+      "hint": "Pada model diskon, biaya simpan = I × P, lalu gunakan Q* = √(2DS/IP).",
+      "explanation": "IP = 25% × 8.000 = Rp2.000. Q* = √(2 × 8.000 × 45.000 / 2.000) = √360.000 = 600 unit. Angka 300 muncul jika harga P dipakai tanpa I, 424 jika angka 2 dilupakan, dan 360.000 jika lupa menarik akar."
+    },
+    {
+      "id": "mrp-053",
+      "session": 4,
+      "question": "Pada model diskon kuantitas, harga diskon berlaku untuk pembelian minimal 1.000 unit, tetapi perhitungan Q* untuk harga diskon tersebut hanya 720 unit. Langkah yang tepat menurut prosedur adalah ...",
+      "options": [
+        "Tetap memesan 720 unit dengan harga diskon",
+        "Memesan 720 unit dua kali sekaligus menjadi 1.440 unit",
+        "Menyesuaikan jumlah pemesanan menjadi 1.000 unit, lalu menghitung biaya totalnya",
+        "Langsung mengabaikan tingkat diskon tersebut tanpa menghitung biayanya"
+      ],
+      "answer": 2,
+      "hint": "Jika Q* terlalu kecil untuk mendapat diskon, ada aturan penyesuaian sebelum membandingkan biaya total.",
+      "explanation": "Prosedur model diskon: jika Q* terlalu sedikit untuk memperoleh diskon, sesuaikan ke jumlah terendah yang mendapat diskon (1.000 unit), hitung biaya totalnya, lalu pilih yang biaya totalnya terendah. Memesan 720 unit tidak berhak atas harga diskon, mengabaikan tingkat diskon berisiko melewatkan biaya terendah, dan 1.440 unit bukan penyesuaian yang diatur."
+    },
+    {
+      "id": "mrp-054",
+      "session": 4,
+      "question": "Rata-rata kebutuhan bahan baku sebuah pabrik roti 40 kg per hari dan waktu tunggu pemesanan (lead time) 6 hari. Dengan sistem reorder point, pemesanan kembali dilakukan ketika persediaan tersisa ...",
+      "options": [
+        "6,7 kg",
+        "480 kg",
+        "46 kg",
+        "240 kg"
+      ],
+      "answer": 3,
+      "hint": "Reorder point = kebutuhan selama lead time.",
+      "explanation": "ROP = rata-rata kebutuhan per hari × lead time = 40 × 6 = 240 kg. Angka 46 berasal dari penjumlahan (40 + 6), 6,7 dari pembagian (40/6), dan 480 dari menghitung lead time dua kali."
+    },
+    {
+      "id": "mrp-055",
+      "session": 4,
+      "question": "Kebutuhan rata-rata sebuah komponen 15 unit per hari, procurement lead time 8 hari, dan safety stock ditetapkan 50 unit. Dalam sistem persediaan dasar (base stock), jumlah persediaan dasar yang dipertahankan adalah ...",
+      "options": [
+        "70 unit",
+        "120 unit",
+        "170 unit",
+        "50 unit"
+      ],
+      "answer": 2,
+      "hint": "Persediaan dasar terdiri atas dua komponen: kebutuhan selama lead time dan cadangan pengaman.",
+      "explanation": "Persediaan dasar = kebutuhan selama lead time + safety stock = (15 × 8) + 50 = 120 + 50 = 170 unit. Angka 120 hanya kebutuhan selama lead time, 70 adalah hasil (15 + 8) + 50 yang keliru, dan 50 hanya safety stock."
+    },
+    {
+      "id": "mrp-056",
+      "session": 5,
+      "question": "Menurut Chopra dan Meindl (2013), urutan langkah untuk mencapai strategic fit adalah ...",
+      "options": [
+        "Memahami pelanggan dan ketidakpastian rantai pasok, memahami kemampuan rantai pasok, lalu mencapai strategi yang tepat",
+        "Mencapai strategi yang tepat, memahami pelanggan, lalu memahami kemampuan rantai pasok",
+        "Memilih pemasok, membangun gudang, lalu memahami ketidakpastian permintaan",
+        "Memahami kemampuan rantai pasok, menetapkan harga jual, lalu memahami pelanggan"
+      ],
+      "answer": 0,
+      "hint": "Strategi yang cocok selalu berangkat dari sisi pelanggan terlebih dahulu.",
+      "explanation": "Tiga langkah strategic fit: (1) memahami pelanggan dan ketidakpastian rantai pasok, (2) memahami kemampuan rantai pasok, (3) mencapai strategi yang tepat. Pilihan lain mengacak urutan atau memasukkan langkah yang tidak termasuk kerangka Chopra dan Meindl."
+    },
+    {
+      "id": "mrp-057",
+      "session": 5,
+      "question": "Sebuah perusahaan fesyen menjual produk yang sangat inovatif dengan implied demand uncertainty tinggi. Agar tercapai strategic fit, rantai pasok yang sebaiknya dibangun adalah ...",
+      "options": [
+        "Rantai pasok dengan lead time yang sengaja diperpanjang",
+        "Rantai pasok dengan variasi produk sesedikit mungkin",
+        "Rantai pasok yang efisien dengan biaya serendah mungkin",
+        "Rantai pasok yang responsif"
+      ],
+      "answer": 3,
+      "hint": "Tingkat responsiveness harus konsisten dengan implied uncertainty.",
+      "explanation": "Pada langkah ketiga strategic fit, tingkat responsiveness harus sejalan dengan implied uncertainty; ketidakpastian tinggi membutuhkan rantai pasok responsif. Rantai pasok efisien cocok untuk ketidakpastian rendah, sedangkan mengurangi variasi produk atau memperpanjang lead time justru menurunkan responsiveness."
+    },
+    {
+      "id": "mrp-058",
+      "session": 5,
+      "question": "Dalam pandangan pelanggan, lead-time adalah ...",
+      "options": [
+        "Waktu sejak material pertama kali dibeli sampai pembayaran pelanggan diterima (cash to cash cycle)",
+        "Waktu yang dibutuhkan mesin bottleneck untuk memproses satu unit produk",
+        "Waktu menunggu sejak memberikan order sampai barang dikirimkan (order to delivery cycle)",
+        "Waktu penyimpanan barang di gudang sampai barang usang"
+      ],
+      "answer": 2,
+      "hint": "Bedakan sudut pandang pelanggan (menunggu barang) dan pemasok (menunggu uang).",
+      "explanation": "Bagi pelanggan, lead-time adalah order to delivery cycle, yaitu waktu dari pemberian order sampai barang dikirim. Cash to cash cycle adalah pandangan pemasok, waktu proses bottleneck adalah konsep OPT, dan waktu simpan sampai usang bukan definisi lead-time."
+    },
+    {
+      "id": "mrp-059",
+      "session": 5,
+      "question": "Bagi pemasok, lead-time dipandang sebagai cash to cash cycle. Maksudnya adalah ...",
+      "options": [
+        "Total waktu modal kerja tertanam sejak material pertama kali dibeli sampai pembayaran dari pelanggan diterima",
+        "Waktu sejak pelanggan memesan sampai barang diterima pelanggan",
+        "Waktu yang dibutuhkan untuk menyetujui kontrak dengan pemasok baru",
+        "Waktu sejak faktur dicetak sampai barang dikirim ke pelanggan"
+      ],
+      "answer": 0,
+      "hint": "Kata 'cash' di awal dan di akhir menandai uang yang keluar dan uang yang kembali.",
+      "explanation": "Cash to cash cycle adalah waktu mengonversi order menjadi kas, yaitu sejak material dibeli (uang keluar) sampai pembayaran pelanggan diterima (uang masuk), dihitung juga lewat days of inventory. Pilihan kedua adalah order to delivery cycle versi pelanggan, sedangkan dua pilihan lain hanya potongan proses."
+    },
+    {
+      "id": "mrp-060",
+      "session": 5,
+      "question": "Sebuah pabrik garmen ingin menurunkan logistic lead time dengan pendekatan Optimized Production Technology (OPT) dari Goldratt. Langkah yang paling tepat adalah ...",
+      "options": [
+        "Memusatkan perbaikan pada aktivitas bottleneck, yaitu aktivitas paling lambat dalam rantai proses",
+        "Memperpanjang customer order cycle agar pelanggan menunggu lebih lama",
+        "Memperbaiki semua aktivitas non-bottleneck terlebih dahulu karena jumlahnya lebih banyak",
+        "Menambah persediaan di setiap tahap agar aliran kerja tidak berhenti"
+      ],
+      "answer": 0,
+      "hint": "Menurut OPT, aktivitas mana yang membatasi kecepatan keseluruhan proses?",
+      "explanation": "OPT menyatakan perbaikan dilakukan pada bottleneck karena aktivitas paling lambat itulah yang menentukan kecepatan aliran; perbaikan non-bottleneck tidak berpengaruh pada keseluruhan aktivitas. OPT juga bertujuan menurunkan persediaan, dan membuat pelanggan menunggu lebih lama bukan cara menurunkan lead time."
+    },
+    {
+      "id": "mrp-061",
+      "session": 5,
+      "question": "Dasar pemikiran improved visibility of demand dalam strategi lead-time adalah ...",
+      "options": [
+        "Menyimpan persediaan sebanyak mungkin di setiap gudang",
+        "Mengurangi jumlah pelanggan agar permintaan lebih mudah diramalkan",
+        "Membuat pelanggan menunggu lebih lama agar produksi lebih stabil",
+        "Memperoleh informasi lebih awal (early warning) tentang setiap perubahan permintaan pelanggan"
+      ],
+      "answer": 3,
+      "hint": "Visibility berarti 'dapat melihat' permintaan lebih jauh ke depan.",
+      "explanation": "Improved visibility of demand memperpanjang customer order cycle dalam arti mencari informasi lebih awal tentang perubahan permintaan, bukan membuat pelanggan menunggu lebih lama. Kuncinya juga mengurangi non-value adding time, terutama pada proses dengan persediaan tinggi; menimbun persediaan atau mengurangi pelanggan bukan inti konsep ini."
+    },
+    {
+      "id": "mrp-062",
+      "session": 5,
+      "question": "Banyak perusahaan menghadapi masalah bahwa waktu yang dibutuhkan untuk membeli, membuat, dan mengirim barang jadi lebih panjang daripada waktu tunggu yang bersedia diterima pelanggan. Selisih waktu ini dikenal sebagai ...",
+      "options": [
+        "Strategic fit",
+        "Lead-time gap",
+        "Demand lumping",
+        "Cash to cash cycle"
+      ],
+      "answer": 1,
+      "hint": "Istilahnya menunjukkan 'celah' antara dua ukuran waktu.",
+      "explanation": "Lead-time gap adalah selisih antara logistic lead time (beli, buat, kirim) dengan order cycle yang bersedia ditunggu pelanggan. Cash to cash cycle adalah lead-time versi pemasok, demand lumping adalah akumulasi permintaan drastis, dan strategic fit adalah keselarasan strategi kompetitif dengan strategi rantai pasok."
+    },
+    {
+      "id": "mrp-063",
+      "session": 5,
+      "question": "Menurut materi integrasi rantai pasok, kapan sebuah perusahaan dinilai siap untuk melakukan integrasi eksternal pada proses utama rantai pasok?",
+      "options": [
+        "Ketika perusahaan sudah memiliki pemasok tunggal untuk semua bahan",
+        "Ketika perusahaan sudah menghentikan pengukuran kinerja internal",
+        "Segera setelah perusahaan berdiri, sebelum proses internal dibenahi",
+        "Ketika perusahaan sudah mencapai proses integrasi internal yang layak"
+      ],
+      "answer": 3,
+      "hint": "Integrasi berlangsung bertahap: dari dalam perusahaan dulu, baru keluar.",
+      "explanation": "Materi menyatakan bahwa ketika perusahaan sudah mencapai integrasi internal yang layak, perusahaan siap melakukan integrasi eksternal. Pemasok tunggal bukan syarat, integrasi eksternal tidak dilakukan sebelum proses internal dibenahi, dan pengukuran kinerja justru diperlukan."
+    },
+    {
+      "id": "mrp-064",
+      "session": 5,
+      "question": "Tiga elemen penting dalam Collaborative Planning, Forecasting and Replenishment (CPFR) adalah ...",
+      "options": [
+        "Penundaan, spekulasi, dan hedging",
+        "Collaborative demand planning, joint capacity planning, dan synchronized order fulfillment",
+        "Customer relationship management, internal supply chain management, dan supplier relationship management",
+        "Peramalan, pengurangan risiko, dan proteksi"
+      ],
+      "answer": 1,
+      "hint": "Ketiga elemen CPFR semuanya bersifat kolaboratif: perencanaan permintaan, kapasitas, dan pemenuhan pesanan.",
+      "explanation": "Elemen CPFR adalah collaborative demand planning, joint capacity planning, dan synchronized order fulfillment. CRM-ISCM-SRM adalah tiga proses makro TI rantai pasok, penundaan-spekulasi-hedging adalah strategi risiko Manuj dan Mentzer, dan peramalan-pengurangan risiko-proteksi adalah strategi menghadapi disruption."
+    },
+    {
+      "id": "mrp-065",
+      "session": 5,
+      "question": "Hambatan terbesar yang umum dihadapi dalam penerapan CPFR adalah ...",
+      "options": [
+        "Kurangnya kepercayaan antarpartner sehingga kolaborasi tidak berjalan optimal",
+        "Jumlah partner yang terlalu sedikit dalam rantai pasok",
+        "Tidak tersedianya teknologi berbasis web untuk berbagi informasi",
+        "Terlalu akuratnya peramalan permintaan jangka panjang"
+      ],
+      "answer": 0,
+      "hint": "CPFR mensyaratkan keterbukaan informasi. Apa yang membuat partner enggan terbuka?",
+      "explanation": "Materi menyebut hambatan terbesar CPFR adalah kekurangpercayaan antarpartner. CPFR justru berevolusi menjadi perangkat berbasis web, peramalan yang akurat adalah manfaat CPFR, dan jumlah partner tidak disebut sebagai hambatan utama."
+    },
+    {
+      "id": "mrp-066",
+      "session": 5,
+      "question": "Mengapa pemusatan informasi permintaan dalam rantai pasok dapat mengurangi bullwhip effect?",
+      "options": [
+        "Setiap tingkatan dapat memaksimalkan keuntungannya masing-masing",
+        "Setiap pihak meramalkan permintaan berdasarkan pesanan dari pihak sebelumnya",
+        "Setiap pihak dapat memakai data permintaan pelanggan yang nyata sehingga peramalannya lebih akurat",
+        "Informasi permintaan hanya disimpan oleh pengecer sehingga distorsi berkurang"
+      ],
+      "answer": 2,
+      "hint": "Bandingkan kondisi saat setiap pihak melihat data pelanggan akhir dengan kondisi saat hanya melihat pesanan dari pihak di bawahnya.",
+      "explanation": "Informasi permintaan yang terpusat membuat setiap anggota rantai pasok menggunakan data permintaan pelanggan yang nyata sehingga peramalan lebih akurat. Meramalkan dari pesanan pihak sebelumnya justru memicu bullwhip effect, memaksimalkan keuntungan sendiri-sendiri adalah penyebab kurangnya koordinasi, dan informasi yang hanya disimpan pengecer berarti tidak terpusat."
+    },
+    {
+      "id": "mrp-067",
+      "session": 6,
+      "question": "Menurut Beck (1992), tiga komponen utama dalam risiko adalah ...",
+      "options": [
+        "Pencegahan, proteksi, dan recovery",
+        "Risiko suplai, risiko permintaan, dan risiko operasional",
+        "Cost reduction, capital reduction, dan service improvement",
+        "Kejadian (event), probabilitas kejadian, dan dampak dari kejadian"
+      ],
+      "answer": 3,
+      "hint": "Pikirkan apa saja yang perlu diketahui untuk menilai suatu risiko: apa yang terjadi, seberapa mungkin, dan seberapa besar akibatnya.",
+      "explanation": "Beck (1992) menyebut risiko terdiri atas event, probability of occurrence, dan impact. Suplai-permintaan-operasional adalah klasifikasi tipe risiko, cost-capital-service adalah tujuan strategi SCM, dan pencegahan-proteksi-recovery adalah kelompok strategi menghadapi disruption."
+    },
+    {
+      "id": "mrp-068",
+      "session": 6,
+      "question": "Sebuah pabrik mengalami keterlambatan pasokan dari salah satu pemasoknya, lalu manajer menerapkan multi-sourcing agar tetap memiliki cadangan pasokan. Menurut Waters (2007), risiko yang dihadapi termasuk ...",
+      "options": [
+        "Risiko eksternal, karena berasal dari lingkungan di luar rantai pasok",
+        "Risiko internal, karena terjadi pada kegiatan operasional dan umumnya dapat dikontrol manajer",
+        "Risiko yang tidak dapat dikelola sama sekali oleh manajer",
+        "Risiko keamanan, karena mengancam sistem informasi perusahaan"
+      ],
+      "answer": 1,
+      "hint": "Bedakan risiko yang dapat dikendalikan manajer dengan risiko yang hanya bisa diminimalkan dampaknya.",
+      "explanation": "Waters (2007) mengategorikan keterlambatan pengiriman, kekurangan stok, dan risiko pemasok sebagai risiko internal yang umumnya dapat dikontrol manajer, misalnya dengan multi-sourcing. Risiko eksternal berasal dari luar rantai pasok seperti bencana atau perang, risiko keamanan terkait ancaman SDM dan sistem informasi, dan kasus ini jelas dapat dikelola."
+    },
+    {
+      "id": "mrp-069",
+      "session": 6,
+      "question": "Potensi terjadinya variasi biaya, waktu, kualitas, dan variasi lainnya dalam aktivitas inbound supply sehingga memengaruhi kemampuan perusahaan memenuhi kebutuhan konsumen termasuk tipe risiko ...",
+      "options": [
+        "Risiko suplai (supply risk)",
+        "Risiko operasional (operational risk)",
+        "Risiko permintaan (demand risk)",
+        "Risiko keamanan (security risk)"
+      ],
+      "answer": 0,
+      "hint": "Inbound berarti aliran yang masuk ke perusahaan dari pemasok.",
+      "explanation": "Menurut Christopher & Peck (2004) dan Manuj & Mentzer (2008), risiko suplai adalah variasi biaya, waktu, dan kualitas pada aktivitas inbound supply. Risiko permintaan terkait aliran outbound, risiko operasional terkait proses internal perusahaan, dan risiko keamanan terkait ancaman terhadap SDM, operasi, dan sistem informasi."
+    },
+    {
+      "id": "mrp-070",
+      "session": 6,
+      "question": "Pada lima level integrasi supply chain risk management menurut Waters (2007), level di mana penerapan manajemen risiko menjadi lebih luas dan terkoordinasi sepanjang rantai pasok dengan mengikutsertakan supplier tingkat pertama dan customer adalah ...",
+      "options": [
+        "Level 5",
+        "Level 2",
+        "Level 3",
+        "Level 4"
+      ],
+      "answer": 3,
+      "hint": "Urutkan level dari tidak ada manajemen risiko hingga rantai pasok yang lebih luas.",
+      "explanation": "Level 4 adalah penerapan yang lebih luas dan terkoordinasi dengan supplier tingkat pertama dan customer. Level 2 masih berupa penerapan dasar di aktivitas logistik terpisah, level 3 sudah luas tetapi belum terintegrasi antarorganisasi, dan level 5 diperluas ke rantai pasok yang lebih luas lagi."
+    },
+    {
+      "id": "mrp-071",
+      "session": 6,
+      "question": "Standar manajemen risiko yang berisi prinsip dan pedoman dalam penerapan manajemen risiko adalah ...",
+      "options": [
+        "ISO 31000:2009",
+        "SOLVENCY II:2012",
+        "BS 31100:2008",
+        "AS/NZS 4360:2004"
+      ],
+      "answer": 0,
+      "hint": "Ingat pasangan setiap standar dengan penggunaannya: asuransi, sektor riil, kode praktik, atau prinsip dan pedoman.",
+      "explanation": "ISO 31000:2009 adalah standar yang berisi prinsip dan pedoman penerapan manajemen risiko. SOLVENCY II untuk perusahaan asuransi, AS/NZS 4360:2004 umumnya untuk sektor riil, dan BS 31100:2008 adalah kode praktik manajemen risiko."
+    },
+    {
+      "id": "mrp-072",
+      "session": 6,
+      "question": "Alat identifikasi risiko yang menunjukkan bahwa sekitar 80% risiko berasal dari 20% sebab sehingga memudahkan perusahaan memprioritaskan risiko adalah ...",
+      "options": [
+        "Analisis Pareto",
+        "Five whys",
+        "Checklist",
+        "Diagram sebab-akibat (fishbone)"
+      ],
+      "answer": 0,
+      "hint": "Ingat aturan 80/20.",
+      "explanation": "Analisis Pareto menunjukkan 80% risiko berasal dari 20% sebab sehingga risiko paling berpeluang terjadi lagi lebih mudah diidentifikasi. Five whys menanyakan penyebab secara berulang, diagram fishbone memetakan sebab-akibat, dan checklist berupa daftar periksa."
+    },
+    {
+      "id": "mrp-073",
+      "session": 6,
+      "question": "Metode manajemen risiko yang secara khusus digunakan untuk membantu pemain rantai pasok memahami risiko pada komoditas hasil pertanian (Jaffe, 2010) adalah ...",
+      "options": [
+        "Value chain analysis",
+        "COSO ERM",
+        "CPFR",
+        "RapAgRisk (Rapid Agricultural Supply Chain Risk Assessment)"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan kata 'Ag' pada nama metodenya.",
+      "explanation": "RapAgRisk adalah metode penilaian risiko cepat untuk rantai pasok pertanian yang mencakup identifikasi risiko, tingkat keparahan, potensi kehilangan, dan pilihan manajemen risiko. COSO ERM adalah kerangka umum manajemen risiko perusahaan, CPFR adalah kolaborasi peramalan dan pengisian ulang, dan value chain analysis menganalisis penciptaan nilai."
+    },
+    {
+      "id": "mrp-074",
+      "session": 6,
+      "question": "Sebuah produsen otomotif menempatkan pemasok dan fasilitas produksinya tersebar di beberapa negara agar gangguan di satu lokasi tidak melumpuhkan seluruh pasokan. Menurut Manuj dan Mentzer (2008), strategi ini disebut ...",
+      "options": [
+        "Speculation",
+        "Avoidance",
+        "Postponement",
+        "Hedging"
+      ],
+      "answer": 3,
+      "hint": "Strategi ini menyebarkan 'taruhan' ke banyak tempat untuk mengurangi dampak risiko.",
+      "explanation": "Hedging adalah memiliki pemasok dan fasilitas yang tersebar secara global untuk mengurangi dampak risiko. Postponement menunda penggunaan sumber daya dan diferensiasi produk, avoidance menghindari pasar berisiko, dan speculation adalah pengambilan risiko selektif yang merupakan kebalikan postponement."
+    },
+    {
+      "id": "mrp-075",
+      "session": 6,
+      "question": "Sebuah produsen cat memproduksi cat dasar yang standar dan baru mencampur warna sesuai pesanan di toko agar diferensiasi produk terjadi sedekat mungkin dengan permintaan. Strategi penanganan risiko yang digunakan adalah ...",
+      "options": [
+        "Spekulasi (speculation)",
+        "Sekuritas (security)",
+        "Control/share/transfer",
+        "Penundaan (postponement)"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan bahwa proses diferensiasi produk sengaja diundur.",
+      "explanation": "Postponement menunda penggunaan sumber daya dan diferensiasi produk melalui standardisasi, commonality, atau modular design sehingga proses lebih fleksibel. Spekulasi adalah kebalikannya, control/share/transfer memakai integrasi vertikal dan kontrak, sedangkan sekuritas menangani keamanan sistem dan angkutan."
+    },
+    {
+      "id": "mrp-076",
+      "session": 6,
+      "question": "Di antara tiga tujuan strategi rantai pasok, tujuan yang berfokus meminimalkan tingkat investasi dalam strategi logistik meskipun dapat menghasilkan biaya variabel yang lebih tinggi adalah ...",
+      "options": [
+        "Cost reduction",
+        "Capital reduction",
+        "Risk avoidance",
+        "Service improvement"
+      ],
+      "answer": 1,
+      "hint": "Bedakan antara menekan biaya operasional dan menekan modal yang diinvestasikan.",
+      "explanation": "Capital reduction bertujuan meminimalkan tingkat investasi dalam strategi logistik dengan harapan pengembalian investasi meningkat, walau biaya variabel bisa lebih tinggi. Cost reduction meminimalkan biaya logistik, service improvement memperbaiki layanan meski biaya naik, dan risk avoidance bukan salah satu dari tiga tujuan tersebut."
+    },
+    {
+      "id": "mrp-077",
+      "session": 6,
+      "question": "Dalam value chain analysis (Hitt, 2005), aktivitas yang berkaitan dengan penciptaan fisik produk, penjualan, distribusi ke pembeli, dan servis setelah penjualan disebut ...",
+      "options": [
+        "Market driven value chain",
+        "Aktivitas pendukung (support activities)",
+        "Aktivitas primer (primary activities)",
+        "Cost driver"
+      ],
+      "answer": 2,
+      "hint": "Aktivitas mana yang langsung bersentuhan dengan produk dan pembeli?",
+      "explanation": "Aktivitas primer berkaitan dengan penciptaan fisik produk, penjualan, distribusi, dan layanan purna jual. Aktivitas pendukung membantu perusahaan secara keseluruhan agar aktivitas primer berjalan, cost driver adalah faktor penyebab biaya yang diidentifikasi dalam tahapan VCA, dan market driven value chain adalah salah satu kategori rantai nilai."
+    },
+    {
+      "id": "mrp-078",
+      "session": 6,
+      "question": "Akibat gangguan pasokan, sebuah perusahaan gagal memenuhi pesanan selama berbulan-bulan sehingga pelanggannya beralih ke produk pesaing dan pangsa pasar perusahaan turun. Kerugian jangka panjang ini disebut ...",
+      "options": [
+        "Operational risk",
+        "Strategic loss",
+        "Acceptance loss",
+        "Tactical loss"
+      ],
+      "answer": 1,
+      "hint": "Bedakan kerugian penjualan jangka pendek dengan hilangnya posisi pasar jangka panjang.",
+      "explanation": "Strategic loss adalah hilangnya market share dalam jangka panjang karena konsumen beralih ke pesaing. Tactical loss adalah hilangnya penjualan dan pendapatan jangka pendek, acceptance loss bukan istilah dalam materi, dan operational risk adalah tipe risiko, bukan jenis kerugian akibat disruption."
+    },
+    {
+      "id": "mrp-079",
+      "session": 6,
+      "question": "Sebelum menandatangani kontrak, perusahaan menelusuri kesehatan finansial calon pemasok dan memilih lokasi pabrik yang kecil kemungkinan terkena bencana. Menurut Gurnani et al. (2012), tindakan ini termasuk strategi pencegahan berupa ...",
+      "options": [
+        "Pengurangan risiko (risk reduction)",
+        "Recovery melalui asuransi",
+        "Proteksi terhadap informasi",
+        "Peramalan (forecasting)"
+      ],
+      "answer": 0,
+      "hint": "Strategi pencegahan terdiri atas dua jenis; mana yang menurunkan kemungkinan terjadinya disruption berdampak tinggi?",
+      "explanation": "Risk reduction mengurangi kemungkinan disruption berdampak tinggi, misalnya melalui pemilihan lokasi yang aman dan penelusuran kondisi finansial pemasok. Forecasting berfokus mengidentifikasi kejadian dan mengevaluasi probabilitasnya, proteksi informasi termasuk strategi proteksi, dan asuransi termasuk tindakan recovery setelah disruption."
+    },
+    {
+      "id": "mrp-080",
+      "session": 6,
+      "question": "Sebuah perusahaan menghadapi risiko disruption yang kecil, tetapi biaya untuk memitigasinya sangat tinggi. Strategi yang paling tepat menurut Gurnani et al. (2012) adalah ...",
+      "options": [
+        "Strategi diversifikasi pemasok",
+        "Proteksi terhadap kapasitas",
+        "Acceptance strategy (menghadapi disruption tersebut)",
+        "Supply backup darurat"
+      ],
+      "answer": 2,
+      "hint": "Bandingkan besarnya risiko dengan biaya mitigasinya.",
+      "explanation": "Jika risiko disruption kecil tetapi upaya mitigasi mahal, strategi yang paling tepat adalah acceptance strategy, yaitu menghadapi disruption tersebut. Diversifikasi, supply backup, dan proteksi kapasitas semuanya membutuhkan biaya mitigasi yang dalam kasus ini tidak sebanding dengan risikonya."
+    },
+    {
+      "id": "mrp-081",
+      "session": 7,
+      "question": "Tingkat ketersediaan produk dapat diukur dengan menggunakan ...",
+      "options": [
+        "Value density atau profit margin",
+        "EOQ atau reorder point",
+        "Cycle service level atau fill rate",
+        "MAD atau MAPE"
+      ],
+      "answer": 2,
+      "hint": "Cari ukuran yang menunjukkan seberapa besar permintaan pelanggan dapat dipenuhi dari persediaan.",
+      "explanation": "Materi menyebut tingkat ketersediaan produk diukur dengan cycle service level atau fill rate. Value density dan profit margin adalah konsep transportasi dan keuangan, MAD dan MAPE adalah ukuran akurasi peramalan, sedangkan EOQ dan reorder point adalah alat menentukan jumlah dan waktu pemesanan."
+    },
+    {
+      "id": "mrp-082",
+      "session": 7,
+      "question": "Sebuah toko membeli jaket musiman seharga Rp120.000 per unit dan menjualnya Rp200.000 per unit. Jaket yang tidak terjual di akhir musim dapat dijual Rp70.000 per unit. Cycle service level optimal (CSL*) adalah sekitar ...",
+      "options": [
+        "40%",
+        "61,5%",
+        "62,5%",
+        "38,5%"
+      ],
+      "answer": 1,
+      "hint": "Hitung Cu = p − c dan Co = c − s, lalu CSL* = Cu / (Cu + Co).",
+      "explanation": "Cu = 200.000 − 120.000 = 80.000; Co = 120.000 − 70.000 = 50.000. CSL* = 80.000 / 130.000 ≈ 61,5%. Angka 38,5% adalah Co/(Cu + Co) yang terbalik, 62,5% adalah Co/Cu, dan 40% adalah Cu/p."
+    },
+    {
+      "id": "mrp-083",
+      "session": 7,
+      "question": "Toko olahraga membeli peralatan ski seharga $60 per set dan menjualnya $150. Sisa barang di akhir musim dapat dijual $35 per set, tetapi menyimpan sisa barang menimbulkan biaya $5 per set. Nilai CSL* adalah ...",
+      "options": [
+        "78,3%",
+        "25%",
+        "81,8%",
+        "75%"
+      ],
+      "answer": 3,
+      "hint": "Salvage value bersih harus memperhitungkan biaya menyimpan barang sisa.",
+      "explanation": "Salvage value bersih s = 35 − 5 = $30; Cu = 150 − 60 = $90; Co = 60 − 30 = $30. CSL* = 90 / (90 + 30) = 75%. Angka 78,3% muncul jika biaya simpan diabaikan (s = 35), 81,8% jika biaya simpan malah ditambahkan (s = 40), dan 25% adalah Co/(Cu + Co)."
+    },
+    {
+      "id": "mrp-084",
+      "session": 7,
+      "question": "Permintaan suatu produk musiman berdistribusi normal dengan rata-rata 500 unit dan standar deviasi 80 unit. CSL* yang diinginkan 90% dengan nilai z = 1,28. Ukuran pesanan optimal (O*) adalah sekitar ...",
+      "options": [
+        "572 unit",
+        "602 unit",
+        "580 unit",
+        "398 unit"
+      ],
+      "answer": 1,
+      "hint": "O* adalah jumlah pesanan yang membuat peluang permintaan ≤ O* sama dengan CSL*; pada distribusi normal, O* = μ + zσ.",
+      "explanation": "O* = 500 + 1,28 × 80 = 500 + 102,4 = 602,4 ≈ 602 unit. Angka 398 muncul jika zσ dikurangkan, 572 jika memakai 0,9 sebagai pengganti z, dan 580 jika hanya menambah satu kali σ."
+    },
+    {
+      "id": "mrp-085",
+      "session": 7,
+      "question": "Sebuah distributor menetapkan reorder point (ROP) 650 unit. Rata-rata permintaan 50 unit per hari dan lead time 10 hari. Besarnya safety inventory (ss) adalah ...",
+      "options": [
+        "150 unit",
+        "1.150 unit",
+        "600 unit",
+        "500 unit"
+      ],
+      "answer": 0,
+      "hint": "Safety inventory adalah selisih antara ROP dan rata-rata permintaan selama lead time.",
+      "explanation": "ss = ROP − D·L = 650 − (50 × 10) = 650 − 500 = 150 unit. Angka 500 adalah permintaan selama lead time, 600 muncul jika hanya dikurangi permintaan sehari, dan 1.150 muncul jika keduanya dijumlahkan."
+    },
+    {
+      "id": "mrp-086",
+      "session": 7,
+      "question": "Pada kasus permintaan yang ditunda (backlogged) selama persediaan habis, sebuah toko memiliki biaya simpan H = Rp2.000 per unit per tahun, ukuran lot Q = 500 unit, permintaan tahunan D = 10.000 unit, dan biaya kekurangan Cu = Rp1.000 per unit. Dengan CSL* = 1 − HQ/(D·Cu), tingkat cycle service optimal adalah ...",
+      "options": [
+        "10%",
+        "90,9%",
+        "95%",
+        "90%"
+      ],
+      "answer": 3,
+      "hint": "Hitung HQ dan D·Cu terlebih dahulu, lalu masukkan ke rumus yang diberikan.",
+      "explanation": "HQ = 2.000 × 500 = 1.000.000; D·Cu = 10.000 × 1.000 = 10.000.000. CSL* = 1 − 1.000.000/10.000.000 = 1 − 0,1 = 90%. Angka 90,9% adalah hasil rumus kasus penjualan hilang [1 − HQ/(HQ + D·Cu)], dan 10% adalah rasio HQ/(D·Cu) yang lupa dikurangkan dari 1."
+    },
+    {
+      "id": "mrp-087",
+      "session": 7,
+      "question": "Bagaimana perbandingan tingkat cycle service optimal antara kasus penjualan yang hilang (lost sales) dan penjualan yang tertunda (backlogged) selama stockout?",
+      "options": [
+        "CSL optimal pada umumnya lebih tinggi jika penjualan hilang daripada jika penjualan tertunda",
+        "CSL optimal tidak dapat dihitung pada kasus penjualan hilang",
+        "CSL optimal selalu sama pada kedua kasus karena biaya simpannya sama",
+        "CSL optimal pada umumnya lebih rendah jika penjualan hilang daripada jika penjualan tertunda"
+      ],
+      "answer": 0,
+      "hint": "Bandingkan kerugian saat pelanggan pergi selamanya dengan saat pelanggan mau menunggu.",
+      "explanation": "Materi menyatakan level cycle service optimal umumnya lebih tinggi jika penjualan gagal (hilang) daripada tertunda, karena kehilangan penjualan lebih merugikan sehingga perusahaan perlu ketersediaan lebih tinggi. CSL optimal tidak selalu sama dan tetap dapat dihitung untuk kasus penjualan hilang."
+    },
+    {
+      "id": "mrp-088",
+      "session": 7,
+      "question": "Sebuah peritel berhasil menjual sisa barang musiman kepada outlet diskon dengan harga yang lebih tinggi dari sebelumnya (salvage value naik). Dampaknya terhadap tingkat ketersediaan produk optimal adalah ...",
+      "options": [
+        "Menurun, karena cost of understocking ikut turun",
+        "Meningkat, karena cost of overstocking turun sehingga rasio Co terhadap Cu mengecil",
+        "Tidak berubah, karena salvage value tidak memengaruhi CSL*",
+        "Menurun, karena cost of overstocking naik"
+      ],
+      "answer": 1,
+      "hint": "Lihat hubungan salvage value dengan Co = c − s, lalu dampaknya pada rasio Co/Cu.",
+      "explanation": "Salvage value yang lebih tinggi menurunkan Co = c − s, sehingga rasio Co/Cu mengecil dan tingkat ketersediaan optimal meningkat. Cu = p − c tidak dipengaruhi salvage value, dan Co justru turun, bukan naik."
+    },
+    {
+      "id": "mrp-089",
+      "session": 7,
+      "question": "Sebuah perusahaan memilih kombinasi dua pemasok: satu pemasok berbiaya murah tetapi kurang mampu menangani ketidakpastian, dan satu pemasok fleksibel dengan biaya lebih tinggi. Cara mengurangi ketidakpastian ini disebut ...",
+      "options": [
+        "Quick response",
+        "Tailored sourcing",
+        "Single sourcing",
+        "Postponement"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan bahwa kasusnya memadukan dua sumber pasokan dengan karakter berbeda.",
+      "explanation": "Tailored sourcing adalah kombinasi dua sumber pasokan, yang satu fokus pada biaya dan yang lain fokus pada fleksibilitas. Quick response mengurangi replenishment lead time, postponement menunda diferensiasi produk, dan single sourcing memakai satu pemasok sehingga justru memicu disruption."
+    },
+    {
+      "id": "mrp-090",
+      "session": 7,
+      "question": "Sebuah produsen pakaian memperpendek replenishment lead time sehingga dapat melakukan beberapa kali pemesanan selama musim penjualan berlangsung. Tindakan manajerial untuk mengurangi ketidakpastian permintaan ini disebut ...",
+      "options": [
+        "Memperbaiki peramalan",
+        "Tailored sourcing",
+        "Penundaan (postponement)",
+        "Tanggapan cepat (quick response)"
+      ],
+      "answer": 3,
+      "hint": "Kata kuncinya adalah lead time pengisian ulang yang lebih pendek.",
+      "explanation": "Quick response mengurangi replenishment lead time sehingga beberapa pesanan dapat ditempatkan selama musim penjualan. Memperbaiki peramalan memakai pengetahuan pasar yang lebih baik, postponement menunda diferensiasi produk, dan tailored sourcing memadukan dua sumber pasokan."
+    },
+    {
+      "id": "mrp-091",
+      "session": 8,
+      "question": "Agar berguna ketika membuat keputusan rantai pasok, informasi harus memiliki karakteristik ...",
+      "options": [
+        "Akurat, dapat diakses tepat waktu, dan merupakan jenis informasi yang benar",
+        "Sebanyak mungkin, tidak terstruktur, dan disimpan secara terpisah",
+        "Rahasia, diperbarui setahun sekali, dan berbentuk laporan tertulis",
+        "Lengkap, mahal, dan hanya diketahui oleh manajer puncak"
+      ],
+      "answer": 0,
+      "hint": "Informasi yang berguna harus benar isinya, tersedia saat dibutuhkan, dan relevan.",
+      "explanation": "Materi menyebut informasi harus akurat, dapat diakses tepat waktu, dan merupakan jenis informasi yang benar. Pilihan lain tidak menjamin informasi dapat digunakan secara efektif untuk keputusan persediaan, transportasi, dan fasilitas."
+    },
+    {
+      "id": "mrp-092",
+      "session": 8,
+      "question": "Proses makro rantai pasok yang berfokus pada interaksi aliran bawah (downstream) antara perusahaan dan pelanggan adalah ...",
+      "options": [
+        "Supplier Relationship Management (SRM)",
+        "Customer Relationship Management (CRM)",
+        "Internal Supply Chain Management (ISCM)",
+        "Transaction Management Foundation (TMF)"
+      ],
+      "answer": 1,
+      "hint": "Aliran bawah mengarah ke pelanggan, aliran atas mengarah ke pemasok.",
+      "explanation": "CRM berfokus pada interaksi aliran bawah antara perusahaan dan pelanggan. SRM berfokus pada aliran atas dengan pemasok, ISCM pada operasi internal, dan TMF adalah fondasi software (ERP, infrastruktur, integrasi) yang mendukung ketiga proses makro."
+    },
+    {
+      "id": "mrp-093",
+      "session": 8,
+      "question": "Bagian perencanaan PT Nusantara menggunakan hasil peramalan permintaan sebagai input untuk menentukan rencana optimal pemenuhan permintaan konsumen. Proses ini termasuk ...",
+      "options": [
+        "Kolaborasi penawaran dalam SRM",
+        "Pusat pelayanan dalam CRM",
+        "Manajemen pemesanan dalam CRM",
+        "Perencanaan penawaran dalam ISCM"
+      ],
+      "answer": 3,
+      "hint": "Proses ini terjadi di dalam perusahaan dan memanfaatkan output perencanaan permintaan.",
+      "explanation": "Perencanaan penawaran (ISCM) memakai input peramalan permintaan untuk menentukan perencanaan optimal guna memenuhi permintaan. Manajemen pemesanan dan pusat pelayanan adalah proses CRM yang berhadapan dengan pelanggan, sedangkan kolaborasi penawaran adalah proses SRM yang melibatkan pemasok."
+    },
+    {
+      "id": "mrp-094",
+      "session": 8,
+      "question": "Bagian pengadaan sebuah pabrik memulai proses dengan mengirimkan request for quote (RFQ) kepada beberapa pemasok sebelum menyepakati harga dan syarat. Proses ini termasuk ...",
+      "options": [
+        "Perencanaan strategik dalam ISCM",
+        "Pemenuhan dalam ISCM",
+        "Negosiasi dalam SRM",
+        "Penjualan dalam CRM"
+      ],
+      "answer": 2,
+      "hint": "RFQ adalah interaksi dengan pemasok (aliran atas).",
+      "explanation": "Negosiasi dengan pemasok dalam SRM dimulai dengan permintaan kuota (RFQ). Penjualan adalah proses CRM dengan pelanggan, sedangkan pemenuhan dan perencanaan strategik adalah proses internal ISCM."
+    },
+    {
+      "id": "mrp-095",
+      "session": 8,
+      "question": "Transaction Management Foundation (TMF) dalam kerangka kerja TI rantai pasok meliputi ...",
+      "options": [
+        "Desain kolaborasi, sumber, pembelian, dan negosiasi",
+        "Pemasaran, penjualan, manajemen pemesanan, dan pusat pelayanan",
+        "Sistem dasar ERP (termasuk keuangan dan SDM), software infrastruktur, dan software integrasi",
+        "Perencanaan permintaan, perencanaan penawaran, dan pemenuhan"
+      ],
+      "answer": 2,
+      "hint": "TMF adalah fondasi yang dibutuhkan ketiga proses makro untuk saling berkomunikasi.",
+      "explanation": "TMF meliputi dasar sistem ERP (dan komponennya seperti keuangan dan SDM), software infrastruktur, dan software integrasi. Pilihan kedua adalah proses CRM, pilihan ketiga adalah proses SRM, dan pilihan keempat adalah proses ISCM."
+    },
+    {
+      "id": "mrp-096",
+      "session": 8,
+      "question": "Di antara perusahaan software yang berpusat pada proses makro, tiga faktor yang menentukan keberhasilan mereka adalah ...",
+      "options": [
+        "Kinerja fungsional, integrasi dengan proses makro lainnya, dan kekuatan ekosistem perusahaan software",
+        "Akurasi, ketepatan waktu, dan jenis informasi yang benar",
+        "Harga lisensi termurah, jumlah karyawan terbanyak, dan kantor di banyak negara",
+        "Fokus pada pasar B2B, penciptaan perantara baru, dan kapitalisasi pasar besar"
+      ],
+      "answer": 0,
+      "hint": "Ingat pelajaran dari kegagalan pasar B2B dan apa yang membuat pemain software bertahan.",
+      "explanation": "Tiga faktor keberhasilan adalah kinerja fungsional, integrasi dengan proses makro lainnya, dan kekuatan ekosistem perusahaan software. Fokus pada pasar B2B dan perantara baru justru penyebab kegagalan, sedangkan akurasi-ketepatan waktu-jenis yang benar adalah karakteristik informasi."
+    },
+    {
+      "id": "mrp-097",
+      "session": 8,
+      "question": "Pasar B2B dan perusahaan penyedia software seperti Ariba dan Commerce One mengalami masa sulit pada tahun 1999-2000. Menurut materi, penyebab utamanya adalah ...",
+      "options": [
+        "Terlalu banyak berinvestasi pada kinerja fungsional software",
+        "Tidak fokus pada peningkatan proses makro rantai pasok, tetapi pada penciptaan informasi baru dari perantara",
+        "Menggunakan software ERP yang terlalu terintegrasi",
+        "Terlalu fokus pada peningkatan proses CRM, ISCM, dan SRM"
+      ],
+      "answer": 1,
+      "hint": "Pelajaran utamanya terkait apa yang seharusnya menjadi fokus software rantai pasok.",
+      "explanation": "Materi menyebut pasar B2B gagal karena lebih fokus menciptakan informasi baru dari perantara daripada meningkatkan pencapaian proses makro rantai pasok. Untuk bertahan, perusahaan itu beralih menjadi software yang fokus pada proses makro, sehingga fokus pada CRM/ISCM/SRM, integrasi ERP, dan kinerja fungsional justru merupakan faktor keberhasilan."
+    },
+    {
+      "id": "mrp-098",
+      "session": 8,
+      "question": "Menurut materi, pemain software yang hanya berfokus pada SRM diperkirakan sulit bertahan, dan area SRM di masa depan kemungkinan akan didominasi oleh ...",
+      "options": [
+        "Pemain ISCM dan ERP yang memiliki kemampuan integrasi dan ekosistem lebih baik",
+        "Pemain CRM yang fokus pada pusat panggilan",
+        "Perusahaan pasar B2B yang berperan sebagai perantara",
+        "Perusahaan pemasok bahan baku"
+      ],
+      "answer": 0,
+      "hint": "Siapa yang unggul dalam integrasi dan ekosistem dibanding pemain SRM tunggal?",
+      "explanation": "Pemain SRM tunggal bersaing dengan pemain ISCM dan ERP yang lebih besar dengan kemampuan integrasi dan ekosistem lebih baik, sehingga area SRM diperkirakan didominasi pemain ISCM dan ERP. Pasar B2B perantara justru gagal, sedangkan pemain CRM dan pemasok bahan baku tidak disebut dalam materi."
+    },
+    {
+      "id": "mrp-099",
+      "session": 8,
+      "question": "Salah satu praktik TI yang baik dalam rantai pasok adalah menggunakan sistem TI yang ...",
+      "options": [
+        "Menggantikan seluruh peran manajer dalam membuat keputusan",
+        "Tidak perlu diukur nilainya setelah diterapkan",
+        "Paling canggih tanpa mempertimbangkan kebutuhan perusahaan",
+        "Mendukung pengambilan keputusan, bukan untuk membuat keputusan"
+      ],
+      "answer": 3,
+      "hint": "TI adalah alat bantu; peran siapa yang tetap dipertahankan?",
+      "explanation": "Praktik TI dalam materi: pilih sistem yang sejalan dengan faktor kunci keberhasilan, gunakan TI untuk mendukung (bukan membuat) keputusan, selaraskan kecanggihan dengan kebutuhan, ambil langkah tepat dan ukur nilai, serta berpikir ke masa depan. Pilihan lain bertentangan dengan praktik tersebut."
+    },
+    {
+      "id": "mrp-100",
+      "session": 8,
+      "question": "Proses CRM yang menjadi titik kontak utama antara perusahaan dan pelanggannya, membantu pelanggan melakukan pemesanan, memperoleh informasi produk, menyelesaikan masalah, dan mengetahui status pesanan adalah ...",
+      "options": [
+        "Perencanaan permintaan",
+        "Pusat panggilan/pelayanan",
+        "Penjualan",
+        "Pemasaran"
+      ],
+      "answer": 1,
+      "hint": "Bayangkan bagian yang dihubungi pelanggan ketika punya pertanyaan atau keluhan.",
+      "explanation": "Pusat panggilan/pelayanan adalah titik kontak utama yang membantu pemesanan, informasi produk, penyelesaian masalah, dan status pesanan. Pemasaran merencanakan target, produk, harga, dan promosi; penjualan membuat penjualan nyata; dan perencanaan permintaan adalah proses ISCM."
+    }
+  ]
+}
