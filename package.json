@@ -7,16 +7,9 @@
     "dev": "astro dev",
     "validate": "node scripts/validate-data.mjs",
     "build": "node scripts/validate-data.mjs && astro build",
-    "build:android": "node scripts/validate-data.mjs && TARGET=android astro build && cap sync android",
     "preview": "astro preview"
   },
   "dependencies": {
-    "@capacitor/android": "^9.0.0",
-    "@capacitor/app": "^9.0.2",
-    "@capacitor/core": "^9.0.0",
     "astro": "^7.4.14"
-  },
-  "devDependencies": {
-    "@capacitor/cli": "^9.0.0"
   }
 }
