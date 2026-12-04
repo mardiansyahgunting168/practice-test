@@ -1,0 +1,1706 @@
+{
+  "slug": "audit-sdm",
+  "title": "Audit SDM",
+  "code": "EMBS4322",
+  "description": "Audit SDM membahas konsep dasar audit dan audit manajemen SDM berbasis kompetensi (MSDM-BK): ruang lingkup, model, pendekatan dan instrumen riset, audit fungsi-fungsi SDM, pengukuran HR metrics, audit biaya SDM, hingga audit efektivitas dan pelaporan hasil audit SDM.",
+  "sessions": [
+    {
+      "number": 1,
+      "title": "Konsep Dasar Audit dan Audit MSDM Berbasis Kompetensi",
+      "summary": [
+        "Audit menurut Arens dkk. (2008) adalah akumulasi dan evaluasi bukti mengenai informasi untuk menentukan dan melaporkan tingkat kesesuaian antara informasi tersebut dengan kriteria yang telah ditentukan. Audit harus dilakukan oleh orang yang kompeten dan independen. Jenis audit yang dikenal adalah financial audit (audit laporan keuangan), compliance audit (audit kepatuhan), dan operational audit (audit operasional).",
+        "Setiap audit melibatkan tiga komponen: auditor (pihak kompeten yang memeriksa secara objektif dan independen), auditee (pihak yang menjadi objek audit dan bertanggung jawab atas objek tersebut), serta stakeholder (pihak yang berkepentingan terhadap hasil audit, baik internal seperti manajemen puncak maupun eksternal seperti pemegang saham dan pemerintah). Tujuan strategis audit adalah kepatuhan terhadap peraturan perundangan, keterandalan dan konsistensi laporan keuangan, serta efisiensi operasional dan kemampulabaan; tujuan operasionalnya adalah memonitor risiko, mengevaluasi sistem pengendalian manajemen, dan memastikan efektivitas serta efisiensi operasi. Hasil audit bermanfaat bagi manajemen, stakeholder, auditor, dan auditee. Secara umum audit berjalan bertahap: perencanaan, pelaksanaan (pengumpulan dan evaluasi bukti), pelaporan, dan tindak lanjut.",
+        "Audit Manajemen SDM Berbasis Kompetensi (MSDM-BK) adalah alat untuk mengevaluasi berbagai aktivitas manajemen SDM dalam organisasi: menilai kualitasnya dan sejauh mana aktivitas itu mendukung strategi perusahaan. Area utamanya meliputi perencanaan SDM dan analisa jabatan, pengadaan SDM (rekrutmen dan seleksi), pengembangan SDM (pelatihan-pengembangan dan karier), pemeliharaan SDM (penilaian kinerja, kompensasi/balas jasa, hubungan industrial), serta sistem informasi SDM.",
+        "Audit MSDM-BK dapat dilihat dari tiga perspektif. Perspektif teknis organisasional memandangnya sebagai alat verifikasi dokumen dan analisis indikator efisiensi organisasi. Perspektif sosio-psikologi memandangnya sebagai sarana menilai kualitas hubungan kerja dan faktor penting bagi motivasi menurut sudut pandang karyawan. Perspektif ekonomis menekankan pembangunan daya saing dengan membandingkan indikator sosial-ekonomis perusahaan dengan peraturan atau perusahaan sejenis, mengembangkan efektivitas departemen SDM, dan membandingkan biaya audit dengan manfaatnya.",
+        "Pergeseran paradigma pengelolaan SDM menempatkan departemen SDM bukan lagi sekadar pelaksana administrasi kepegawaian, melainkan mitra strategis yang kontribusinya harus dapat diukur. Karena itu audit MSDM-BK bertujuan menilai efektivitas, efisiensi (tujuan tidak boleh dicapai 'at any cost'), dan ketaatan program SDM; membantu MSDM-BK berkontribusi pada tujuan organisasi; menciptakan nilai tambah; memperoleh umpan balik dari karyawan dan manajer; serta memperbaiki fungsi MSDM-BK. Manfaatnya antara lain mengidentifikasi masalah kritis SDM, menjadi dasar pengambilan keputusan, mengomunikasikan isu SDM kepada pihak terkait, meningkatkan citra profesionalisme departemen SDM, memastikan kepatuhan, dan mengurangi biaya SDM."
+      ],
+      "keyPoints": [
+        "Audit (Arens dkk., 2008): akumulasi dan evaluasi bukti untuk menentukan dan melaporkan kesesuaian informasi dengan kriteria; dilakukan oleh orang yang kompeten dan independen.",
+        "Jenis audit: financial audit, compliance audit, dan operational audit.",
+        "Komponen audit: auditor (pemeriksa), auditee (pihak/objek yang diaudit), stakeholder (pihak yang berkepentingan atas hasil audit).",
+        "Tujuan strategis audit: kepatuhan peraturan, keterandalan laporan keuangan, efisiensi operasional dan kemampulabaan.",
+        "Tujuan operasional audit: memonitor risiko, mengevaluasi sistem pengendalian manajemen, memastikan efektivitas dan efisiensi operasi.",
+        "Manfaat audit dirasakan oleh manajemen, stakeholder, auditor, dan auditee.",
+        "Audit MSDM-BK: alat mengevaluasi aktivitas MSDM dan dukungannya terhadap strategi perusahaan.",
+        "Area audit fungsi MSDM: perencanaan dan analisa jabatan; pengadaan (rekrutmen, seleksi); pengembangan (pelatihan, karier); pemeliharaan (penilaian kinerja, balas jasa, hubungan industrial); sistem informasi SDM.",
+        "Tiga perspektif audit MSDM-BK: teknis organisasional, sosio-psikologi, dan ekonomis.",
+        "Tujuan audit MSDM-BK mencakup menilai efektivitas, efisiensi, dan ketaatan program/aktivitas SDM."
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: Pengertian, Sistem dan Proses Audit Sumber Daya Manusia",
+          "url": "https://manajemenmandiri.wordpress.com/2015/11/05/pengertian-sistem-proses-audit-sumber-daya-manusia/"
+        },
+        {
+          "label": "Web: Pustaka UT - E-Resources (sumber umum mata kuliah)",
+          "url": "https://pustaka.ut.ac.id/lib/e-resources/"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Audit Kompatibilitas serta Audit Perencanaan dan Pengadaan SDM-BK",
+      "summary": [
+        "Audit kompatibilitas adalah proses sistematik dan formal untuk mengevaluasi keselarasan dan konsistensi strategi, kebijakan, dan praktik MSDM dengan sasaran dan strategi perusahaan. Dengan strategi SDM-BK yang jelas, manajemen dapat menentukan kuantitas dan kualitas SDM yang dibutuhkan (keterampilan, perilaku, dan nilai) serta program SDM yang akan diterapkan, mulai dari analisa jabatan, desain pekerjaan, perencanaan, rekrutmen-seleksi, pelatihan-pengembangan, karier, kinerja, balas jasa, hubungan industrial, sampai sistem informasi SDM.",
+        "Strategi yang harus diselaraskan dengan strategi SDM meliputi strategi kompetitif (Dessler, 2017: cost efficiency, differentiation, focus strategy), strategi fungsional (pemasaran, keuangan, operasi, SDM), dan strategi korporat (Stone, 2002). Strategi korporat terdiri atas growth strategies (pengembangan pasar/produk, inovasi, joint venture sehingga butuh kompetensi baru seperti inovasi), mergers and acquisitions (konsolidasi perusahaan dalam industri yang sama sehingga butuh SDM yang adaptif dan mampu mewujudkan perubahan), retrenchment (pemotongan biaya, downsizing, re-engineering, menjual/menutup operasi saat lingkungan sangat terancam), dan stability (strategi netral untuk mempertahankan status quo). Praktik MSDM-BK juga dibangun dari pemahaman realitas eksternal (teknologi, ekonomi, globalisasi, demografi), orientasi pelayanan kepada stakeholder internal dan eksternal, serta peningkatan profesionalisme SDM.",
+        "Audit setiap fungsi SDM-BK memakai pola empat cakupan yang sama: (1) audit praktik, yaitu ketaatan asas terhadap kebijakan, SOP, dan peraturan; (2) audit integrasi dengan sistem SDM lain; (3) audit efisiensi (biaya pelaksanaan) dan efektivitas (hasil yang dicapai); (4) audit proses bisnis (input, proses, output). Untuk perencanaan SDM-BK, efektivitas berarti ketepatan staffing internal dan eksternal dari sisi jumlah dan kualifikasi. Proses bisnisnya: memperkirakan kebutuhan SDM (faktor eksternal, organisasi, tenaga kerja), memperkirakan ketersediaan SDM (internal dan eksternal), lalu menyusun rencana aksi sebagai output untuk tiga kondisi: kebutuhan sama dengan ketersediaan, kebutuhan lebih besar (kekurangan), atau ketersediaan lebih besar (kelebihan).",
+        "Analisa jabatan adalah proses sistematis mengumpulkan dan mengolah data mengenai fungsi, tugas, tanggung jawab, hubungan kerja, kondisi kerja, dan persyaratan jabatan. Tiga output-nya yang diaudit adalah uraian jabatan, persyaratan jabatan (kriteria kompetensi sesuai lingkup dan kompleksitas jabatan), dan standar kinerja. Dalam proses bisnisnya, input berupa struktur organisasi, jenis dan jenjang jabatan, proses bisnis unit kerja, dan proses kerja jabatan; prosesnya berupa pengumpulan dan pengolahan data yang terencana dengan metode tepat (aktivitas kritikal); output-nya uraian dan persyaratan jabatan.",
+        "Audit pengadaan SDM-BK mencakup rekrutmen (proses mengumpulkan sejumlah calon kandidat melalui berbagai metode untuk mengisi jabatan lowong) dan seleksi (proses sistematis atas kandidat yang telah direkrut untuk memutuskan siapa yang memenuhi atau melebihi persyaratan jabatan). Efektivitas rekrutmen dilihat dari ketersediaan jumlah dan kualifikasi kandidat pools yang tepat; input-nya jumlah dan jenis jabatan lowong, persyaratan jabatan, dan anggaran; prosesnya penentuan metode, jangka waktu, dan tim rekrutmen. Efektivitas seleksi dilihat dari jumlah dan kualifikasi calon pegawai terpilih yang memenuhi kebutuhan perusahaan."
+      ],
+      "keyPoints": [
+        "Audit kompatibilitas: evaluasi keselarasan dan konsistensi strategi, kebijakan, dan praktik MSDM dengan sasaran dan strategi perusahaan.",
+        "Strategi kompetitif (Dessler, 2017): cost efficiency, differentiation, focus strategy.",
+        "Strategi korporat (Stone, 2002): growth, mergers and acquisitions, retrenchment, stability.",
+        "Empat cakupan audit tiap fungsi SDM-BK: praktik (ketaatan SOP), integrasi, efisiensi-efektivitas, proses bisnis.",
+        "Efisiensi = biaya pelaksanaan program; efektivitas = ketepatan hasil (misalnya staffing yang tepat jumlah dan kualifikasi).",
+        "Proses bisnis perencanaan SDM-BK: perkiraan kebutuhan, perkiraan ketersediaan, rencana aksi (output).",
+        "Faktor kebutuhan SDM: faktor eksternal, faktor organisasi, faktor tenaga kerja.",
+        "Output analisa jabatan: uraian jabatan, persyaratan jabatan, standar kinerja.",
+        "Rekrutmen = mengumpulkan kandidat; seleksi = memutuskan kandidat yang memenuhi persyaratan jabatan.",
+        "Efektivitas rekrutmen = kandidat pools tepat; efektivitas seleksi = calon pegawai terpilih memenuhi kebutuhan."
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: Ruang Lingkup Audit Sumber Daya Manusia",
+          "url": "https://manajemenmandiri.wordpress.com/2015/11/05/ruang-lingkup-audit-sumber-daya-manusia/"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Audit Pengembangan dan Pemeliharaan SDM-BK, Audit Kompetensi, dan Audit Budaya Perusahaan",
+      "summary": [
+        "Pelatihan SDM-BK adalah proses peningkatan kompetensi untuk mengisi kesenjangan antara kompetensi pegawai dengan tuntutan kompetensi jabatan saat ini, sedangkan pengembangan SDM-BK mengisi kesenjangan terhadap tuntutan kompetensi jabatan sesuai rencana pengembangan karier (berorientasi masa depan). Karena itu pengembangan SDM tidak terlepas dari sistem karier. Audit pelatihan dan pengembangan mencakup praktik (ketaatan SOP), integrasi dengan sistem karier, penilaian kinerja, dan balas jasa, efisiensi (biaya), efektivitas (peningkatan pengetahuan, keterampilan, dan perubahan sikap selaras dengan job profile), serta proses bisnis input-proses-output, misalnya analisis kebutuhan pelatihan sebagai input dan evaluasi dampak sebagai output.",
+        "Temuan audit biasanya diklasifikasikan sebagai ketidaksesuaian major atau minor. Ketidaksesuaian major bersifat sistemik, misalnya tidak adanya mekanisme penting sehingga tujuan program tidak dapat dipastikan tercapai. Ketidaksesuaian minor adalah penyimpangan kecil atau terisolasi yang tidak menggagalkan sistem.",
+        "Audit karier-BK menilai praktik, integrasi dengan pelatihan, penilaian kinerja, dan balas jasa, efisiensi biaya, serta efektivitas berupa penempatan pegawai dalam karier yang tepat sehingga kinerja meningkat dan potensi optimal. Audit penilaian kinerja-BK menilai integrasi dengan pelatihan, balas jasa, dan karier; efektivitasnya dilihat dari apakah pegawai produktif dan kompeten. Input proses bisnisnya adalah KPI, standar penilaian, dan kinerja aktual; intinya membandingkan kinerja individu dengan standar kinerja jabatan. Audit balas jasa-BK menilai efektivitas berupa nilai jabatan, struktur, dan skala gaji yang memenuhi keadilan internal dan eksternal dengan mempertimbangkan kondisi keuangan perusahaan.",
+        "Kompetensi adalah karakteristik dasar yang melekat pada individu dan terkait dengan kinerja superior atau efektif. Komponennya: motif (hal yang dipikirkan dan diinginkan yang mendorong perilaku), traits (disposisi atau reaksi terhadap situasi, misalnya percaya diri dan toleransi terhadap tekanan), konsep diri (nilai dan sikap individu), pengetahuan (informasi di bidang tertentu), dan keterampilan (kemampuan mengerjakan tugas fisik/mental). Ada hard competencies (kemampuan teknis spesifik) dan soft competencies (kompetensi perilaku). Kompetensi perilaku dapat dikelompokkan menjadi kompetensi inti/utama, generik/peran, atribut pribadi, manajerial, dan kepemimpinan.",
+        "Menurut Robbins & Judge (2009), budaya perusahaan berfungsi sebagai penentu batasan, pemberi rasa identitas, fasilitator komitmen melebihi kepentingan pribadi, peningkat stabilitas sistem sosial, dan pengendali yang membentuk sikap serta perilaku pegawai. Brown membagi budaya perusahaan menjadi empat kategori berdasarkan tingkat risiko keputusan dan kecepatan umpan balik: The Tough-Guy, Macho Culture (risiko tinggi, umpan balik cepat), The Work Hard Culture (risiko rendah, umpan balik cepat), The Bet-Your-Company Culture (risiko tinggi, umpan balik lambat), dan The Process Culture (risiko rendah, umpan balik lambat, fokus pada prosedur)."
+      ],
+      "keyPoints": [
+        "Pelatihan = tuntutan jabatan saat ini; pengembangan = tuntutan jabatan sesuai rencana karier (masa depan).",
+        "Efektivitas pelatihan-pengembangan: peningkatan pengetahuan, keterampilan, dan sikap selaras job profile.",
+        "Ketidaksesuaian major = sistemik/mengancam tujuan; ketidaksesuaian minor = penyimpangan kecil dan terisolasi.",
+        "Efektivitas karier: penempatan pegawai pada karier yang tepat sehingga kinerja meningkat dan potensi optimal.",
+        "Input proses bisnis penilaian kinerja: KPI, standar penilaian, kinerja aktual; intinya membandingkan kinerja individu dengan standar jabatan.",
+        "Efektivitas balas jasa: nilai jabatan, struktur, dan skala gaji yang adil secara internal dan eksternal sesuai kondisi keuangan.",
+        "Kompetensi: karakteristik dasar individu terkait kinerja superior; komponen motif, traits, konsep diri, pengetahuan, keterampilan.",
+        "Hard competencies = kemampuan teknis spesifik; soft competencies = kompetensi perilaku.",
+        "Kelompok kompetensi perilaku: inti/utama, generik/peran, atribut pribadi, manajerial, kepemimpinan.",
+        "Budaya perusahaan menurut Brown: Tough-Guy Macho, Work Hard, Bet-Your-Company, Process Culture."
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: Ruang Lingkup Audit SDM - Audit Fungsi Pengembangan dan Pemeliharaan SDM",
+          "url": "https://manajemenmandiri.wordpress.com/2015/11/05/ruang-lingkup-audit-sumber-daya-manusia/5/"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Model, Pendekatan, dan Instrumen Riset Audit SDM serta Audit Fungsi Perencanaan dan Pengadaan",
+      "summary": [
+        "Model audit SDM yang disarankan berlandaskan filosofi holistik dan spiritual, berlandaskan aspek strategik, integratif, serta berbasis proses bisnis dan kompetensi. Menurut Werther dan Davis, audit SDM memiliki lima pendekatan: pendekatan komparatif (membandingkan dengan perusahaan lain yang dinilai berhasil), pendekatan otoritas luar (memakai standar konsultan, pakar, atau hasil riset sebagai patokan), pendekatan statistik (mengolah data/catatan kuantitatif seperti turnover dan absensi), pendekatan ketaatan terhadap kebijakan dan peraturan (memeriksa sampel catatan untuk menilai kepatuhan), dan pendekatan Management by Objective/MBO (menilai pencapaian terhadap sasaran yang telah disepakati).",
+        "Instrumen riset audit SDM meliputi analisis dokumen (menelaah kebijakan, SOP, dan laporan), wawancara (menggali pendapat pegawai atau manajer secara langsung), analisis historis (menelaah data dan catatan masa lalu), survei (kuesioner untuk responden dalam jumlah besar), dan eksperimen (membandingkan kelompok yang diberi perlakuan dengan kelompok pembanding). Faktor penentu keberhasilan audit fungsi MSDM-BK adalah model audit, kompetensi auditor, dukungan manajemen puncak, serta kerja sama sinergis antara auditor dan auditee.",
+        "Audit fungsi perencanaan SDM efektif bila auditor memahami indikator kuncinya: analisis peluang-ancaman dan kekuatan-kelemahan bidang SDM yang tepat, metode pengukuran dan peramalan kebutuhan yang tepat, sistem informasi SDM yang terkini dan lengkap, investasi serta pelatihan-pengembangan SDM yang tepat, dan rencana suksesi serta bagan penempatan. Audit analisa jabatan mengacu pada ketersediaan SOP analisa jabatan, ketepatan pemanfaatan sumber data, organisasi pelaksanaan yang tertata, ketepatan metode dan format uraian jabatan, kompetensi analis, dan penerapan analisa jabatan berbasis digital yang terintegrasi dengan fungsi perencanaan dan pengadaan.",
+        "Indikator kunci keberhasilan rekrutmen: ketersediaan SOP rekrutmen, ketepatan pelaksanaan e-recruitment, ketersediaan persyaratan jabatan berbasis kompetensi, pelaksanaan sesuai tahapan, dan ketepatan metode dengan mempertimbangkan jabatan lowong serta dana yang tersedia. Indikator kunci keberhasilan seleksi: penetapan selection ratio yang tepat, ketersediaan SOP seleksi, seleksi administratif yang selaras dengan persyaratan jabatan, ketepatan tes pengetahuan umum dan keahlian profesi, ketepatan tes potensi dan kompetensi, kelengkapan dan keakuratan tes kesehatan, serta pertimbangan pengguna. Selection ratio membandingkan jumlah pelamar yang diterima dengan seluruh pelamar; rasio yang kecil menunjukkan seleksi yang sangat ketat."
+      ],
+      "keyPoints": [
+        "Model audit SDM: holistik dan spiritual, strategik, integratif, berbasis proses bisnis dan kompetensi.",
+        "Lima pendekatan audit SDM (Werther dan Davis): komparatif, otoritas luar, statistik, ketaatan terhadap kebijakan dan peraturan, MBO.",
+        "Pendekatan statistik memakai data kuantitatif (turnover, absensi, korelasi skor tes dengan kinerja).",
+        "Pendekatan MBO menilai pencapaian terhadap sasaran yang telah ditetapkan bersama.",
+        "Instrumen riset audit SDM: analisis dokumen, wawancara, analisis historis, survei, eksperimen.",
+        "Faktor penentu keberhasilan audit: model audit, kompetensi auditor, dukungan manajemen puncak, kerja sama sinergis auditor-auditee.",
+        "Indikator kunci perencanaan SDM antara lain metode peramalan yang tepat, SISDM terkini, rencana suksesi dan bagan penempatan.",
+        "Indikator kunci analisa jabatan antara lain SOP, metode dan format uraian jabatan yang tepat, kompetensi analis, analisa jabatan digital.",
+        "Indikator kunci seleksi antara lain selection ratio yang tepat, tes potensi dan kompetensi yang tepat, tes kesehatan, pertimbangan pengguna."
+      ],
+      "formulas": [
+        {
+          "name": "Selection Ratio",
+          "formula": "Selection ratio = Jumlah pelamar yang diterima / Jumlah seluruh pelamar (x 100%)"
+        }
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: Instrumen Riset Audit SDM",
+          "url": "https://www.scribd.com/presentation/421813331/Instrumen-Riset-Audit-SDM"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Audit Fungsi Pengembangan dan Pemeliharaan SDM serta Audit MSDM-BK Berbasis Teknologi Informasi",
+      "summary": [
+        "Audit fungsi pelatihan dan pengembangan efektif bila mengacu pada indikator kunci: ketersediaan SOP pelatihan dan pengembangan; integrasi dengan sistem karier, penilaian kinerja, dan balas jasa; kesesuaian program dengan kebutuhan organisasi dan pegawai berdasarkan kompetensi yang dimiliki; ketersediaan Pola Induk Pelatihan dan Pengembangan dengan program yang tepat; ketersediaan portofolio SDM; efektivitas biaya; serta sarana dan prasarana pusat pelatihan yang baik.",
+        "Audit fungsi manajemen karier mengacu pada indikator: SOP karier; perencanaan strategik SDM yang mencakup jumlah dan kualitas SDM untuk lima tahun ke depan; pola dan jalur karier yang tepat; penilaian kinerja berbasis kompetensi; portofolio SDM berdasarkan hasil talent mapping; rencana suksesi (High Flyer's Program) bagi pegawai bertalenta 'Star'; peramalan promosi dan mutasi; perencanaan karier berdasarkan kesepakatan bersama manajemen dan pegawai; pengembangan karier yang tepat; dan efektivitas biaya manajemen karier.",
+        "Audit fungsi penilaian kinerja efektif bila ada sasaran perusahaan, unit kerja, dan individu yang tepat, jelas, dan terukur; aspek yang dinilai berbasis kompetensi (potensi, skill, dan perilaku individu); proses bimbingan dan konseling yang efektif; serta dokumentasi hasil penilaian yang tertata. Indikator kunci balas jasa: diberikan atas penilaian kinerja berbasis kompetensi yang tepat, keadilan internal (bobot relatif atau berat-ringannya jabatan), keadilan eksternal (selaras dengan jabatan sejenis di perusahaan lain dalam industri yang sama), dan kondisi keuangan perusahaan yang sehat.",
+        "Teknologi informasi dimanfaatkan dalam audit MSDM-BK melalui Human Resources Information System (HRIS). Pada analisa jabatan, pemanfaatan TI diidentifikasi dari penggunaan metode, media digital, dan sumber media digital. Pada rekrutmen, e-recruitment diidentifikasi dari penggunaan metode dan pemanfaatan media sosial. Pada pelatihan, e-training diidentifikasi dari penggunaan perangkat pengolahan data digital seperti EPSS (Electronic Performance Support System), perangkat penyampaian data multimedia (teks, video, grafik, foto, animasi) yang menghadirkan interaksi antar-trainee, dan portal pembelajaran. Pada pengembangan karier, auditor menilai relevansi dan ketepatan proses serta kedalaman proses."
+      ],
+      "keyPoints": [
+        "Indikator pelatihan-pengembangan: SOP, integrasi dengan karier-penilaian kinerja-balas jasa, Pola Induk Pelatihan, portofolio SDM, efektivitas biaya, sarana pusat pelatihan.",
+        "Perencanaan strategik SDM dalam audit karier mencakup kebutuhan jumlah dan kualitas SDM lima tahun ke depan.",
+        "Portofolio SDM disusun berdasarkan hasil talent mapping.",
+        "Rencana suksesi (High Flyer's Program) disiapkan bagi pegawai bertalenta 'Star'.",
+        "Perencanaan karier disusun dengan kesepakatan bersama manajemen dan pegawai.",
+        "Penilaian kinerja berbasis kompetensi mempertimbangkan potensi, skill, dan perilaku individu.",
+        "Keadilan internal = bobot relatif jabatan; keadilan eksternal = keselarasan dengan jabatan sejenis di perusahaan lain dalam industri yang sama.",
+        "HRIS = Human Resources Information System; EPSS = Electronic Performance Support System.",
+        "E-recruitment diidentifikasi dari penggunaan metode dan pemanfaatan media sosial.",
+        "Audit pengembangan karier berbasis TI: relevansi dan ketepatan proses serta kedalaman proses."
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: Tantangan Audit MSDM-BK Berbasis Teknologi Informasi",
+          "url": "https://www.scribd.com/document/634932082/Untitled"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Pengukuran dan Audit Aspek SDM (HR Metrics)",
+      "summary": [
+        "Huselid, Becker, dan Beatty dalam buku The Workforce Scorecard: Managing Human Capital to Execute Strategy menjelaskan berbagai ukuran (HR metrics) untuk mengevaluasi keberhasilan pengelolaan SDM, yaitu dalam mencapai tujuan strategi bisnis dan target strategis, sejauh mana SDM memiliki keterampilan untuk mengeksekusi strategi, sejauh mana SDM memahami strategi dan budaya mendukung eksekusinya, keberhasilan investasi SDM, sejauh mana praktik MSDM terintegrasi dengan strategi bisnis, serta bagaimana praktik dan kebijakan MSDM didesain dan diimplementasikan.",
+        "Tingkat lowongan pekerjaan menunjukkan proporsi posisi yang masih kosong dibandingkan seluruh posisi. Perputaran karyawan (employee turnover) adalah proses ketika karyawan meninggalkan organisasi dan harus diganti; metode standar (Cascio, 1992) membandingkan jumlah karyawan yang keluar dalam suatu periode dengan rata-rata jumlah karyawan pada periode tersebut. Ukuran yang umum untuk penyelenggaraan pelatihan adalah jumlah jam pelatihan per orang per tahun.",
+        "Untuk absensi, metode yang direkomendasikan Productivity Council of Australia (dikutip Cascio, 1992) adalah frequency rate, yaitu seberapa sering kejadian absensi terjadi. Selain itu ada absence rate yang mengukur berapa banyak jam atau hari kerja yang hilang karena karyawan absen dalam periode tertentu dibandingkan dengan jam atau hari kerja yang tersedia.",
+        "Kerja lembur yang panjang dapat menurunkan moral, semangat, dan kepuasan kerja, meningkatkan keluhan, menurunkan kualitas dan kuantitas hasil kerja, serta meningkatkan absensi dan turnover; karena itu auditor menghitung tingkat lembur. Kesalahan karyawan dapat menimbulkan implikasi hukum serius bahkan membuat perusahaan pailit, sehingga tingkat kesalahan perlu diukur. Auditor juga mengukur tingkat keluhan dan pengaduan. Rumus di bawah ini adalah bentuk standar yang lazim dipakai; gunakan data periode yang sama untuk pembilang dan penyebut."
+      ],
+      "keyPoints": [
+        "HR metrics dijelaskan Huselid, Becker, dan Beatty dalam The Workforce Scorecard.",
+        "Employee turnover: proses karyawan meninggalkan organisasi dan harus diganti.",
+        "Metode standar turnover (Cascio, 1992): jumlah karyawan keluar dibagi rata-rata jumlah karyawan pada periode itu.",
+        "Ukuran pelatihan yang umum: jumlah jam pelatihan per orang per tahun.",
+        "Frequency rate absensi direkomendasikan Productivity Council of Australia (Cascio, 1992).",
+        "Absence rate mengukur jam/hari kerja yang hilang karena absen dalam periode tertentu.",
+        "Dampak lembur panjang: moral dan kepuasan turun, keluhan naik, kualitas-kuantitas kerja turun, absensi dan turnover naik.",
+        "Kesalahan karyawan dapat berimplikasi hukum serius hingga perusahaan pailit."
+      ],
+      "formulas": [
+        {
+          "name": "Tingkat Lowongan Pekerjaan",
+          "formula": "(Jumlah posisi yang lowong / Jumlah seluruh posisi [terisi + lowong]) x 100%"
+        },
+        {
+          "name": "Tingkat Perputaran Karyawan (metode standar, Cascio 1992)",
+          "formula": "(Jumlah karyawan yang keluar selama periode / Rata-rata jumlah karyawan pada periode itu) x 100%; rata-rata = (jumlah awal + jumlah akhir) / 2"
+        },
+        {
+          "name": "Jam Pelatihan per Orang per Tahun",
+          "formula": "Total jam pelatihan seluruh karyawan dalam setahun / Jumlah karyawan"
+        },
+        {
+          "name": "Frequency Rate Absensi",
+          "formula": "Jumlah kejadian absensi dalam periode / Rata-rata jumlah karyawan pada periode itu"
+        },
+        {
+          "name": "Absence Rate",
+          "formula": "(Jumlah hari/jam kerja yang hilang karena absen / (Rata-rata jumlah karyawan x jumlah hari/jam kerja dalam periode)) x 100%"
+        },
+        {
+          "name": "Tingkat Lembur",
+          "formula": "(Total jam lembur / Total jam kerja normal) x 100%"
+        },
+        {
+          "name": "Tingkat Kesalahan",
+          "formula": "(Jumlah kesalahan / Jumlah seluruh pekerjaan atau transaksi yang diproses) x 100%"
+        },
+        {
+          "name": "Tingkat Keluhan dan Pengaduan",
+          "formula": "(Jumlah keluhan/pengaduan dalam periode / Rata-rata jumlah karyawan) x 100%"
+        }
+      ],
+      "links": [
+        {
+          "label": "YouTube: HR Metrics You Need to Know",
+          "url": "https://www.youtube.com/watch?v=m_BmPqQO6Fs"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Audit Biaya Umum dan Audit Biaya Pengembangan Organisasi Departemen/Unit Kerja SDM",
+      "summary": [
+        "Menurut Brian dkk. (2001), efisiensi MSDM dinilai dari dua aspek kunci. Core efficiency (efisiensi utama) mengukur biaya gaji, tunjangan, dan biaya administrasi lainnya, misalnya benefit cost as percentage of payroll, worker's compensation cost per employee, dan percentage of correct entries on HR information system. Strategic efficiency (efisiensi strategik) mengukur biaya pegawai yang terkait langsung dengan strategi dan dipandang sebagai investasi, misalnya cost per hire, cost per trainee hour, dan HR expenses per employee. Sebelum menjalankan program pengadaan atau pelatihan, departemen SDM perlu melakukan strategic cost benefit analysis agar manfaat lebih besar daripada biaya investasi.",
+        "ROI program SDM dihitung melalui tiga langkah: identifikasi potential cost, identifikasi potential benefits, lalu hitung ROI dengan indeks yang tepat. Biaya dikelompokkan menjadi biaya tetap (tidak terpengaruh tingkat produksi, misalnya bangunan, utilities, staf overhead/SDM) dan biaya variabel (berubah sesuai tingkat produksi, misalnya biaya ban pada industri otomotif). Audit biaya jabatan membedakan tingkat jabatan pimpinan (direksi, general manager/kepala divisi, manajer, supervisor), pelaksana (senior, yunior, pelaksana), dan profesional (utama, madya, muda, staf).",
+        "Sistem remunerasi yang ideal berbasis keadilan eksternal (berbasis pasar), kinerja dan kontribusi, kelangkaan kompetensi (kompetensi spesifik mendapat penghargaan), keadilan internal (bobot/nilai jabatan), serta fleksibel dan mudah dikelola. Komponen minimal yang diperiksa auditor: gaji dasar, gaji variabel (insentif prestasi), penghargaan masa kerja/tunjangan akhir masa bakti, iuran Jamsostek, THR, bonus tahunan (bila keuangan mencukupi), dan tunjangan pengobatan. Gaji dasar ditetapkan dengan mempertimbangkan keadilan eksternal, keadilan internal, dan kondisi keuangan; THR wajib diberikan; bonus dikaitkan dengan prestasi pegawai dan kontribusi unit kerjanya.",
+        "Informasi biaya pelatihan dibutuhkan untuk memahami keseluruhan biaya (tetap dan variabel), membandingkan alternatif, mengevaluasi proporsi biaya yang efektif, dan mengontrol biaya. Biaya pelatihan langsung meliputi instruktur, konsultan, perancangan program, materi, ruang kelas, peralatan, dan perjalanan; biaya tidak langsung meliputi alat kantor, fasilitas selama pelatihan, dan imbal jasa staf administrasi yang terlibat.",
+        "Pengembangan organisasi departemen SDM dilihat dari perspektif struktur (perubahan fungsi/peran unit SDM yang menyempurnakan kebijakan, sistem, prosedur, dan peraturan) dan perspektif individu (peningkatan kompetensi pejabat, staf, dan pelaksana SDM). Komponen biayanya meliputi penyempurnaan struktur organisasi termasuk uraian dan spesifikasi jabatan, kebijakan dan standardisasi sistem, SOP, teknologi administrasi rutin, serta peningkatan kompetensi SDM. Biaya tetap antara lain biaya proposal dan biaya SDM yang terlibat; biaya tidak tetap antara lain diagnosa, pengumpulan data, rapat, FGD, pengolahan dan analisis data, serta pelaporan. Ada pula biaya program implementasi (sosialisasi, monitoring) dan biaya change management yang dipengaruhi tujuh faktor kunci (Ulrich, 1997), dimulai dari pemimpin yang berperan sebagai champion of change."
+      ],
+      "keyPoints": [
+        "Core efficiency: biaya gaji, tunjangan, dan administrasi (benefit cost as % of payroll, worker's compensation cost per employee, % correct entries HRIS).",
+        "Strategic efficiency: biaya yang terkait strategi/investasi (cost per hire, cost per trainee hour, HR expenses per employee).",
+        "Langkah ROI: identifikasi potential cost, identifikasi potential benefits, hitung ROI dengan indeks yang tepat.",
+        "Biaya tetap tidak dipengaruhi tingkat produksi; biaya variabel berubah sesuai tingkat produksi.",
+        "Paradigma remunerasi: keadilan eksternal, kinerja-kontribusi, kelangkaan kompetensi, keadilan internal, fleksibel.",
+        "Komponen minimal remunerasi: gaji dasar, gaji variabel, penghargaan masa kerja, Jamsostek, THR, bonus, tunjangan pengobatan.",
+        "Take home pay = gaji dasar + gaji variabel - (PPh + iuran Jamsostek).",
+        "Biaya pelatihan langsung (instruktur, konsultan, materi, ruang, perjalanan) vs tidak langsung (alat kantor, fasilitas, staf administrasi).",
+        "Pengembangan organisasi departemen SDM: perspektif struktur dan perspektif individu.",
+        "Faktor pertama keberhasilan perubahan (Ulrich, 1997): pemimpin yang berperan sebagai champion of change."
+      ],
+      "formulas": [
+        {
+          "name": "Cost per Hire",
+          "formula": "Total biaya pengadaan SDM / Jumlah pegawai baru yang direkrut"
+        },
+        {
+          "name": "Cost per Trainee Hour",
+          "formula": "Total biaya pelatihan / Total jam pelatihan peserta (jumlah peserta x jam pelatihan)"
+        },
+        {
+          "name": "HR Expenses per Employee",
+          "formula": "Total biaya SDM / Jumlah karyawan"
+        },
+        {
+          "name": "Benefit Cost as Percentage of Payroll",
+          "formula": "(Total biaya tunjangan / Total biaya gaji (payroll)) x 100%"
+        },
+        {
+          "name": "ROI Program SDM",
+          "formula": "((Manfaat program - Biaya program) / Biaya program) x 100%"
+        },
+        {
+          "name": "Take Home Pay",
+          "formula": "Gaji dasar/pokok + Gaji variabel - (PPh + Iuran Jamsostek)"
+        }
+      ],
+      "links": [
+        {
+          "label": "Blog/Web: What is a training audit?",
+          "url": "https://www-neovation-com.translate.goog/learn/49-what-is-training-audit?_x_tr_sl=en&_x_tr_tl=id&_x_tr_hl=id&_x_tr_pto=sge#:~:text=A%20training%20audit:,KPIs)%20for%20your%20specific%20industry."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Audit Efektivitas MSDM-BK dan Pelaporan Hasil Audit SDM",
+      "summary": [
+        "Efektivitas SDM dinilai dari aspek motivasi, pengembangan diri, dan terwujudnya keseimbangan antara kehidupan kerja dan kehidupan pribadi. Efektivitas organisasi departemen SDM dipandang sebagai proses transformasi input menjadi output dengan tiga pendekatan: goal approach (menekankan output, yaitu sejauh mana sasaran departemen SDM tercapai), resource approach (menekankan keberhasilan departemen SDM dari sisi sumber daya/input yang diperolehnya), dan internal process approach (menekankan kesehatan dan efisiensi organisasi).",
+        "Menurut Daft, tujuh indikator efektivitas organisasi adalah budaya kuat dan iklim kerja positif; semangat tim, loyalitas, dan kerja sama; kepercayaan dan komunikasi efektif antara pegawai dan manajemen; keputusan yang terkait erat dengan sumber informasi; komunikasi horizontal-vertikal yang tidak terdistorsi; penghargaan atas kinerja serta pengembangan bawahan dan manajer; dan penyelesaian konflik yang mengacu pada kepentingan perusahaan. Efektivitas departemen SDM dinilai dari perspektif pimpinan dan staf SDM, kelompok, dan budaya departemen.",
+        "Kepuasan kerja adalah kondisi yang dirasakan, kepercayaan, dan pemikiran individu terhadap pekerjaan yang memotivasinya bekerja sebaik mungkin. Menurut Robbins & Judge (2009), pegawai yang tidak puas bereaksi melalui exit (keluar dan mencari pekerjaan lain), voice (protes tetapi aktif dan konstruktif menyuarakan saran perbaikan), loyalty (pasif menunggu, tetap percaya dan membela manajemen), atau neglect (pasif membiarkan kondisi memburuk: terlambat, absen, upaya kerja menurun).",
+        "Tingkatan audit meliputi audit ketaatan asas (compliance audit) yang menekankan penyimpangan dari asas yang berlaku dan audit inovasi yang menekankan upaya mencari terobosan baru. Audit ketaatan internal memeriksa kesesuaian praktik kebijakan, sistem, dan prosedur MSDM dengan peraturan perusahaan, code of conduct, dan standar; audit ketaatan eksternal memeriksa kesesuaian pengelolaan SDM dan tanggung jawab sosial perusahaan dengan peraturan perundang-undangan pemerintah. Audit kondisi lingkungan kerja menilai program K3 melalui trailing indicators (statistik kecelakaan dan penyakit, biaya pengganti pegawai cacat), current indicators (analisis penyebab kecelakaan, temuan audit K3, statistik kunjungan berobat), dan leading indicators (meramalkan efektivitas K3 melalui pelibatan pegawai).",
+        "Penyusunan laporan audit MSDM-BK wajib dilakukan auditor sebagai pertanggungjawaban. Tahap pra pelaporan terdiri atas tahap diskusi dan tahap klarifikasi. Tahap penyusunan laporan memperhatikan makna laporan (informasi lengkap, faktual, signifikan, relevan), bentuk/format sesuai kesepakatan, sistematika yang cermat dan berpola, serta penyajian yang ringkas, padat, dan bergaya positif. Bagian akhir laporan berisi rekomendasi yang ditindaklanjuti dengan program aksi yang disusun bersama auditor dan auditee, mulai dari auditor mencatat ketidaksesuaian, auditee menyetujuinya dan mengajukan proposal perbaikan, auditor menyetujui proposal, hingga auditor memverifikasi dan menyatakan perbaikan selesai."
+      ],
+      "keyPoints": [
+        "Aspek efektivitas SDM: motivasi, pengembangan diri, keseimbangan kehidupan kerja-pribadi.",
+        "Tiga pendekatan efektivitas organisasi departemen SDM: goal approach, resource approach, internal process approach.",
+        "Goal approach menekankan output/sasaran; internal process approach menekankan kesehatan dan efisiensi organisasi.",
+        "Respons ketidakpuasan kerja (Robbins & Judge, 2009): exit, voice, loyalty, neglect.",
+        "Compliance audit menekankan penyimpangan dari asas; audit inovasi menekankan pencarian terobosan baru.",
+        "Ketaatan internal = sesuai peraturan perusahaan, code of conduct, standar; ketaatan eksternal = sesuai peraturan perundang-undangan pemerintah.",
+        "Indikator K3: trailing (statistik kecelakaan), current (pelembagaan program K3), leading (meramalkan efektivitas melalui pelibatan pegawai).",
+        "Tahap pra pelaporan: diskusi dan klarifikasi.",
+        "Empat hal dalam penyusunan laporan: makna laporan, bentuk/format, sistematika, ringkas-padat bergaya positif.",
+        "Program aksi rekomendasi disusun bersama auditor dan auditee."
+      ],
+      "links": [
+        {
+          "label": "YouTube: Audit Manajemen Kasus Efektivitas SDM",
+          "url": "https://www.youtube.com/watch?v=8IfKhLdZtqM"
+        }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "as-001",
+      "session": 1,
+      "question": "Menurut Arens dkk. (2008), pengertian audit yang paling tepat adalah ...",
+      "options": [
+        "Pencatatan seluruh transaksi keuangan perusahaan secara kronologis untuk menyusun laporan keuangan",
+        "Penyusunan anggaran dan rencana kerja tahunan oleh manajemen puncak",
+        "Pemberian sanksi kepada pegawai yang melanggar peraturan berdasarkan laporan atasannya",
+        "Akumulasi dan evaluasi bukti mengenai informasi untuk menentukan dan melaporkan tingkat kesesuaian antara informasi dengan kriteria yang telah ditentukan"
+      ],
+      "answer": 3,
+      "hint": "Ingat tiga unsur inti audit: ada bukti yang dikumpulkan, ada kriteria pembanding, dan ada laporan tentang tingkat kesesuaiannya.",
+      "explanation": "Arens dkk. (2008) mendefinisikan audit sebagai akumulasi dan evaluasi bukti tentang informasi untuk menentukan serta melaporkan tingkat kesesuaian informasi itu dengan kriteria yang ditetapkan. Pencatatan transaksi adalah kegiatan akuntansi, penyusunan anggaran adalah fungsi perencanaan, dan pemberian sanksi adalah tindakan disipliner; ketiganya bukan audit."
+    },
+    {
+      "id": "as-002",
+      "session": 1,
+      "question": "Menurut Arens dkk. (2008), audit seharusnya dilakukan oleh orang yang ...",
+      "options": [
+        "Berasal dari unit yang diaudit agar memahami seluk-beluk prosesnya",
+        "Ditunjuk dan bertanggung jawab langsung kepada pihak yang diaudit",
+        "Menduduki jabatan tertinggi di perusahaan",
+        "Kompeten dan independen"
+      ],
+      "answer": 3,
+      "hint": "Pikirkan syarat agar hasil audit dapat dipercaya: auditor harus mampu memeriksa dan bebas dari kepentingan pihak yang diperiksa.",
+      "explanation": "Audit harus dilakukan oleh orang yang kompeten (memahami kriteria dan cara mengevaluasi bukti) dan independen (bebas dari pengaruh pihak yang diaudit) sehingga dapat bersikap objektif. Auditor yang berasal dari unit yang diaudit atau bertanggung jawab kepada auditee kehilangan independensinya, sedangkan jabatan tinggi tidak menjamin kompetensi audit."
+    },
+    {
+      "id": "as-003",
+      "session": 1,
+      "question": "Dalam audit atas proses rekrutmen di PT Maju Bersama, Departemen SDM merupakan pihak yang prosesnya diperiksa dan bertanggung jawab atas proses tersebut. Dalam komponen audit, Departemen SDM berperan sebagai ...",
+      "options": [
+        "Auditor",
+        "Auditee",
+        "Stakeholder",
+        "Komite audit"
+      ],
+      "answer": 1,
+      "hint": "Bedakan tiga komponen audit: siapa yang memeriksa, siapa yang diperiksa, dan siapa yang berkepentingan atas hasilnya.",
+      "explanation": "Auditee adalah orang atau pihak yang menjadi objek audit dan bertanggung jawab atas objek yang diaudit, seperti Departemen SDM atas proses rekrutmennya. Auditor adalah pihak kompeten yang memeriksa, sedangkan stakeholder adalah pihak yang berkepentingan terhadap hasil audit seperti manajemen puncak, pemegang saham, atau pemerintah."
+    },
+    {
+      "id": "as-004",
+      "session": 1,
+      "question": "Jenis audit yang bertujuan memastikan bahwa suatu pihak telah mematuhi prosedur, aturan, atau peraturan yang berlaku disebut ...",
+      "options": [
+        "Financial audit",
+        "Operational audit",
+        "Audit inovasi",
+        "Compliance audit"
+      ],
+      "answer": 3,
+      "hint": "Cari jenis audit yang kata kuncinya adalah 'kepatuhan'.",
+      "explanation": "Compliance audit (audit kepatuhan) menilai apakah prosedur, aturan, dan peraturan telah dipatuhi. Financial audit menilai laporan keuangan, operational audit menilai efisiensi dan efektivitas operasi, sedangkan audit inovasi menekankan upaya mencari terobosan baru."
+    },
+    {
+      "id": "as-005",
+      "session": 1,
+      "question": "Manakah yang termasuk tujuan operasional audit, bukan tujuan strategisnya?",
+      "options": [
+        "Kepatuhan terhadap peraturan perundangan",
+        "Mengevaluasi sistem pengendalian manajemen",
+        "Keterandalan dan konsistensi penyajian laporan keuangan",
+        "Efisiensi operasional dan kemampulabaan (profitability)"
+      ],
+      "answer": 1,
+      "hint": "Tujuan operasional berkaitan dengan kegiatan pemeriksaan sehari-hari, misalnya memantau risiko dan pengendalian.",
+      "explanation": "Tujuan operasional audit meliputi memonitor risiko, mengevaluasi sistem pengendalian manajemen, dan memastikan efektivitas serta efisiensi operasi. Kepatuhan terhadap peraturan, keterandalan laporan keuangan, serta efisiensi operasional dan kemampulabaan merupakan tujuan strategis audit."
+    },
+    {
+      "id": "as-006",
+      "session": 1,
+      "question": "Audit Manajemen Sumber Daya Manusia Berbasis Kompetensi (MSDM-BK) pada dasarnya merupakan ...",
+      "options": [
+        "Pemeriksaan laporan keuangan departemen SDM untuk memberikan opini kewajaran",
+        "Penilaian kinerja individu karyawan untuk menentukan besaran bonus tahunan",
+        "Alat untuk mengevaluasi aktivitas MSDM guna menilai kualitasnya dan sejauh mana aktivitas tersebut mendukung strategi perusahaan",
+        "Prosedur perekrutan auditor internal yang berlatar belakang psikologi"
+      ],
+      "answer": 2,
+      "hint": "Objek audit MSDM-BK adalah aktivitas pengelolaan SDM secara keseluruhan dan kaitannya dengan strategi perusahaan.",
+      "explanation": "Audit MSDM-BK adalah alat untuk mengevaluasi berbagai aktivitas manajemen SDM, menilai kualitasnya, dan melihat bagaimana aktivitas itu mendukung strategi perusahaan. Opini kewajaran laporan keuangan adalah ranah financial audit, sedangkan penilaian kinerja individu hanyalah salah satu aktivitas yang diaudit, bukan audit itu sendiri."
+    },
+    {
+      "id": "as-007",
+      "session": 1,
+      "question": "Dalam perspektif teknis organisasional, audit MSDM dipandang sebagai ...",
+      "options": [
+        "Sarana menilai kualitas hubungan kerja dan faktor penting bagi motivasi karyawan menurut sudut pandang karyawan",
+        "Upaya membangun daya saing dengan membandingkan indikator sosial-ekonomis perusahaan dengan perusahaan sejenis",
+        "Alat untuk memverifikasi dokumen dan menganalisis berbagai indikator yang menunjukkan tingkat efisiensi organisasi",
+        "Sarana menghitung keuntungan perusahaan dari hasil penjualan produk"
+      ],
+      "answer": 2,
+      "hint": "Kata 'teknis' merujuk pada pemeriksaan dokumen dan indikator organisasi, bukan pada perasaan karyawan atau daya saing.",
+      "explanation": "Perspektif teknis organisasional memandang audit MSDM sebagai alat verifikasi dokumen dan analisis indikator efisiensi organisasi. Penilaian kualitas hubungan kerja dan motivasi adalah perspektif sosio-psikologi, sedangkan perbandingan indikator sosial-ekonomis untuk membangun daya saing adalah perspektif ekonomis."
+    },
+    {
+      "id": "as-008",
+      "session": 1,
+      "question": "Tim audit membandingkan biaya tenaga kerja per karyawan dan produktivitas PT Sentosa dengan perusahaan sejenis, serta menimbang biaya audit dengan manfaat yang dihasilkannya. Kegiatan ini mencerminkan perspektif audit MSDM-BK ...",
+      "options": [
+        "Teknis organisasional",
+        "Sosio-psikologi",
+        "Hubungan industrial",
+        "Ekonomis"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan kata kunci 'membandingkan dengan perusahaan sejenis' dan 'biaya audit versus manfaatnya'.",
+      "explanation": "Perspektif ekonomis menekankan pembangunan daya saing dengan membandingkan indikator sosial dan ekonomis perusahaan dengan peraturan atau perusahaan sejenis, serta membandingkan biaya audit dengan manfaatnya. Perspektif teknis organisasional berfokus pada verifikasi dokumen dan indikator efisiensi, sedangkan sosio-psikologi pada kualitas hubungan kerja dan motivasi."
+    },
+    {
+      "id": "as-009",
+      "session": 1,
+      "question": "Pernyataan bahwa pencapaian tujuan departemen SDM tidak boleh dilakukan 'at any cost' paling berkaitan dengan tujuan audit MSDM-BK untuk ...",
+      "options": [
+        "Menilai efisiensi departemen/unit kerja SDM",
+        "Menilai ketaatan program SDM terhadap peraturan perundangan",
+        "Mendapatkan umpan balik dari karyawan dan manajer operasi",
+        "Menilai efektivitas departemen SDM dalam mencapai tujuannya"
+      ],
+      "answer": 0,
+      "hint": "Frasa 'at any cost' berbicara tentang penggunaan biaya dan sumber daya, bukan sekadar tercapai atau tidaknya tujuan.",
+      "explanation": "Tujuan menilai efisiensi menegaskan bahwa program SDM harus dijalankan secara efisien dan ekonomis dengan tetap mengacu pada sasaran, bukan dengan biaya yang tidak terkontrol. Efektivitas hanya menyangkut tercapainya tujuan, ketaatan menyangkut kesesuaian dengan peraturan, dan umpan balik menyangkut masukan dari karyawan dan manajer."
+    },
+    {
+      "id": "as-010",
+      "session": 1,
+      "question": "Dalam pembagian area utama audit fungsi MSDM, penilaian kinerja, kompensasi/balas jasa, dan hubungan industrial dikelompokkan ke dalam fungsi ...",
+      "options": [
+        "Pengembangan SDM",
+        "Pengadaan SDM",
+        "Pemeliharaan SDM",
+        "Perencanaan SDM dan analisa jabatan"
+      ],
+      "answer": 2,
+      "hint": "Ingat kelompok fungsi yang tugasnya menjaga agar SDM tetap bertahan, dihargai, dan berkinerja.",
+      "explanation": "Area pemeliharaan SDM mencakup penilaian kinerja, kompensasi/balas jasa, dan hubungan industrial. Pengadaan SDM berisi rekrutmen dan seleksi, pengembangan SDM berisi pelatihan-pengembangan dan karier, sedangkan perencanaan berisi perencanaan SDM dan analisa jabatan."
+    },
+    {
+      "id": "as-011",
+      "session": 1,
+      "question": "Setelah audit MSDM-BK, Departemen SDM PT Cahaya memakai temuan audit untuk menjelaskan isu ketenagakerjaan perusahaan kepada para manajer lini dan dinas tenaga kerja setempat. Manfaat audit yang paling tercermin adalah ...",
+      "options": [
+        "Mengurangi biaya SDM melalui prosedur yang lebih efektif",
+        "Mendorong kajian ulang sistem informasi departemen SDM",
+        "Menstimulasi keseragaman kebijakan dan praktik MSDM",
+        "Mengomunikasikan isu SDM dengan pihak terkait"
+      ],
+      "answer": 3,
+      "hint": "Fokus pada apa yang dilakukan dengan hasil audit dalam kasus: disampaikan kepada siapa dan untuk apa.",
+      "explanation": "Salah satu manfaat audit MSDM-BK adalah mengomunikasikan isu SDM dengan pihak terkait seperti manajer lini atau pemerintah, sesuai kasus tersebut. Pengurangan biaya, kajian ulang sistem informasi, dan keseragaman kebijakan juga manfaat audit, tetapi tidak menggambarkan kegiatan menyampaikan isu kepada pihak lain."
+    },
+    {
+      "id": "as-012",
+      "session": 1,
+      "question": "Pergeseran paradigma dalam pengelolaan SDM menuntut departemen SDM untuk ...",
+      "options": [
+        "Berfokus hanya pada administrasi penggajian dan absensi agar biaya tetap rendah",
+        "Berperan sebagai mitra strategis yang kontribusinya terhadap tujuan organisasi dapat diukur, bukan sekadar pelaksana administrasi kepegawaian",
+        "Menyerahkan seluruh keputusan SDM kepada manajer lini tanpa keterlibatan unit SDM",
+        "Memandang karyawan semata-mata sebagai beban biaya yang harus terus ditekan"
+      ],
+      "answer": 1,
+      "hint": "Paradigma baru memandang SDM sebagai sumber keunggulan bersaing, sehingga peran unit SDM ikut berubah.",
+      "explanation": "Paradigma baru menempatkan departemen SDM sebagai mitra strategis yang memberi nilai tambah dan kontribusi terukur bagi organisasi; inilah yang membuat audit MSDM-BK diperlukan. Fokus semata pada administrasi atau memandang karyawan hanya sebagai biaya adalah paradigma lama, sedangkan menyerahkan semua keputusan ke manajer lini justru meniadakan peran unit SDM."
+    },
+    {
+      "id": "as-013",
+      "session": 2,
+      "question": "Proses yang sistematik dan formal untuk mengevaluasi keselarasan dan konsistensi strategi, kebijakan, dan praktik MSDM dengan sasaran serta strategi perusahaan disebut ...",
+      "options": [
+        "Audit ketaatan",
+        "Audit operasional",
+        "Audit budaya perusahaan",
+        "Audit kompatibilitas"
+      ],
+      "answer": 3,
+      "hint": "Kata kuncinya adalah 'keselarasan' atau kecocokan antara strategi SDM dan strategi perusahaan.",
+      "explanation": "Audit kompatibilitas mengevaluasi keselarasan dan konsistensi strategi, kebijakan, dan praktik MSDM dengan sasaran dan strategi perusahaan. Audit ketaatan menilai kepatuhan pada peraturan, audit operasional menilai efisiensi-efektivitas operasi, dan audit budaya menilai nilai-nilai yang dianut organisasi."
+    },
+    {
+      "id": "as-014",
+      "session": 2,
+      "question": "Menurut Dessler (2017), contoh strategi kompetitif (competitive strategy) yang dapat diterapkan perusahaan adalah ...",
+      "options": [
+        "Cost efficiency, differentiation, dan focus strategy",
+        "Growth, retrenchment, dan stability",
+        "Strategi pemasaran, strategi keuangan, dan strategi operasi",
+        "Merger, akuisisi, dan konsolidasi usaha"
+      ],
+      "answer": 0,
+      "hint": "Strategi kompetitif menjawab cara perusahaan bersaing di industrinya; bedakan dengan strategi korporat dan strategi fungsional.",
+      "explanation": "Strategi kompetitif mengidentifikasi cara membangun dan memperkuat posisi bersaing, misalnya cost efficiency, differentiation, dan focus. Growth, retrenchment, dan stability adalah strategi korporat (Stone, 2002); pemasaran, keuangan, dan operasi adalah strategi fungsional; merger dan akuisisi juga termasuk strategi korporat."
+    },
+    {
+      "id": "as-015",
+      "session": 2,
+      "question": "Karena lingkungan usaha sangat terancam, PT Nusa Tekstil memangkas biaya, melakukan downsizing, dan menutup beberapa lini usahanya. Menurut Stone (2002), strategi korporat ini disebut ...",
+      "options": [
+        "Retrenchment",
+        "Growth strategies",
+        "Stability",
+        "Differentiation"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan arah langkah perusahaan: memperbesar usaha, mempertahankan kondisi, atau justru menciutkan usaha?",
+      "explanation": "Retrenchment menekankan peningkatan kinerja melalui pemotongan biaya, perampingan (downsizing), re-engineering, serta menjual atau menutup operasi bisnis, terutama saat lingkungan usaha sangat terancam. Growth menekankan pertumbuhan, stability mempertahankan status quo, sedangkan differentiation adalah strategi kompetitif, bukan strategi korporat."
+    },
+    {
+      "id": "as-016",
+      "session": 2,
+      "question": "Dua bank dalam industri yang sama melakukan merger. Dari sisi SDM, implikasi utama strategi ini menurut materi adalah dibutuhkannya ...",
+      "options": [
+        "SDM yang mampu menyesuaikan diri dan mewujudkan perubahan",
+        "SDM yang dipertahankan tanpa perubahan demi menjaga status quo",
+        "SDM baru dengan kompetensi inovasi untuk pengembangan produk melalui joint venture",
+        "Pengurangan seluruh pegawai karena operasi bisnis ditutup"
+      ],
+      "answer": 0,
+      "hint": "Penggabungan dua organisasi berarti dua budaya dan sistem kerja harus disatukan.",
+      "explanation": "Mergers and acquisitions adalah konsolidasi atau penggabungan usaha dalam industri yang sama sehingga dibutuhkan SDM yang mampu menyesuaikan diri dan mewujudkan perubahan. Mempertahankan status quo adalah ciri stability, kebutuhan kompetensi inovasi melalui joint venture adalah ciri growth, sedangkan penutupan operasi adalah ciri retrenchment."
+    },
+    {
+      "id": "as-017",
+      "session": 2,
+      "question": "Salah satu faktor dalam membangun praktik MSDM-BK adalah pemahaman realitas eksternal yang berdampak pada bisnis perusahaan. Realitas eksternal tersebut mencakup ...",
+      "options": [
+        "Teknologi, ekonomi, globalisasi, dan demografi",
+        "Pelanggan, investor, manajer, dan pegawai",
+        "Rekrutmen, seleksi, pelatihan, dan karier",
+        "Motif, traits, konsep diri, dan pengetahuan"
+      ],
+      "answer": 0,
+      "hint": "Realitas eksternal adalah kondisi lingkungan makro di luar perusahaan, bukan pihak-pihak yang dilayani perusahaan.",
+      "explanation": "Realitas eksternal yang perlu dipahami mencakup teknologi, ekonomi, globalisasi, dan demografi. Pelanggan, investor, manajer, dan pegawai adalah stakeholder yang menjadi orientasi pelayanan; rekrutmen hingga karier adalah fungsi SDM; motif hingga pengetahuan adalah komponen kompetensi."
+    },
+    {
+      "id": "as-018",
+      "session": 2,
+      "question": "Dalam audit fungsi perencanaan SDM-BK, aspek efektivitas berkaitan dengan ...",
+      "options": [
+        "Besarnya biaya yang dikeluarkan untuk implementasi program perencanaan SDM",
+        "Ketepatan staffing internal dan eksternal, baik dari sisi jumlah maupun kualifikasi yang diharapkan",
+        "Ketaatan asas terhadap kebijakan, SOP, dan peraturan perencanaan SDM",
+        "Keterpaduan perencanaan SDM dengan sistem rekrutmen dan seleksi"
+      ],
+      "answer": 1,
+      "hint": "Bedakan efisiensi (berapa biaya yang dipakai) dengan efektivitas (apakah hasil yang dituju tercapai).",
+      "explanation": "Efektivitas perencanaan SDM-BK dinilai dari ketepatan staffing internal maupun eksternal dari segi jumlah dan kualifikasi. Biaya implementasi termasuk aspek efisiensi, ketaatan pada SOP termasuk audit praktik, dan keterpaduan dengan rekrutmen-seleksi termasuk audit integrasi."
+    },
+    {
+      "id": "as-019",
+      "session": 2,
+      "question": "Urutan proses bisnis perencanaan SDM-BK yang tepat adalah ...",
+      "options": [
+        "Menyusun rencana aksi, memperkirakan kebutuhan SDM, lalu memperkirakan ketersediaan SDM",
+        "Memperkirakan ketersediaan SDM, menyusun rencana aksi, lalu memperkirakan kebutuhan SDM",
+        "Memperkirakan kebutuhan SDM, memperkirakan ketersediaan SDM, lalu menyusun rencana aksi",
+        "Melakukan rekrutmen, menyeleksi kandidat, lalu menyusun rencana suksesi"
+      ],
+      "answer": 2,
+      "hint": "Rencana aksi adalah keluaran (output); apa yang harus diketahui lebih dulu sebelum menyusunnya?",
+      "explanation": "Proses bisnis perencanaan SDM-BK dimulai dengan memperkirakan kebutuhan SDM (faktor eksternal, organisasi, tenaga kerja), lalu memperkirakan ketersediaan SDM internal dan eksternal, kemudian menyusun rencana aksi sebagai output. Rencana aksi tidak bisa disusun sebelum kebutuhan dan ketersediaan diketahui, sedangkan rekrutmen dan seleksi adalah tindak lanjut, bukan tahapan perencanaan."
+    },
+    {
+      "id": "as-020",
+      "session": 2,
+      "question": "Hasil perencanaan SDM PT Delta menunjukkan ketersediaan SDM lebih besar daripada kebutuhan untuk dua tahun ke depan. Rencana aksi yang paling sesuai adalah ...",
+      "options": [
+        "Membatasi penerimaan pegawai baru dan menawarkan program pensiun dini",
+        "Melakukan rekrutmen eksternal secara besar-besaran",
+        "Menambah jam lembur seluruh pegawai",
+        "Membuka lowongan baru untuk jabatan yang sudah terisi"
+      ],
+      "answer": 0,
+      "hint": "Tentukan dulu kondisinya: kelebihan atau kekurangan SDM? Lalu pilih tindakan yang sesuai dengan kondisi itu.",
+      "explanation": "Ketika ketersediaan lebih besar daripada kebutuhan (kelebihan SDM), rencana aksi diarahkan untuk mengurangi kelebihan, misalnya membatasi penerimaan pegawai baru dan menawarkan pensiun dini. Rekrutmen besar-besaran, lembur, dan membuka lowongan baru justru cocok untuk kondisi kebutuhan lebih besar daripada ketersediaan."
+    },
+    {
+      "id": "as-021",
+      "session": 2,
+      "question": "Dalam memperkirakan kebutuhan SDM, pegawai yang pensiun, mengundurkan diri, atau meninggal dunia termasuk dalam kelompok ...",
+      "options": [
+        "Faktor eksternal",
+        "Faktor organisasi",
+        "Faktor tenaga kerja",
+        "Estimasi ketersediaan eksternal"
+      ],
+      "answer": 2,
+      "hint": "Pikirkan sumber perubahan yang berasal dari para pekerja itu sendiri.",
+      "explanation": "Faktor tenaga kerja mencakup perubahan yang bersumber dari pegawai, seperti pensiun, pengunduran diri, PHK, kematian, atau cuti, yang menimbulkan kebutuhan pengganti. Faktor eksternal berasal dari lingkungan (ekonomi, teknologi, pesaing), faktor organisasi dari rencana dan anggaran perusahaan, sedangkan estimasi ketersediaan eksternal termasuk tahap memperkirakan pasokan SDM, bukan kebutuhan."
+    },
+    {
+      "id": "as-022",
+      "session": 2,
+      "question": "Tiga keluaran (output) analisa jabatan yang perlu diaudit adalah ...",
+      "options": [
+        "Struktur organisasi, jenis jabatan, dan jenjang jabatan",
+        "Uraian jabatan, persyaratan jabatan, dan standar kinerja",
+        "Rekrutmen, seleksi, dan penempatan pegawai",
+        "Nilai jabatan, struktur gaji, dan skala gaji"
+      ],
+      "answer": 1,
+      "hint": "Output analisa jabatan adalah dokumen-dokumen yang dihasilkan dari pengolahan data jabatan, bukan bahan masukannya.",
+      "explanation": "Output analisa jabatan adalah uraian jabatan, persyaratan jabatan, dan standar kinerja. Struktur organisasi serta jenis dan jenjang jabatan justru merupakan input analisa jabatan, rekrutmen-seleksi adalah fungsi pengadaan, sedangkan nilai jabatan dan skala gaji berkaitan dengan sistem balas jasa."
+    },
+    {
+      "id": "as-023",
+      "session": 2,
+      "question": "Dokumen hasil analisa jabatan yang mencerminkan kriteria kompetensi sesuai lingkup dan kompleksitas jabatan disebut ...",
+      "options": [
+        "Uraian jabatan",
+        "Standar kinerja",
+        "Persyaratan jabatan",
+        "Struktur organisasi"
+      ],
+      "answer": 2,
+      "hint": "Bedakan dokumen yang menjelaskan 'apa yang dikerjakan' dengan dokumen yang menjelaskan 'kriteria orang yang cocok'.",
+      "explanation": "Persyaratan jabatan mencerminkan kriteria kompetensi yang sesuai dengan lingkup dan kompleksitas jabatan. Uraian jabatan mencerminkan fungsi, tugas, tanggung jawab, pola hubungan kerja, dan kondisi kerja, sedangkan standar kinerja menjadi tolok ukur hasil kerja."
+    },
+    {
+      "id": "as-024",
+      "session": 2,
+      "question": "Dalam audit proses bisnis analisa jabatan, unsur yang diperlakukan sebagai masukan (input) adalah ...",
+      "options": [
+        "Uraian dan persyaratan jabatan yang dihasilkan",
+        "Pengumpulan dan pengolahan data jabatan dengan metode yang tepat",
+        "Struktur organisasi, jenis dan jenjang jabatan, proses bisnis unit kerja, dan proses kerja jabatan",
+        "Jumlah dan kualifikasi kandidat pools"
+      ],
+      "answer": 2,
+      "hint": "Gunakan model input-proses-output: apa yang harus tersedia sebelum data jabatan dikumpulkan dan diolah?",
+      "explanation": "Input analisa jabatan adalah struktur organisasi, jenis dan jenjang jabatan, proses bisnis unit kerja, serta proses kerja jabatan. Pengumpulan dan pengolahan data adalah aktivitas kritikal (proses), uraian dan persyaratan jabatan adalah output, sedangkan kandidat pools adalah output rekrutmen."
+    },
+    {
+      "id": "as-025",
+      "session": 2,
+      "question": "Perbedaan yang tepat antara rekrutmen dan seleksi pegawai adalah ...",
+      "options": [
+        "Seleksi mengumpulkan sejumlah calon kandidat, sedangkan rekrutmen memutuskan kandidat yang akan diterima",
+        "Rekrutmen mengumpulkan sejumlah calon kandidat untuk mengisi jabatan yang lowong, sedangkan seleksi memutuskan kandidat yang memenuhi atau melebihi persyaratan jabatan",
+        "Rekrutmen khusus untuk jabatan manajerial, sedangkan seleksi khusus untuk jabatan pelaksana",
+        "Rekrutmen hanya bersumber dari dalam perusahaan, sedangkan seleksi hanya dari luar perusahaan"
+      ],
+      "answer": 1,
+      "hint": "Urutkan kegiatan pengadaan SDM: kumpulkan dulu calonnya, baru pilih yang paling sesuai.",
+      "explanation": "Rekrutmen adalah proses mengumpulkan sejumlah calon kandidat melalui berbagai metode untuk mengisi jabatan lowong, sedangkan seleksi adalah proses sistematis atas kandidat yang telah direkrut untuk memutuskan siapa yang memenuhi atau melebihi persyaratan jabatan. Keduanya berlaku untuk semua tingkat jabatan dan tidak dibedakan berdasarkan sumber internal atau eksternal."
+    },
+    {
+      "id": "as-026",
+      "session": 2,
+      "question": "Dalam model audit rekrutmen, efektivitas rekrutmen dinilai dari ...",
+      "options": [
+        "Jumlah dan kualifikasi calon pegawai terpilih yang memenuhi kebutuhan perusahaan",
+        "Besarnya biaya iklan dan pelaksanaan rekrutmen",
+        "Ketaatan terhadap SOP dan peraturan terkait rekrutmen",
+        "Ketersediaan jumlah dan kualifikasi kandidat pools yang tepat"
+      ],
+      "answer": 3,
+      "hint": "Ingat apa output ideal dari rekrutmen, sebelum ada keputusan siapa yang diterima.",
+      "explanation": "Efektivitas rekrutmen terkait ketersediaan jumlah dan kualifikasi kandidat pools yang tepat, karena kandidat pools adalah output ideal rekrutmen. Calon pegawai terpilih merupakan ukuran efektivitas seleksi, biaya merupakan aspek efisiensi, dan ketaatan SOP merupakan audit praktik."
+    },
+    {
+      "id": "as-027",
+      "session": 3,
+      "question": "Perbedaan utama antara pelatihan SDM-BK dan pengembangan SDM-BK adalah ...",
+      "options": [
+        "Pelatihan menyiapkan kompetensi untuk jabatan di masa depan, sedangkan pengembangan fokus pada tuntutan pekerjaan saat ini",
+        "Pelatihan mengisi kesenjangan kompetensi terhadap tuntutan jabatan saat ini, sedangkan pengembangan mengacu pada tuntutan jabatan sesuai rencana pengembangan karier",
+        "Pelatihan ditujukan bagi pegawai baru, sedangkan pengembangan hanya bagi pegawai senior",
+        "Pelatihan selalu diselenggarakan di luar perusahaan, sedangkan pengembangan di dalam perusahaan"
+      ],
+      "answer": 1,
+      "hint": "Bandingkan orientasi waktu keduanya: pekerjaan sekarang atau jabatan yang akan datang.",
+      "explanation": "Pelatihan SDM-BK menutup kesenjangan antara kompetensi pegawai dan tuntutan kompetensi jabatan saat ini, sedangkan pengembangan SDM-BK berkaitan dengan tuntutan jabatan sesuai rencana pengembangan karier sehingga berorientasi masa depan. Perbedaannya tidak ditentukan oleh status pegawai baru atau lama maupun lokasi penyelenggaraan."
+    },
+    {
+      "id": "as-028",
+      "session": 3,
+      "question": "Dalam audit pelatihan dan pengembangan SDM-BK, efektivitas program dikaitkan dengan ...",
+      "options": [
+        "Besarnya biaya yang dikeluarkan untuk melaksanakan program pelatihan",
+        "Peningkatan pengetahuan, keterampilan, dan perubahan sikap pegawai yang selaras dengan tuntutan jabatan (job profile)",
+        "Tingkat kepuasan peserta terhadap konsumsi dan fasilitas kelas",
+        "Banyaknya judul program pelatihan yang diselenggarakan dalam setahun"
+      ],
+      "answer": 1,
+      "hint": "Efektivitas pelatihan dilihat dari perubahan pada diri peserta, bukan dari penyelenggaraannya.",
+      "explanation": "Efektivitas pelatihan dan pengembangan terkait peningkatan kompetensi, yaitu pengetahuan, keterampilan, dan perubahan sikap, yang selaras dengan job profile. Biaya adalah aspek efisiensi, sedangkan kepuasan terhadap fasilitas dan jumlah program hanya menggambarkan penyelenggaraan, bukan hasil."
+    },
+    {
+      "id": "as-029",
+      "session": 3,
+      "question": "PT Prima Layanan menyelenggarakan pelatihan komunikasi untuk seluruh staf tanpa analisis kebutuhan pelatihan (training needs analysis); materinya hanya didasarkan pada asumsi manajemen dan semua unit mendapat materi yang sama. Dilihat dari proses bisnis pelatihan, masalah ini terutama terletak pada ...",
+      "options": [
+        "Tahap output, karena evaluasi hanya berupa kuesioner kepuasan peserta",
+        "Tahap proses, karena metode pelatihan didominasi ceramah",
+        "Tahap input, karena kebutuhan kompetensi peserta tidak diidentifikasi sebelum program dirancang",
+        "Tahap tindak lanjut, karena tidak ada coaching setelah pelatihan"
+      ],
+      "answer": 2,
+      "hint": "Tanyakan: pada tahap mana kebutuhan pelatihan seharusnya ditetapkan sebelum materi disusun?",
+      "explanation": "Analisis kebutuhan pelatihan merupakan input proses bisnis pelatihan; tanpa TNA, materi tidak didasarkan pada kesenjangan kompetensi nyata tiap unit. Metode ceramah adalah persoalan proses, sedangkan evaluasi kepuasan dan ketiadaan coaching adalah persoalan output/tindak lanjut, dan bukan masalah yang digambarkan dalam soal."
+    },
+    {
+      "id": "as-030",
+      "session": 3,
+      "question": "Dalam audit pelatihan, auditor menemukan dua hal: (1) perusahaan sama sekali tidak memiliki mekanisme evaluasi dampak pelatihan terhadap kinerja, dan (2) pada satu angkatan pelatihan, daftar hadir peserta tidak ditandatangani instruktur. Klasifikasi temuan yang paling tepat adalah ...",
+      "options": [
+        "Temuan (1) ketidaksesuaian minor dan temuan (2) ketidaksesuaian major",
+        "Temuan (1) ketidaksesuaian major dan temuan (2) ketidaksesuaian minor",
+        "Keduanya ketidaksesuaian minor karena tidak melanggar undang-undang",
+        "Keduanya ketidaksesuaian major karena sama-sama menyimpang dari SOP"
+      ],
+      "answer": 1,
+      "hint": "Bedakan ketidaksesuaian yang bersifat sistemik dan menggagalkan tujuan program dengan penyimpangan administratif yang terjadi sesekali.",
+      "explanation": "Ketidaksesuaian major bersifat sistemik, misalnya tidak adanya mekanisme penting sehingga tujuan program tidak dapat dipastikan tercapai; ketiadaan evaluasi dampak pelatihan termasuk di sini. Daftar hadir yang tidak ditandatangani pada satu angkatan adalah penyimpangan administratif terisolasi yang tidak menggagalkan sistem, sehingga tergolong minor."
+    },
+    {
+      "id": "as-031",
+      "session": 3,
+      "question": "Dalam audit karier berbasis kompetensi, efektivitas karier berkaitan dengan ...",
+      "options": [
+        "Penempatan pegawai dalam karier yang tepat sehingga kinerja meningkat dan potensi pegawai optimal",
+        "Besarnya biaya pelaksanaan program karier",
+        "Ketaatan pada kebijakan, SOP, dan peraturan terkait karier",
+        "Keterpaduan sistem karier dengan sistem pelatihan dan balas jasa"
+      ],
+      "answer": 0,
+      "hint": "Bedakan empat cakupan audit: praktik, integrasi, efisiensi-efektivitas, dan proses bisnis; cari yang menyangkut hasil.",
+      "explanation": "Efektivitas karier terkait penempatan pegawai pada karier yang tepat sehingga terwujud peningkatan kinerja dan optimalisasi potensi. Biaya adalah aspek efisiensi, ketaatan SOP adalah audit praktik, dan keterpaduan dengan sistem lain adalah audit integrasi."
+    },
+    {
+      "id": "as-032",
+      "session": 3,
+      "question": "Dalam audit proses bisnis penilaian kinerja berbasis kompetensi, input yang dibutuhkan adalah ...",
+      "options": [
+        "Nilai jabatan, struktur gaji, dan skala gaji",
+        "Key Performance Indicators (KPI), standar penilaian, dan kinerja aktual",
+        "Uraian jabatan, persyaratan jabatan, dan kandidat pools",
+        "Motif, traits, dan konsep diri pegawai"
+      ],
+      "answer": 1,
+      "hint": "Penilaian kinerja membutuhkan alat ukur, patokan, dan data hasil kerja nyata.",
+      "explanation": "Input proses bisnis penilaian kinerja-BK adalah KPI, standar penilaian, dan kinerja aktual yang kemudian dibandingkan. Nilai jabatan dan skala gaji adalah unsur balas jasa, uraian-persyaratan jabatan dan kandidat pools terkait analisa jabatan dan rekrutmen, sedangkan motif dan traits adalah komponen kompetensi."
+    },
+    {
+      "id": "as-033",
+      "session": 3,
+      "question": "Proses penilaian kinerja pada intinya adalah ...",
+      "options": [
+        "Membandingkan kinerja seorang pegawai dengan rekan kerjanya untuk membuat peringkat",
+        "Menghitung jumlah kehadiran pegawai selama satu tahun",
+        "Menilai kepribadian pegawai semata-mata berdasarkan kesan atasan",
+        "Membandingkan kinerja individu dengan standar kinerja jabatan yang telah dirumuskan"
+      ],
+      "answer": 3,
+      "hint": "Penilaian kinerja yang objektif membutuhkan patokan yang sudah ditetapkan untuk setiap jabatan.",
+      "explanation": "Materi menegaskan bahwa inti penilaian kinerja adalah membandingkan kinerja individu dengan standar kinerja jabatan yang telah dirumuskan. Membandingkan antarrekan, menghitung kehadiran, atau mengandalkan kesan atasan tidak menggunakan standar jabatan sebagai acuan."
+    },
+    {
+      "id": "as-034",
+      "session": 3,
+      "question": "Dalam audit balas jasa berbasis kompetensi, efektivitas balas jasa ditandai dengan ...",
+      "options": [
+        "Gaji yang selalu ditetapkan lebih tinggi daripada seluruh pesaing",
+        "Kenaikan gaji yang sama besar untuk semua pegawai setiap tahun",
+        "Rendahnya biaya administrasi penggajian",
+        "Adanya nilai jabatan, struktur, dan skala gaji yang memenuhi keadilan internal dan eksternal dengan mempertimbangkan kondisi keuangan perusahaan"
+      ],
+      "answer": 3,
+      "hint": "Balas jasa yang efektif harus adil ke dalam dan ke luar, tetapi tetap realistis bagi perusahaan.",
+      "explanation": "Efektivitas balas jasa-BK terkait adanya nilai jabatan untuk setiap posisi serta struktur dan skala gaji yang tepat, yang memenuhi keadilan internal dan eksternal dengan mempertimbangkan kondisi keuangan perusahaan. Gaji tertinggi di pasar belum tentu terjangkau, kenaikan sama rata mengabaikan nilai jabatan, dan biaya administrasi yang rendah adalah ukuran efisiensi."
+    },
+    {
+      "id": "as-035",
+      "session": 3,
+      "question": "Kompetensi didefinisikan sebagai ...",
+      "options": [
+        "Ijazah pendidikan formal tertinggi yang dimiliki pegawai",
+        "Karakteristik dasar yang melekat pada individu dan terkait dengan kinerja yang superior atau efektif",
+        "Lamanya masa kerja seseorang pada suatu jabatan",
+        "Kewenangan formal yang melekat pada suatu jabatan"
+      ],
+      "answer": 1,
+      "hint": "Kompetensi melekat pada orangnya dan menjelaskan mengapa seseorang berkinerja unggul.",
+      "explanation": "Kompetensi adalah karakteristik dasar yang melekat pada individu dan terkait dengan kinerja superior atau efektif, mencakup motif, traits, konsep diri, pengetahuan, dan keterampilan. Ijazah, masa kerja, dan kewenangan jabatan bukan karakteristik dasar individu yang menjelaskan kinerja unggul."
+    },
+    {
+      "id": "as-036",
+      "session": 3,
+      "question": "Kepercayaan diri dan toleransi terhadap tekanan merupakan contoh komponen kompetensi berupa ...",
+      "options": [
+        "Motif",
+        "Konsep diri",
+        "Traits",
+        "Keterampilan"
+      ],
+      "answer": 2,
+      "hint": "Komponen ini menggambarkan disposisi atau reaksi khas seseorang ketika menghadapi suatu situasi.",
+      "explanation": "Traits adalah disposisi perilaku atau reaksi tertentu individu terhadap situasi, seperti kepercayaan diri dan toleransi terhadap tekanan. Motif adalah hal yang dipikirkan dan diinginkan yang mendorong perilaku, konsep diri adalah nilai dan sikap individu, sedangkan keterampilan adalah kemampuan mengerjakan tugas fisik atau mental tertentu."
+    },
+    {
+      "id": "as-037",
+      "session": 3,
+      "question": "Seorang staf pajak wajib menguasai ketentuan perpajakan dan aplikasi e-filing agar dapat menyelesaikan pekerjaannya sesuai harapan. Kemampuan tersebut tergolong ...",
+      "options": [
+        "Soft competencies",
+        "Hard competencies",
+        "Kompetensi atribut pribadi",
+        "Kompetensi kepemimpinan"
+      ],
+      "answer": 1,
+      "hint": "Apakah kemampuan itu bersifat teknis dan spesifik untuk pekerjaan tertentu, atau berupa perilaku?",
+      "explanation": "Hard competencies adalah kompetensi keahlian yang spesifik berupa kemampuan teknis yang harus dimiliki agar pekerjaan terlaksana baik, seperti penguasaan aturan pajak dan aplikasinya. Soft competencies adalah kompetensi perilaku, sedangkan atribut pribadi dan kepemimpinan termasuk pengelompokan kompetensi perilaku."
+    },
+    {
+      "id": "as-038",
+      "session": 3,
+      "question": "Salah satu pengelompokan kompetensi perilaku (soft competencies) yang digunakan manajemen dalam menilai pegawai terdiri atas ...",
+      "options": [
+        "Motif, traits, konsep diri, pengetahuan, dan keterampilan",
+        "Cost efficiency, differentiation, dan focus",
+        "Uraian jabatan, persyaratan jabatan, dan standar kinerja",
+        "Kompetensi inti/utama, generik/peran, atribut pribadi, manajerial, dan kepemimpinan"
+      ],
+      "answer": 3,
+      "hint": "Cari daftar yang berisi kelompok-kelompok kompetensi perilaku, bukan unsur pembentuk kompetensi.",
+      "explanation": "Kompetensi perilaku dapat dikelompokkan menjadi kompetensi inti/utama, generik/peran, atribut pribadi, manajerial, dan kepemimpinan. Motif hingga keterampilan adalah komponen pembentuk kompetensi, cost efficiency dan lainnya adalah strategi kompetitif, sedangkan uraian jabatan dan lainnya adalah output analisa jabatan."
+    },
+    {
+      "id": "as-039",
+      "session": 3,
+      "question": "Menurut Robbins & Judge (2009), salah satu fungsi budaya perusahaan adalah ...",
+      "options": [
+        "Menentukan besaran gaji pokok setiap pegawai",
+        "Menggantikan seluruh SOP dalam proses kerja",
+        "Memberikan rasa identitas bagi para anggota organisasi",
+        "Menghapus kebutuhan akan pengendalian perilaku pegawai"
+      ],
+      "answer": 2,
+      "hint": "Budaya adalah nilai bersama yang membentuk jati diri organisasi dan mengarahkan perilaku anggotanya.",
+      "explanation": "Fungsi budaya perusahaan menurut Robbins & Judge antara lain menentukan batasan, memberi rasa identitas, memfasilitasi komitmen melebihi kepentingan pribadi, meningkatkan stabilitas sistem sosial, dan menjadi pengendali sikap serta perilaku pegawai. Budaya tidak menentukan gaji, tidak menggantikan SOP, dan justru berfungsi sebagai pengendali perilaku."
+    },
+    {
+      "id": "as-040",
+      "session": 3,
+      "question": "Sebuah perusahaan farmasi menanamkan investasi besar dalam riset obat baru yang hasilnya baru diketahui bertahun-tahun kemudian. Dalam kategori budaya perusahaan menurut Brown, kondisi ini paling sesuai dengan ...",
+      "options": [
+        "The Bet-Your-Company Culture",
+        "The Tough-Guy, Macho Culture",
+        "The Work Hard Culture",
+        "The Process Culture"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan dua dimensi: besar kecilnya risiko keputusan dan cepat lambatnya umpan balik atas keputusan itu.",
+      "explanation": "Bet-your-company culture ditandai keputusan berisiko tinggi dengan umpan balik lambat, seperti riset farmasi atau eksplorasi minyak. Tough-guy macho culture berisiko tinggi dengan umpan balik cepat, work hard culture berisiko rendah dengan umpan balik cepat, dan process culture berisiko rendah dengan umpan balik lambat."
+    },
+    {
+      "id": "as-041",
+      "session": 4,
+      "question": "Model audit SDM yang disarankan untuk digunakan sebaiknya ...",
+      "options": [
+        "Hanya berfokus pada pemeriksaan kepatuhan administrasi kepegawaian",
+        "Disusun bebas sesuai intuisi auditor tanpa kerangka tertentu",
+        "Menilai setiap fungsi SDM secara terpisah tanpa dikaitkan dengan strategi perusahaan",
+        "Berlandaskan filosofi holistik dan spiritual, aspek strategik, integratif, serta berbasis proses bisnis dan kompetensi"
+      ],
+      "answer": 3,
+      "hint": "Model yang baik melihat SDM secara menyeluruh dan mengaitkannya dengan strategi serta proses bisnis.",
+      "explanation": "Model audit SDM yang disarankan berlandaskan filosofi holistik dan spiritual, aspek strategik, integratif, serta berbasis proses bisnis dan kompetensi. Fokus hanya pada kepatuhan administrasi terlalu sempit, intuisi tanpa kerangka tidak dapat dipertanggungjawabkan, dan penilaian terpisah bertentangan dengan prinsip integratif."
+    },
+    {
+      "id": "as-042",
+      "session": 4,
+      "question": "Menurut Werther dan Davis, pendekatan dalam audit SDM meliputi ...",
+      "options": [
+        "Goal approach, resource approach, dan internal process approach",
+        "Analisis dokumen, wawancara, analisis historis, survei, dan eksperimen",
+        "Pendekatan komparatif, otoritas luar, statistik, ketaatan terhadap kebijakan dan peraturan, serta Management by Objective (MBO)",
+        "Trailing indicators, current indicators, dan leading indicators"
+      ],
+      "answer": 2,
+      "hint": "Jangan tertukar antara pendekatan audit, instrumen riset, pendekatan efektivitas organisasi, dan indikator K3.",
+      "explanation": "Werther dan Davis mengemukakan lima pendekatan audit SDM: komparatif, otoritas luar, statistik, ketaatan terhadap kebijakan dan peraturan, serta MBO. Goal, resource, dan internal process approach adalah pendekatan efektivitas organisasi; analisis dokumen hingga eksperimen adalah instrumen riset; trailing hingga leading adalah indikator audit K3."
+    },
+    {
+      "id": "as-043",
+      "session": 4,
+      "question": "Auditor SDM PT Merdeka membandingkan program pengembangan karier perusahaan dengan program serupa di perusahaan lain yang dinilai berhasil dalam industri yang sama. Pendekatan audit yang digunakan adalah ...",
+      "options": [
+        "Pendekatan otoritas luar",
+        "Pendekatan statistik",
+        "Pendekatan komparatif",
+        "Pendekatan Management by Objective (MBO)"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan apa yang dijadikan pembanding: perusahaan lain, standar pakar, data internal, atau sasaran yang disepakati?",
+      "explanation": "Pendekatan komparatif membandingkan praktik SDM perusahaan dengan perusahaan lain, terutama yang dinilai berhasil. Pendekatan otoritas luar memakai standar konsultan atau pakar, pendekatan statistik mengolah data kuantitatif internal, dan MBO menilai pencapaian terhadap sasaran yang disepakati."
+    },
+    {
+      "id": "as-044",
+      "session": 4,
+      "question": "Auditor menggunakan standar yang direkomendasikan oleh konsultan dan hasil penelitian para pakar SDM sebagai patokan untuk menilai program pelatihan perusahaan. Pendekatan audit tersebut adalah ...",
+      "options": [
+        "Pendekatan komparatif",
+        "Pendekatan ketaatan terhadap kebijakan dan peraturan",
+        "Pendekatan otoritas luar",
+        "Pendekatan statistik"
+      ],
+      "answer": 2,
+      "hint": "Siapa yang menetapkan patokannya dalam kasus ini: perusahaan pesaing, peraturan internal, atau pihak ahli di luar perusahaan?",
+      "explanation": "Pendekatan otoritas luar memakai standar dari pihak luar yang dianggap ahli, seperti konsultan atau hasil riset, sebagai patokan. Pendekatan komparatif membandingkan dengan perusahaan lain, pendekatan ketaatan membandingkan dengan kebijakan dan peraturan, sedangkan pendekatan statistik mengolah data kuantitatif."
+    },
+    {
+      "id": "as-045",
+      "session": 4,
+      "question": "Auditor internal PT Andalas mengolah data 150 karyawan baru: tingkat turnover enam bulan pertama, rata-rata masa kerja, dan hubungan antara skor tes potensi dengan kinerja aktual. Pendekatan audit SDM yang paling menggambarkan kegiatan ini adalah ...",
+      "options": [
+        "Pendekatan komparatif",
+        "Pendekatan statistik",
+        "Pendekatan otoritas luar",
+        "Pendekatan ketaatan terhadap kebijakan dan peraturan"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan jenis data yang diolah auditor dan cara menganalisisnya.",
+      "explanation": "Pendekatan statistik menilai kinerja fungsi SDM dengan mengolah catatan dan data kuantitatif, seperti turnover, masa kerja, dan hubungan skor tes dengan kinerja. Kasus ini tidak membandingkan dengan perusahaan lain (komparatif), tidak memakai standar pakar (otoritas luar), dan tidak memeriksa kepatuhan prosedur (ketaatan)."
+    },
+    {
+      "id": "as-046",
+      "session": 4,
+      "question": "Auditor mengambil sampel berkas pegawai untuk memeriksa apakah setiap proses rekrutmen dan pemberian cuti sudah dilakukan sesuai kebijakan perusahaan dan peraturan ketenagakerjaan. Pendekatan audit yang digunakan adalah ...",
+      "options": [
+        "Pendekatan Management by Objective (MBO)",
+        "Pendekatan komparatif",
+        "Pendekatan ketaatan terhadap kebijakan dan peraturan",
+        "Pendekatan otoritas luar"
+      ],
+      "answer": 2,
+      "hint": "Kriteria pembanding dalam kasus ini adalah aturan yang berlaku, bukan sasaran atau perusahaan lain.",
+      "explanation": "Pendekatan ketaatan memeriksa sampel catatan untuk menilai apakah praktik SDM telah sesuai dengan kebijakan perusahaan dan peraturan yang berlaku. MBO menilai pencapaian sasaran, komparatif membandingkan dengan perusahaan lain, dan otoritas luar memakai standar konsultan atau pakar."
+    },
+    {
+      "id": "as-047",
+      "session": 4,
+      "question": "Manajer SDM dan direksi menyepakati sasaran menurunkan turnover menjadi 5% dan menaikkan jam pelatihan menjadi 40 jam per orang per tahun; auditor kemudian menilai pencapaian terhadap sasaran tersebut. Pendekatan audit ini adalah ...",
+      "options": [
+        "Pendekatan Management by Objective (MBO)",
+        "Pendekatan statistik",
+        "Pendekatan komparatif",
+        "Pendekatan otoritas luar"
+      ],
+      "answer": 0,
+      "hint": "Fokus pada kata 'menyepakati sasaran' lalu 'menilai pencapaiannya', bukan pada angka yang muncul dalam soal.",
+      "explanation": "Pendekatan MBO menetapkan sasaran tertentu terlebih dahulu, lalu auditor menilai sejauh mana sasaran itu tercapai. Meskipun ada angka, ini bukan pendekatan statistik karena acuannya adalah sasaran yang disepakati; tidak ada pembandingan dengan perusahaan lain atau standar pakar."
+    },
+    {
+      "id": "as-048",
+      "session": 4,
+      "question": "Auditor ingin mengetahui persepsi 600 karyawan di berbagai cabang terhadap program kesejahteraan perusahaan dalam waktu singkat. Instrumen riset audit SDM yang paling tepat adalah ...",
+      "options": [
+        "Survei",
+        "Eksperimen",
+        "Analisis historis",
+        "Analisis dokumen"
+      ],
+      "answer": 0,
+      "hint": "Instrumen apa yang efisien untuk menjaring pendapat banyak responden sekaligus?",
+      "explanation": "Survei dengan kuesioner tepat untuk menjaring persepsi responden dalam jumlah besar dan tersebar secara efisien. Eksperimen membandingkan kelompok yang diberi perlakuan, analisis historis menelaah data masa lalu, dan analisis dokumen menelaah kebijakan atau laporan, sehingga tidak langsung mengukur persepsi karyawan."
+    },
+    {
+      "id": "as-049",
+      "session": 4,
+      "question": "Perusahaan menerapkan sistem insentif baru di satu cabang, lalu membandingkan produktivitasnya dengan cabang lain yang tidak menerapkan sistem tersebut. Instrumen riset audit SDM yang digunakan adalah ...",
+      "options": [
+        "Eksperimen",
+        "Survei",
+        "Wawancara",
+        "Analisis dokumen"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan adanya kelompok yang diberi perlakuan dan kelompok pembanding.",
+      "explanation": "Eksperimen membandingkan hasil kelompok yang diberi perlakuan (cabang dengan insentif baru) dengan kelompok pembanding (cabang tanpa insentif baru). Survei dan wawancara menggali pendapat, sedangkan analisis dokumen menelaah catatan tertulis; ketiganya tidak menguji dampak perlakuan."
+    },
+    {
+      "id": "as-050",
+      "session": 4,
+      "question": "Faktor-faktor penentu keberhasilan audit fungsi-fungsi MSDM-BK meliputi ...",
+      "options": [
+        "Besarnya anggaran audit, jumlah auditor, dan lamanya waktu audit",
+        "Ukuran perusahaan, jumlah cabang, dan usia perusahaan",
+        "Kelengkapan laporan keuangan, opini auditor eksternal, dan harga saham",
+        "Model audit, kompetensi auditor, dukungan manajemen puncak, dan kerja sama sinergis auditor dengan auditee"
+      ],
+      "answer": 3,
+      "hint": "Pikirkan unsur kerangka kerja, kemampuan pemeriksa, serta dukungan dan kerja sama para pihak.",
+      "explanation": "Keberhasilan audit fungsi MSDM-BK ditentukan oleh model audit yang tepat, kompetensi auditor, dukungan manajemen puncak, serta kerja sama sinergis antara auditor dan auditee. Anggaran, ukuran perusahaan, atau laporan keuangan tidak disebut sebagai faktor penentu keberhasilan audit SDM."
+    },
+    {
+      "id": "as-051",
+      "session": 4,
+      "question": "Manakah yang merupakan indikator kunci keberhasilan proses perencanaan SDM yang perlu dipahami auditor?",
+      "options": [
+        "Penetapan selection ratio yang tepat",
+        "Ketepatan pelaksanaan e-recruitment",
+        "Proses bimbingan dan konseling yang efektif",
+        "Rencana suksesi dan bagan penempatan"
+      ],
+      "answer": 3,
+      "hint": "Setiap fungsi SDM punya indikator kuncinya sendiri; cari yang berkaitan dengan memperkirakan dan menyiapkan kebutuhan SDM ke depan.",
+      "explanation": "Indikator kunci perencanaan SDM antara lain analisis SWOT bidang SDM, metode peramalan yang tepat, sistem informasi SDM yang terkini, investasi dan pelatihan SDM yang tepat, serta rencana suksesi dan bagan penempatan. Selection ratio adalah indikator seleksi, e-recruitment indikator rekrutmen, dan bimbingan-konseling indikator penilaian kinerja."
+    },
+    {
+      "id": "as-052",
+      "session": 4,
+      "question": "Auditor menemukan format uraian jabatan berbeda-beda di setiap divisi, tidak ada pedoman tertulis pelaksanaan analisa jabatan, dan petugas analisis belum pernah dilatih. Indikator kunci keberhasilan audit analisa jabatan yang belum terpenuhi adalah ...",
+      "options": [
+        "Penetapan selection ratio, kelengkapan tes kesehatan, dan pertimbangan pengguna",
+        "Ketersediaan pola induk pelatihan, portofolio SDM, dan sarana pusat pelatihan",
+        "Keadilan internal, keadilan eksternal, dan kondisi keuangan perusahaan",
+        "Ketersediaan SOP analisa jabatan, ketepatan metode dan format uraian jabatan, serta kompetensi analis"
+      ],
+      "answer": 3,
+      "hint": "Cocokkan setiap temuan (pedoman, format, petugas) dengan indikator fungsi yang sedang diaudit.",
+      "explanation": "Indikator kunci analisa jabatan mencakup ketersediaan SOP analisa jabatan, ketepatan pemanfaatan sumber data, organisasi pelaksanaan yang tertata, ketepatan metode dan format uraian jabatan, kompetensi analis, dan analisa jabatan berbasis digital. Pilihan lain adalah indikator fungsi seleksi, pelatihan, dan balas jasa."
+    },
+    {
+      "id": "as-053",
+      "session": 4,
+      "question": "Dalam proses seleksi, PT Bina Karya menerima 24 orang dari 480 pelamar. Berapakah selection ratio-nya?",
+      "options": [
+        "5%",
+        "20%",
+        "95%",
+        "2,4%"
+      ],
+      "answer": 0,
+      "hint": "Selection ratio membandingkan jumlah yang diterima dengan seluruh pelamar; perhatikan mana yang menjadi pembilang.",
+      "explanation": "Selection ratio = jumlah pelamar diterima / jumlah seluruh pelamar = 24 / 480 = 0,05 atau 5%. Angka 20% muncul jika pembagian dibalik (480 / 24 = 20), 95% adalah proporsi pelamar yang ditolak, dan 2,4% tidak memiliki dasar perhitungan. Rasio yang kecil menunjukkan seleksi yang sangat ketat."
+    },
+    {
+      "id": "as-054",
+      "session": 4,
+      "question": "Salah satu indikator kunci keberhasilan audit fungsi rekrutmen adalah ketepatan penggunaan metode rekrutmen yang mempertimbangkan ...",
+      "options": [
+        "Selera pribadi pimpinan unit kerja",
+        "Jabatan yang lowong dan dana yang tersedia",
+        "Jumlah pelamar pada tahun sebelumnya semata",
+        "Hasil penilaian kinerja pegawai lama"
+      ],
+      "answer": 1,
+      "hint": "Metode rekrutmen yang tepat harus cocok dengan kebutuhan jabatan dan kemampuan anggaran.",
+      "explanation": "Materi menyebut ketepatan penggunaan metode rekrutmen dengan mempertimbangkan jabatan yang lowong dan dana yang tersedia. Selera pimpinan tidak objektif, data pelamar tahun lalu saja tidak cukup, dan hasil penilaian kinerja pegawai lama tidak menentukan metode rekrutmen."
+    },
+    {
+      "id": "as-055",
+      "session": 5,
+      "question": "Auditor menemukan bahwa program pelatihan di PT Mitra tidak dikaitkan dengan jalur karier, hasil penilaian kinerja, maupun sistem balas jasa. Indikator kunci keberhasilan fungsi pelatihan dan pengembangan yang belum terpenuhi adalah ...",
+      "options": [
+        "Ketersediaan sarana dan prasarana pusat pelatihan yang baik",
+        "Integrasi sistem pelatihan dan pengembangan dengan sistem karier, sistem penilaian kinerja, dan sistem balas jasa",
+        "Ketersediaan SOP pelatihan dan pengembangan",
+        "Penetapan selection ratio yang tepat"
+      ],
+      "answer": 1,
+      "hint": "Temuan auditor menyoroti hubungan pelatihan dengan sistem SDM lain, bukan fasilitas atau prosedurnya.",
+      "explanation": "Salah satu indikator kunci fungsi pelatihan dan pengembangan adalah integrasinya dengan sistem karier, penilaian kinerja, dan balas jasa; kasus menunjukkan integrasi itu belum ada. Sarana pusat pelatihan dan SOP juga indikator, tetapi tidak sesuai dengan temuan, sedangkan selection ratio adalah indikator fungsi seleksi."
+    },
+    {
+      "id": "as-056",
+      "session": 5,
+      "question": "PT Garuda Ekspansi kehilangan beberapa pegawai berpotensi tinggi karena tidak ada program khusus untuk menyiapkan mereka menjadi calon pimpinan. Indikator kunci audit manajemen karier yang paling relevan dengan masalah ini adalah ...",
+      "options": [
+        "Ketersediaan pola induk pelatihan dan pengembangan",
+        "Ketersediaan sarana dan prasarana pusat pelatihan",
+        "Adanya rencana suksesi (High Flyer's Program) bagi pegawai bertalenta 'Star'",
+        "Ketepatan pelaksanaan e-recruitment"
+      ],
+      "answer": 2,
+      "hint": "Masalahnya adalah menyiapkan talenta terbaik untuk jabatan pimpinan di masa depan.",
+      "explanation": "Rencana suksesi (High Flyer's Program) bagi pegawai bertalenta 'Star' adalah indikator kunci manajemen karier untuk menyiapkan calon pemimpin sekaligus mempertahankan talenta. Pola induk dan sarana pelatihan adalah indikator fungsi pelatihan, sedangkan e-recruitment terkait pengadaan pegawai dari luar."
+    },
+    {
+      "id": "as-057",
+      "session": 5,
+      "question": "Dalam audit fungsi manajemen karier, portofolio SDM idealnya disusun berdasarkan ...",
+      "options": [
+        "Rekap daftar hadir pegawai",
+        "Hasil talent mapping",
+        "Urutan senioritas masa kerja",
+        "Hasil survei kepuasan pelanggan"
+      ],
+      "answer": 1,
+      "hint": "Portofolio SDM memetakan posisi setiap pegawai dari sisi kinerja dan potensinya.",
+      "explanation": "Indikator kunci manajemen karier menyebut adanya portofolio SDM berdasarkan hasil talent mapping, yaitu pemetaan kinerja dan potensi pegawai. Daftar hadir, senioritas, dan kepuasan pelanggan tidak menggambarkan potensi dan talenta pegawai secara utuh."
+    },
+    {
+      "id": "as-058",
+      "session": 5,
+      "question": "Indikator kunci keberhasilan manajemen karier menghendaki perencanaan karier yang ...",
+      "options": [
+        "Ditetapkan sepihak oleh atasan langsung",
+        "Disusun berdasarkan kesepakatan bersama antara manajemen dan pegawai",
+        "Ditentukan sepenuhnya oleh pegawai tanpa keterlibatan manajemen",
+        "Disusun hanya ketika ada jabatan kosong yang mendesak"
+      ],
+      "answer": 1,
+      "hint": "Karier menyangkut kebutuhan perusahaan sekaligus aspirasi pegawai.",
+      "explanation": "Materi menyebut adanya perencanaan karier dengan kesepakatan bersama antara manajemen dan pegawai, sehingga kebutuhan organisasi dan aspirasi individu sama-sama terakomodasi. Keputusan sepihak oleh salah satu pihak atau perencanaan yang reaktif saat ada jabatan kosong tidak memenuhi indikator tersebut."
+    },
+    {
+      "id": "as-059",
+      "session": 5,
+      "question": "Indikator 'adanya perencanaan strategik SDM' dalam audit manajemen karier berarti tersedia rencana jumlah dan kualitas SDM yang dibutuhkan perusahaan untuk ...",
+      "options": [
+        "Satu bulan ke depan",
+        "Satu tahun anggaran berjalan saja",
+        "Lima tahun ke depan",
+        "Dua puluh lima tahun ke depan"
+      ],
+      "answer": 2,
+      "hint": "Perencanaan strategik bersifat jangka menengah-panjang, tetapi tetap realistis untuk diramalkan.",
+      "explanation": "Materi menyebut perencanaan strategik SDM mencakup jumlah dan kualitas SDM yang dibutuhkan perusahaan dalam lima tahun ke depan. Satu bulan atau satu tahun terlalu pendek untuk perencanaan karier strategik, sedangkan dua puluh lima tahun terlalu jauh untuk diramalkan dengan baik."
+    },
+    {
+      "id": "as-060",
+      "session": 5,
+      "question": "Dalam audit fungsi penilaian kinerja, aspek yang dinilai berbasis kompetensi seharusnya mempertimbangkan ...",
+      "options": [
+        "Pencapaian target tahunan semata",
+        "Potensi, skill, dan perilaku individu",
+        "Kehadiran dan kedisiplinan semata",
+        "Kedekatan hubungan pegawai dengan atasan"
+      ],
+      "answer": 1,
+      "hint": "Penilaian berbasis kompetensi tidak hanya melihat hasil, tetapi juga kemampuan dan perilaku pegawai.",
+      "explanation": "Indikator kunci penilaian kinerja menyebut aspek yang dinilai berbasis kompetensi dengan mempertimbangkan potensi, skill, dan perilaku individu. Penilaian yang hanya melihat target atau kehadiran terlalu sempit, sedangkan kedekatan dengan atasan adalah bias penilaian."
+    },
+    {
+      "id": "as-061",
+      "session": 5,
+      "question": "Dalam sistem balas jasa, keadilan eksternal berarti ...",
+      "options": [
+        "Keselarasan balas jasa dengan jabatan sejenis pada perusahaan lain dalam industri yang sama",
+        "Balas jasa sesuai bobot relatif (berat ringannya) jabatan di dalam perusahaan",
+        "Balas jasa yang sama besar untuk semua pegawai",
+        "Balas jasa yang ditetapkan berdasarkan masa kerja semata"
+      ],
+      "answer": 0,
+      "hint": "Kata 'eksternal' menunjukkan pembanding yang berada di luar perusahaan.",
+      "explanation": "Keadilan eksternal mempertimbangkan keselarasan balas jasa dengan jabatan sejenis pada perusahaan lain dalam industri yang sama. Balas jasa sesuai bobot relatif jabatan di dalam perusahaan adalah keadilan internal, sedangkan balas jasa sama rata atau berdasarkan masa kerja semata tidak mencerminkan kedua prinsip keadilan."
+    },
+    {
+      "id": "as-062",
+      "session": 5,
+      "question": "Sistem informasi yang dimanfaatkan dalam audit MSDM-BK berbasis teknologi informasi dikenal sebagai ...",
+      "options": [
+        "Human Resources Information System (HRIS)",
+        "Customer Relationship Management (CRM)",
+        "Point of Sale (POS)",
+        "Material Requirement Planning (MRP)"
+      ],
+      "answer": 0,
+      "hint": "Cari sistem yang khusus mengelola data dan proses sumber daya manusia.",
+      "explanation": "HRIS (Human Resources Information System) adalah sistem informasi SDM yang menjadi dasar pemanfaatan teknologi informasi dalam audit MSDM-BK. CRM mengelola hubungan pelanggan, POS mencatat transaksi penjualan, dan MRP merencanakan kebutuhan material produksi."
+    },
+    {
+      "id": "as-063",
+      "session": 5,
+      "question": "Dalam audit e-training, penggunaan perangkat pengolahan data digital dicontohkan dengan EPSS. Kepanjangan EPSS adalah ...",
+      "options": [
+        "Employee Payroll Service System",
+        "Electronic Personnel Selection System",
+        "Employee Performance Scoring Standard",
+        "Electronic Performance Support System"
+      ],
+      "answer": 3,
+      "hint": "EPSS adalah perangkat yang mendukung kinerja pegawai secara elektronik dalam program pelatihan.",
+      "explanation": "EPSS adalah Electronic Performance Support System, yaitu perangkat pengolahan data digital yang dipakai dalam penerapan program pelatihan. Pilihan lain terdengar mirip tetapi merujuk pada penggajian, seleksi, atau standar penilaian yang tidak disebut dalam materi."
+    },
+    {
+      "id": "as-064",
+      "session": 5,
+      "question": "Dalam audit fungsi rekrutmen berbasis teknologi informasi, penerapan e-recruitment dapat diidentifikasi dari ...",
+      "options": [
+        "Penggunaan portal pembelajaran dan EPSS",
+        "Relevansi dan ketepatan proses serta kedalaman proses",
+        "Penggunaan metode dan pemanfaatan media sosial",
+        "Penggunaan media digital dan sumber media digital untuk menyusun uraian jabatan"
+      ],
+      "answer": 2,
+      "hint": "Rekrutmen berbasis TI berkaitan dengan cara menjangkau kandidat secara daring.",
+      "explanation": "E-recruitment diidentifikasi dari penggunaan metode dan pemanfaatan media sosial. Portal pembelajaran dan EPSS terkait e-training, relevansi dan kedalaman proses terkait pengembangan karier, sedangkan media digital dan sumbernya terkait analisa jabatan."
+    },
+    {
+      "id": "as-065",
+      "session": 5,
+      "question": "Auditor memeriksa apakah materi pelatihan daring perusahaan disajikan dalam bentuk teks, video, grafik, foto, dan animasi yang menghadirkan interaksi antar-trainee. Aspek e-training yang sedang diperiksa adalah ...",
+      "options": [
+        "Penggunaan perangkat penyampaian data",
+        "Penggunaan perangkat pengolahan data digital",
+        "Penggunaan portal pembelajaran",
+        "Kedalaman proses pengembangan karier"
+      ],
+      "answer": 0,
+      "hint": "Fokus pada bagaimana materi disampaikan kepada peserta melalui multimedia interaktif.",
+      "explanation": "Penggunaan perangkat penyampaian data terkait pembelajaran interaktif multimedia: auditor memeriksa apakah materi disajikan melalui teks, video, grafik, foto, dan animasi yang menghadirkan interaksi antar-trainee. Perangkat pengolahan data digital dicontohkan dengan EPSS, portal pembelajaran adalah wadah akses pembelajaran, dan kedalaman proses terkait audit pengembangan karier."
+    },
+    {
+      "id": "as-066",
+      "session": 5,
+      "question": "Audit fungsi pengembangan karier berbasis teknologi informasi menilai aspek ...",
+      "options": [
+        "Penggunaan metode dan pemanfaatan media sosial",
+        "Penggunaan media digital dan sumber media digital",
+        "Penetapan selection ratio dan kelengkapan tes kesehatan",
+        "Relevansi dan ketepatan proses serta kedalaman proses"
+      ],
+      "answer": 3,
+      "hint": "Setiap fungsi punya aspek audit TI yang berbeda; cari yang khusus untuk pengembangan karier.",
+      "explanation": "Materi menyebut dua aspek audit fungsi pengembangan karier berbasis TI: relevansi dan ketepatan proses serta kedalaman proses. Metode dan media sosial terkait e-recruitment, media digital terkait analisa jabatan, sedangkan selection ratio dan tes kesehatan terkait seleksi."
+    },
+    {
+      "id": "as-067",
+      "session": 6,
+      "question": "Berbagai ukuran untuk mengevaluasi keberhasilan pengelolaan SDM dalam mengeksekusi strategi dijelaskan oleh Huselid, Becker, dan Beatty dalam buku ...",
+      "options": [
+        "The Workforce Scorecard: Managing Human Capital to Execute Strategy",
+        "Human Resource Champions",
+        "The War for Talent",
+        "Beyond HR: The New Science of Human Capital"
+      ],
+      "answer": 0,
+      "hint": "Judul bukunya mengandung istilah 'scorecard' yang berkaitan dengan pengukuran.",
+      "explanation": "Huselid, Becker, dan Beatty menulis The Workforce Scorecard: Managing Human Capital to Execute Strategy yang menjelaskan ukuran keberhasilan pengelolaan SDM. Human Resource Champions ditulis Ulrich, The War for Talent oleh Michaels dkk., dan Beyond HR oleh Boudreau dan Ramstad."
+    },
+    {
+      "id": "as-068",
+      "session": 6,
+      "question": "Salah satu hal yang dievaluasi melalui HR metrics menurut Huselid, Becker, dan Beatty adalah ...",
+      "options": [
+        "Besarnya harga saham perusahaan di bursa efek",
+        "Sejauh mana SDM memiliki keterampilan untuk mengeksekusi strategi",
+        "Jumlah produk baru yang diluncurkan pesaing",
+        "Tingkat suku bunga pinjaman bank"
+      ],
+      "answer": 1,
+      "hint": "HR metrics mengukur keberhasilan pengelolaan SDM dalam mendukung strategi, bukan indikator pasar keuangan.",
+      "explanation": "Ukuran dalam Workforce Scorecard menilai antara lain pencapaian tujuan strategi bisnis, keterampilan SDM untuk mengeksekusi strategi, pemahaman SDM atas strategi dan dukungan budaya, keberhasilan investasi SDM, serta integrasi praktik MSDM dengan strategi bisnis. Harga saham, produk pesaing, dan suku bunga bukan ukuran pengelolaan SDM."
+    },
+    {
+      "id": "as-069",
+      "session": 6,
+      "question": "Sebuah perusahaan memiliki 570 posisi yang sudah terisi dan 30 posisi yang masih lowong. Berapakah tingkat lowongan pekerjaannya?",
+      "options": [
+        "5%",
+        "5,26%",
+        "95%",
+        "0,5%"
+      ],
+      "answer": 0,
+      "hint": "Penyebutnya adalah seluruh posisi yang ada, yaitu posisi terisi ditambah posisi yang lowong.",
+      "explanation": "Tingkat lowongan = posisi lowong / seluruh posisi x 100% = 30 / (570 + 30) x 100% = 30 / 600 x 100% = 5%. Angka 5,26% muncul jika hanya dibagi posisi terisi (30 / 570), sedangkan 95% adalah proporsi posisi yang terisi."
+    },
+    {
+      "id": "as-070",
+      "session": 6,
+      "question": "Dalam konteks manajemen SDM, proses ketika karyawan meninggalkan organisasinya dan harus diganti dikenal sebagai ...",
+      "options": [
+        "Perputaran karyawan (employee turnover)",
+        "Absensi karyawan",
+        "Mutasi internal",
+        "Tingkat lowongan pekerjaan"
+      ],
+      "answer": 0,
+      "hint": "Kuncinya ada dua: karyawan keluar dari organisasi dan posisinya harus diisi pengganti.",
+      "explanation": "Employee turnover adalah proses karyawan meninggalkan organisasi dan harus diganti. Absensi adalah ketidakhadiran sementara, mutasi internal adalah perpindahan di dalam organisasi, dan tingkat lowongan mengukur proporsi posisi yang kosong."
+    },
+    {
+      "id": "as-071",
+      "session": 6,
+      "question": "Pada awal bulan PT Sinar memiliki 480 karyawan dan pada akhir bulan 520 karyawan. Selama bulan itu 15 karyawan keluar. Dengan metode standar (Cascio, 1992), tingkat perputaran karyawannya adalah ...",
+      "options": [
+        "3,13%",
+        "2,88%",
+        "1,5%",
+        "3%"
+      ],
+      "answer": 3,
+      "hint": "Gunakan rata-rata jumlah karyawan pada bulan tersebut sebagai penyebut, bukan jumlah awal atau akhir saja.",
+      "explanation": "Rata-rata karyawan = (480 + 520) / 2 = 500, sehingga tingkat perputaran = 15 / 500 x 100% = 3%. Angka 3,13% muncul jika dibagi jumlah awal (480), 2,88% jika dibagi jumlah akhir (520), dan 1,5% jika awal dan akhir dijumlahkan tanpa dirata-rata."
+    },
+    {
+      "id": "as-072",
+      "session": 6,
+      "question": "Selama satu tahun, total jam pelatihan yang diikuti seluruh karyawan PT Andalan adalah 9.600 jam, sedangkan jumlah karyawannya 240 orang. Jumlah jam pelatihan per orang per tahun adalah ...",
+      "options": [
+        "4 jam",
+        "400 jam",
+        "40 jam",
+        "2,5 jam"
+      ],
+      "answer": 2,
+      "hint": "Bagi total jam pelatihan dengan jumlah karyawan.",
+      "explanation": "Jam pelatihan per orang per tahun = total jam pelatihan / jumlah karyawan = 9.600 / 240 = 40 jam. Pilihan 4 jam dan 400 jam adalah kesalahan menggeser desimal, sedangkan 2,5 jam berasal dari pembagian yang terbalik dikali seratus."
+    },
+    {
+      "id": "as-073",
+      "session": 6,
+      "question": "Ukuran absensi yang menunjukkan berapa banyak jam kerja yang hilang karena karyawan absen dalam periode tertentu disebut ...",
+      "options": [
+        "Frequency rate",
+        "Turnover rate",
+        "Tingkat lembur",
+        "Absence rate"
+      ],
+      "answer": 3,
+      "hint": "Bedakan ukuran yang menghitung seberapa sering absen terjadi dengan ukuran yang menghitung waktu kerja yang hilang.",
+      "explanation": "Absence rate mengukur jumlah jam kerja yang hilang karena absensi dalam periode tertentu. Frequency rate menunjukkan seberapa sering kejadian absensi terjadi, turnover rate mengukur karyawan yang keluar, dan tingkat lembur mengukur jam kerja tambahan."
+    },
+    {
+      "id": "as-074",
+      "session": 6,
+      "question": "Bagian produksi PT Karya memiliki 150 karyawan dengan 20 hari kerja dalam sebulan. Bulan itu 12 karyawan absen 2 hari, 8 karyawan absen 3 hari, dan 6 karyawan absen 1 hari. Berapakah absence rate bulan tersebut?",
+      "options": [
+        "17,33%",
+        "1,8%",
+        "36%",
+        "0,87%"
+      ],
+      "answer": 1,
+      "hint": "Hitung total hari kerja yang hilang, lalu bandingkan dengan total hari kerja yang tersedia (jumlah karyawan x hari kerja).",
+      "explanation": "Hari kerja hilang = (12 x 2) + (8 x 3) + (6 x 1) = 54 hari; hari kerja tersedia = 150 x 20 = 3.000 hari; absence rate = 54 / 3.000 x 100% = 1,8%. Angka 17,33% membagi jumlah orang yang absen (26) dengan jumlah karyawan, 36% membagi hari hilang dengan jumlah karyawan saja, dan 0,87% memakai jumlah orang, bukan jumlah hari yang hilang."
+    },
+    {
+      "id": "as-075",
+      "session": 6,
+      "question": "Kerja lembur yang panjang dapat menimbulkan dampak negatif berupa ...",
+      "options": [
+        "Meningkatnya kepuasan kerja dan moral karyawan",
+        "Meningkatnya absensi dan turnover karyawan",
+        "Menurunnya keluhan karyawan",
+        "Meningkatnya kualitas hasil kerja"
+      ],
+      "answer": 1,
+      "hint": "Bayangkan kondisi fisik dan mental karyawan yang terus-menerus bekerja melebihi jam normal.",
+      "explanation": "Dampak negatif lembur panjang antara lain menurunnya moral, semangat, dan kepuasan kerja, meningkatnya keluhan, menurunnya kualitas dan kuantitas hasil kerja, serta meningkatnya absensi dan turnover. Pilihan lain justru kebalikan dari dampak yang disebut dalam materi."
+    },
+    {
+      "id": "as-076",
+      "session": 6,
+      "question": "Pada suatu bulan, 100 karyawan bagian gudang masing-masing memiliki 160 jam kerja normal, dan total jam lembur mereka 1.200 jam. Berapakah tingkat lemburnya?",
+      "options": [
+        "0,75%",
+        "7,5%",
+        "12%",
+        "13,33%"
+      ],
+      "answer": 1,
+      "hint": "Bandingkan total jam lembur dengan total jam kerja normal seluruh karyawan.",
+      "explanation": "Total jam kerja normal = 100 x 160 = 16.000 jam; tingkat lembur = 1.200 / 16.000 x 100% = 7,5%. Angka 0,75% adalah kesalahan desimal, 12% berasal dari 1.200 / 100 (jam lembur per orang, bukan persentase), dan 13,33% berasal dari pembagian yang terbalik."
+    },
+    {
+      "id": "as-077",
+      "session": 6,
+      "question": "Dari 3.000 dokumen klaim yang diproses bagian administrasi dalam sebulan, ditemukan 45 dokumen yang salah. Tingkat kesalahannya adalah ...",
+      "options": [
+        "15%",
+        "0,15%",
+        "1,5%",
+        "4,5%"
+      ],
+      "answer": 2,
+      "hint": "Bagi jumlah kesalahan dengan seluruh pekerjaan yang diproses, lalu kalikan 100%.",
+      "explanation": "Tingkat kesalahan = jumlah kesalahan / jumlah pekerjaan yang diproses x 100% = 45 / 3.000 x 100% = 1,5%. Pilihan 15% dan 0,15% adalah kesalahan menggeser desimal, sedangkan 4,5% tidak memiliki dasar perhitungan. Tingkat kesalahan penting diaudit karena kesalahan dapat berimplikasi hukum serius."
+    },
+    {
+      "id": "as-078",
+      "session": 6,
+      "question": "Metode menghitung tingkat absensi (frequency rate) yang dikutip Cascio (1992) dalam materi direkomendasikan oleh ...",
+      "options": [
+        "Society for Human Resource Management",
+        "International Labour Organization",
+        "Bureau of Labor Statistics",
+        "Productivity Council of Australia"
+      ],
+      "answer": 3,
+      "hint": "Lembaga yang dimaksud berasal dari sebuah negara di belahan bumi selatan.",
+      "explanation": "Materi menyebut metode menghitung tingkat absensi yang direkomendasikan oleh Productivity Council of Australia (Cascio, 1992), kemudian dilengkapi dengan ukuran absence rate. Lembaga lain dalam pilihan tidak disebut dalam materi sebagai sumber metode tersebut."
+    },
+    {
+      "id": "as-079",
+      "session": 7,
+      "question": "Menurut Brian dkk. (2001), efisiensi MSDM yang mengukur biaya gaji, tunjangan, serta biaya administrasi lainnya disebut ...",
+      "options": [
+        "Strategic efficiency",
+        "Cost benefit analysis",
+        "Return on investment",
+        "Core efficiency"
+      ],
+      "answer": 3,
+      "hint": "Bedakan biaya rutin yang menjadi inti operasional SDM dengan biaya yang dipandang sebagai investasi strategis.",
+      "explanation": "Core efficiency (efisiensi utama) mengukur biaya gaji, tunjangan, dan biaya administrasi lainnya. Strategic efficiency mengukur biaya yang terkait langsung dengan strategi dan dipandang sebagai investasi, sedangkan cost benefit analysis dan ROI adalah alat analisis, bukan jenis efisiensi."
+    },
+    {
+      "id": "as-080",
+      "session": 7,
+      "question": "Manakah yang termasuk ukuran efisiensi strategik (strategic efficiency) dalam MSDM?",
+      "options": [
+        "Benefit cost as percentage of payroll",
+        "Worker's compensation cost per employee",
+        "Cost per hire",
+        "Percentage of correct entries on HR information system"
+      ],
+      "answer": 2,
+      "hint": "Efisiensi strategik terkait biaya yang dipandang sebagai investasi, seperti pengadaan dan pelatihan SDM.",
+      "explanation": "Ukuran efisiensi strategik meliputi cost per hire, cost per trainee hour, dan HR expenses per employee. Benefit cost as percentage of payroll, worker's compensation cost per employee, dan percentage of correct entries on HRIS adalah ukuran core efficiency."
+    },
+    {
+      "id": "as-081",
+      "session": 7,
+      "question": "Selama setahun PT Lestari mengeluarkan total biaya pengadaan SDM sebesar Rp180.000.000 dan berhasil merekrut 60 pegawai baru. Berapakah cost per hire-nya?",
+      "options": [
+        "Rp3.000.000",
+        "Rp300.000",
+        "Rp30.000.000",
+        "Rp1.800.000"
+      ],
+      "answer": 0,
+      "hint": "Bagi total biaya pengadaan dengan jumlah pegawai baru yang direkrut.",
+      "explanation": "Cost per hire = total biaya pengadaan / jumlah pegawai baru = Rp180.000.000 / 60 = Rp3.000.000. Rp300.000 dan Rp30.000.000 adalah kesalahan jumlah nol, sedangkan Rp1.800.000 tidak memiliki dasar perhitungan."
+    },
+    {
+      "id": "as-082",
+      "session": 7,
+      "question": "Sebuah program pelatihan menghabiskan biaya Rp96.000.000 dan diikuti 40 peserta, masing-masing selama 24 jam. Berapakah cost per trainee hour program tersebut?",
+      "options": [
+        "Rp2.400.000",
+        "Rp4.000.000",
+        "Rp10.000",
+        "Rp100.000"
+      ],
+      "answer": 3,
+      "hint": "Penyebutnya adalah total jam pelatihan seluruh peserta, yaitu jumlah peserta dikali jam pelatihan.",
+      "explanation": "Total jam peserta = 40 x 24 = 960 jam; cost per trainee hour = Rp96.000.000 / 960 = Rp100.000. Rp2.400.000 adalah biaya per peserta (dibagi 40 saja), Rp4.000.000 adalah biaya per jam program (dibagi 24 saja), dan Rp10.000 adalah kesalahan jumlah nol."
+    },
+    {
+      "id": "as-083",
+      "session": 7,
+      "question": "Program coaching dan counseling menelan biaya Rp200.000.000 dan diperkirakan menghasilkan manfaat Rp260.000.000. Berapakah ROI program tersebut?",
+      "options": [
+        "130%",
+        "23,1%",
+        "76,9%",
+        "30%"
+      ],
+      "answer": 3,
+      "hint": "ROI membandingkan manfaat bersih (manfaat dikurangi biaya) dengan biaya program.",
+      "explanation": "ROI = (manfaat - biaya) / biaya x 100% = (260 - 200) / 200 x 100% = 30%. Angka 130% adalah rasio manfaat terhadap biaya (belum dikurangi biaya), 23,1% membagi manfaat bersih dengan manfaat, dan 76,9% membagi biaya dengan manfaat."
+    },
+    {
+      "id": "as-084",
+      "session": 7,
+      "question": "Dalam paradigma sistem remunerasi yang ideal, remunerasi yang 'berbasis kelangkaan kompetensi' berarti ...",
+      "options": [
+        "Gaji mengacu pada bobot atau nilai jabatan di dalam perusahaan",
+        "Gaji dibandingkan dengan nilai posisi jabatan di pasar",
+        "Kompetensi spesifik atau tertentu dalam jabatan mendapat penghargaan",
+        "Gaji disusun agar mudah dikelola secara administratif"
+      ],
+      "answer": 2,
+      "hint": "Kata 'kelangkaan' merujuk pada keahlian yang sulit dicari.",
+      "explanation": "Remunerasi berbasis kelangkaan kompetensi berarti kompetensi spesifik dalam jabatan mendapat penghargaan lebih. Mengacu pada bobot jabatan adalah keadilan internal, membandingkan dengan pasar adalah keadilan eksternal, dan kemudahan administrasi adalah prinsip fleksibilitas."
+    },
+    {
+      "id": "as-085",
+      "session": 7,
+      "question": "Di sebuah pabrik garmen, pekerja dengan keterampilan teknis khusus menerima upah hampir sama dengan pekerja umum, dan perusahaan tidak memiliki evaluasi jabatan yang terdokumentasi. Prinsip remunerasi yang paling jelas belum terpenuhi adalah ...",
+      "options": [
+        "Kelangkaan kompetensi dan keadilan internal",
+        "Keadilan eksternal dan fleksibilitas",
+        "Kinerja dan kontribusi tim",
+        "Kemudahan pengelolaan administrasi"
+      ],
+      "answer": 0,
+      "hint": "Hubungkan setiap gejala dengan prinsipnya: keterampilan khusus yang tidak dihargai, dan tidak ada penilaian bobot jabatan.",
+      "explanation": "Keterampilan teknis khusus yang tidak dihargai berbeda melanggar prinsip kelangkaan kompetensi, sedangkan ketiadaan evaluasi jabatan berarti remunerasi tidak mengacu pada bobot jabatan sehingga melanggar keadilan internal. Keadilan eksternal berkaitan dengan pembandingan pasar, sedangkan fleksibilitas dan administrasi tidak menjadi inti masalah kasus ini."
+    },
+    {
+      "id": "as-086",
+      "session": 7,
+      "question": "Seorang pegawai menerima gaji dasar Rp6.000.000 dan gaji variabel Rp1.500.000, dengan potongan PPh Rp350.000 dan iuran Jamsostek Rp150.000. Berapakah take home pay-nya?",
+      "options": [
+        "Rp7.500.000",
+        "Rp7.000.000",
+        "Rp8.000.000",
+        "Rp5.500.000"
+      ],
+      "answer": 1,
+      "hint": "Jumlahkan komponen penerimaan, lalu kurangi seluruh potongan.",
+      "explanation": "Take home pay = gaji dasar + gaji variabel - (PPh + iuran Jamsostek) = 6.000.000 + 1.500.000 - (350.000 + 150.000) = Rp7.000.000. Rp7.500.000 belum dikurangi potongan, Rp8.000.000 justru menambahkan potongan, dan Rp5.500.000 lupa menambahkan gaji variabel."
+    },
+    {
+      "id": "as-087",
+      "session": 7,
+      "question": "Imbal jasa bagi staf administrasi yang membantu pelaksanaan pelatihan serta biaya alat kantor selama pelatihan tergolong ...",
+      "options": [
+        "Biaya pelatihan langsung",
+        "Biaya pelatihan tidak langsung",
+        "Biaya program change management",
+        "Biaya gaji variabel"
+      ],
+      "answer": 1,
+      "hint": "Apakah biaya itu terkait langsung dengan perancangan dan penyampaian materi, atau hanya penunjang?",
+      "explanation": "Biaya tidak langsung adalah biaya yang tidak terkait langsung dengan perancangan, pengembangan, dan pelaksanaan pelatihan, seperti alat kantor, fasilitas, dan imbal jasa staf administrasi. Biaya langsung mencakup instruktur, konsultan, perancangan program, materi, ruang kelas, peralatan, dan perjalanan."
+    },
+    {
+      "id": "as-088",
+      "session": 7,
+      "question": "Peningkatan kompetensi pejabat, staf, dan pelaksana SDM yang selaras dengan pola bentuk organisasi SDM merupakan pengembangan organisasi departemen SDM dari perspektif ...",
+      "options": [
+        "Individu",
+        "Struktur",
+        "Proses bisnis",
+        "Eksternal"
+      ],
+      "answer": 0,
+      "hint": "Materi membagi pengembangan organisasi departemen SDM menjadi dua perspektif; yang satu menyangkut orangnya.",
+      "explanation": "Perspektif individu melihat apakah perusahaan meningkatkan kompetensi pejabat, staf, dan pelaksana SDM. Perspektif struktur melihat perubahan fungsi atau peran unit SDM yang berdampak pada penyempurnaan kebijakan, sistem, prosedur, dan peraturan SDM."
+    },
+    {
+      "id": "as-089",
+      "session": 7,
+      "question": "Salah satu dari tujuh faktor kunci keberhasilan penerapan program perubahan menurut Ulrich (1997) adalah ...",
+      "options": [
+        "Penghapusan seluruh SOP lama tanpa pengganti",
+        "Pengurangan anggaran sosialisasi perubahan",
+        "Pemimpin yang bertanggung jawab dan mampu berperan sebagai champion of change",
+        "Penundaan monitoring sampai program selesai"
+      ],
+      "answer": 2,
+      "hint": "Perubahan organisasi membutuhkan sosok yang memimpin dan menggerakkan perubahan tersebut.",
+      "explanation": "Tujuh faktor kunci Ulrich dimulai dari pemimpin yang bertanggung jawab sebagai champion of change, lalu penciptaan kebutuhan bersama, pembentukan visi, mobilisasi komitmen, modifikasi sistem dan struktur, monitoring progres, dan rencana aksi untuk mempertahankan perubahan. Menghapus SOP tanpa pengganti, mengurangi sosialisasi, dan menunda monitoring justru menghambat perubahan."
+    },
+    {
+      "id": "as-090",
+      "session": 8,
+      "question": "Dalam audit efektivitas SDM, efektivitas SDM dinilai dari aspek ...",
+      "options": [
+        "Motivasi, pengembangan diri, dan keseimbangan antara kehidupan kerja dan kehidupan pribadi",
+        "Goal approach, resource approach, dan internal process approach",
+        "Trailing indicators, current indicators, dan leading indicators",
+        "Exit, voice, loyalty, dan neglect"
+      ],
+      "answer": 0,
+      "hint": "Efektivitas SDM menyangkut kondisi individu pegawai, bukan pendekatan organisasi atau indikator K3.",
+      "explanation": "Efektivitas SDM dinilai dari motivasi, pengembangan diri, dan terwujudnya keseimbangan kehidupan kerja dan pribadi. Goal-resource-internal process adalah pendekatan efektivitas organisasi departemen SDM, trailing-current-leading adalah indikator K3, dan exit-voice-loyalty-neglect adalah respons ketidakpuasan kerja."
+    },
+    {
+      "id": "as-091",
+      "session": 8,
+      "question": "Pendekatan efektivitas organisasi departemen SDM yang menekankan output, yaitu mengidentifikasi sasaran lalu menilai sejauh mana sasaran itu tercapai, disebut ...",
+      "options": [
+        "Goal approach",
+        "Resource approach",
+        "Internal process approach",
+        "Pendekatan komparatif"
+      ],
+      "answer": 0,
+      "hint": "Cari pendekatan yang berfokus pada hasil akhir atau sasaran.",
+      "explanation": "Goal approach (pendekatan sasaran) menekankan output, yaitu sejauh mana sasaran departemen SDM tercapai. Resource approach menekankan keberhasilan memperoleh sumber daya, internal process approach menekankan kesehatan dan efisiensi organisasi, sedangkan pendekatan komparatif adalah pendekatan audit Werther dan Davis."
+    },
+    {
+      "id": "as-092",
+      "session": 8,
+      "question": "Auditor menilai kelancaran alur kerja, kesehatan, dan efisiensi organisasi departemen SDM tanpa berfokus pada hasil akhirnya. Pendekatan efektivitas organisasi yang digunakan adalah ...",
+      "options": [
+        "Goal approach",
+        "Resource approach",
+        "Internal process approach",
+        "Pendekatan statistik"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan bagian mana dari transformasi input-output yang sedang dinilai auditor.",
+      "explanation": "Internal process approach menekankan penilaian kesehatan dan efisiensi organisasi, yaitu bagaimana proses di dalam departemen berjalan. Goal approach berfokus pada output/sasaran, resource approach pada sumber daya, sedangkan pendekatan statistik adalah pendekatan audit Werther dan Davis."
+    },
+    {
+      "id": "as-093",
+      "session": 8,
+      "question": "Menurut Daft, salah satu indikator yang menunjukkan efektivitas suatu organisasi adalah ...",
+      "options": [
+        "Komunikasi yang hanya berlangsung satu arah dari atas ke bawah",
+        "Pengambilan keputusan tanpa memperhatikan sumber informasi",
+        "Penyelesaian konflik yang mengacu pada kepentingan perusahaan",
+        "Persaingan antartim yang tidak terkendali"
+      ],
+      "answer": 2,
+      "hint": "Organisasi efektif ditandai kerja sama, komunikasi yang sehat, dan konflik yang dikelola dengan baik.",
+      "explanation": "Indikator efektivitas organisasi menurut Daft antara lain budaya kuat dan iklim positif, semangat dan kerja sama tim, komunikasi efektif horizontal dan vertikal, keputusan yang terkait erat dengan sumber informasi, serta penyelesaian konflik yang mengacu pada kepentingan perusahaan. Komunikasi satu arah, keputusan tanpa informasi, dan persaingan tak terkendali justru tanda organisasi tidak efektif."
+    },
+    {
+      "id": "as-094",
+      "session": 8,
+      "question": "Menurut Robbins & Judge (2009), pegawai yang tidak puas tetapi aktif dan konstruktif menyuarakan saran perbaikan kepada manajemen menunjukkan respons ...",
+      "options": [
+        "Voice",
+        "Exit",
+        "Loyalty",
+        "Neglect"
+      ],
+      "answer": 0,
+      "hint": "Respons ini aktif dan konstruktif: pegawai tetap bertahan sambil berbicara.",
+      "explanation": "Voice adalah reaksi protes yang aktif dan konstruktif dengan menyuarakan saran perbaikan. Exit berarti keluar dan mencari pekerjaan lain, loyalty berarti pasif menunggu sambil tetap membela manajemen, dan neglect berarti pasif membiarkan kondisi memburuk."
+    },
+    {
+      "id": "as-095",
+      "session": 8,
+      "question": "Setelah sistem insentif baru diberlakukan tanpa sosialisasi, sebagian karyawan PT Cipta Digital tetap hadir tetapi bekerja seadanya sesuai standar minimum, sering terlambat, dan membiarkan masalah tim tanpa upaya perbaikan. Respons ketidakpuasan kerja ini termasuk ...",
+      "options": [
+        "Loyalty",
+        "Voice",
+        "Exit",
+        "Neglect"
+      ],
+      "answer": 3,
+      "hint": "Respons ini pasif dan merusak: karyawan tidak keluar, tidak protes, tetapi upaya kerjanya menurun.",
+      "explanation": "Neglect adalah respons pasif yang membiarkan kondisi memburuk, ditandai keterlambatan, ketidakhadiran, dan berkurangnya upaya kerja. Loyalty juga pasif tetapi tetap optimis dan membela manajemen, voice aktif menyampaikan saran, dan exit berarti keluar atau mencari pekerjaan lain."
+    },
+    {
+      "id": "as-096",
+      "session": 8,
+      "question": "Pemeriksaan apakah praktik kebijakan, sistem, dan prosedur MSDM yang diterapkan perusahaan sudah sesuai dengan peraturan perusahaan, code of conduct, dan standar yang berlaku disebut ...",
+      "options": [
+        "Audit ketaatan eksternal",
+        "Audit ketaatan internal",
+        "Audit inovasi",
+        "Audit kompatibilitas"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan sumber aturan yang dijadikan acuan: aturan milik perusahaan sendiri atau peraturan pemerintah?",
+      "explanation": "Audit ketaatan internal memeriksa kesesuaian praktik MSDM dengan peraturan, code of conduct, dan standar yang berlaku di perusahaan. Audit ketaatan eksternal mengacu pada peraturan perundang-undangan pemerintah, audit inovasi mencari terobosan baru, dan audit kompatibilitas menilai keselarasan strategi SDM dengan strategi perusahaan."
+    },
+    {
+      "id": "as-097",
+      "session": 8,
+      "question": "Dalam audit program K3, statistik kecelakaan dan penyakit akibat kerja serta biaya pengganti pegawai yang cacat saat bertugas termasuk ...",
+      "options": [
+        "Trailing indicators",
+        "Current indicators",
+        "Leading indicators",
+        "Frequency rate"
+      ],
+      "answer": 0,
+      "hint": "Indikator ini melihat ke belakang: mengukur kerugian yang sudah terjadi.",
+      "explanation": "Trailing indicators adalah metrics tradisional yang mengukur upaya K3 yang telah dilakukan dan ada tidaknya kerugian, misalnya statistik kecelakaan, penyakit, dan biaya pengganti pegawai cacat. Current indicators mengukur pelembagaan program K3 (analisis penyebab kecelakaan, temuan audit K3), leading indicators meramalkan efektivitas K3 melalui pelibatan pegawai, sedangkan frequency rate adalah ukuran absensi."
+    },
+    {
+      "id": "as-098",
+      "session": 8,
+      "question": "Tahap pra pelaporan dalam penyusunan laporan audit MSDM-BK terdiri atas ...",
+      "options": [
+        "Tahap perencanaan dan tahap pengumpulan bukti",
+        "Tahap sosialisasi dan tahap monitoring",
+        "Tahap mobilisasi komitmen dan tahap modifikasi sistem",
+        "Tahap diskusi dan tahap klarifikasi"
+      ],
+      "answer": 3,
+      "hint": "Sebelum laporan ditulis, temuan perlu dibicarakan dan dipastikan kebenarannya bersama pihak terkait.",
+      "explanation": "Tahap pra pelaporan terdiri atas tahap diskusi dan tahap klarifikasi sebelum laporan disusun. Perencanaan dan pengumpulan bukti adalah tahap awal audit, sosialisasi dan monitoring adalah biaya program implementasi, sedangkan mobilisasi komitmen dan modifikasi sistem adalah faktor kunci change management."
+    },
+    {
+      "id": "as-099",
+      "session": 8,
+      "question": "Laporan audit SDM yang baik memuat informasi yang lengkap, faktual, signifikan, dan relevan serta didukung data objektif. Ketentuan ini berkaitan dengan aspek penyusunan laporan berupa ...",
+      "options": [
+        "Bentuk atau format laporan",
+        "Sistematika laporan",
+        "Makna laporan audit",
+        "Gaya penulisan yang ringkas dan padat"
+      ],
+      "answer": 2,
+      "hint": "Aspek ini menyangkut isi dan bobot informasi dalam laporan, bukan tampilan atau urutannya.",
+      "explanation": "Makna laporan audit menuntut informasi yang lengkap, faktual, signifikan, dan relevan dengan data objektif. Bentuk/format menyangkut kesesuaian dengan rencana atau kesepakatan, sistematika menyangkut urutan penyajian, dan gaya ringkas-padat menyangkut cara penulisan yang menarik pembaca."
+    },
+    {
+      "id": "as-100",
+      "session": 8,
+      "question": "Dalam tindak lanjut rekomendasi audit, setelah auditee menyetujui ketidaksesuaian yang disampaikan auditor, langkah berikutnya adalah ...",
+      "options": [
+        "Auditor langsung menyatakan tindakan perbaikan telah selesai",
+        "Auditor mengunjungi dan mengaudit efektivitas tindakan perbaikan",
+        "Auditee memberikan bukti pendukung perbaikan kepada auditor",
+        "Auditee mengajukan proposal tindakan koreksi atau perbaikan"
+      ],
+      "answer": 3,
+      "hint": "Ingat urutannya: temuan disepakati, lalu ada rencana perbaikan yang harus disetujui sebelum dijalankan.",
+      "explanation": "Urutan program aksi: auditor mencatat ketidaksesuaian, auditee menyetujuinya, auditee mengajukan proposal tindakan koreksi, auditor menyetujui proposal, lalu auditee menerapkan perbaikan dan menyerahkan bukti, hingga auditor memverifikasi dan menyatakan selesai. Memberikan bukti, mengaudit efektivitas, dan menyatakan selesai terjadi jauh setelah proposal perbaikan disetujui."
+    }
+  ]
+}

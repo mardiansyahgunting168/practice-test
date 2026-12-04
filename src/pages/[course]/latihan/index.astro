@@ -1,0 +1,367 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { courses, type Course } from '../../../lib/courses';
+
+export function getStaticPaths() {
+  return courses.map((course) => ({ params: { course: course.slug }, props: { course } }));
+}
+
+const { course } = Astro.props as { course: Course };
+const data = {
+  slug: course.slug,
+  sessions: course.sessions.map((s) => ({ number: s.number, title: s.title })),
+  questions: course.questions,
+};
+// Escape "<" so question text can never close the JSON <script> tag.
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
+---
+
+<Layout
+  title={`Latihan ${course.title}`}
+  description={`Latihan soal ujian ${course.title}`}
+  back={{ label: 'Materi', path: `${course.slug}/` }}
+>
+  <script type="application/json" id="quiz-data" set:html={json} />
+
+  <!-- Setup -->
+  <section id="setup">
+    <span class="tag">{course.code}</span>
+    <h1 class="title">Latihan {course.title}</h1>
+    <p class="muted">Pilih materi dan jumlah soal, lalu mulai. Jawaban salah langsung diberi hint dan logikanya.</p>
+
+    <form id="setup-form" class="card form">
+      <label class="field">
+        <span>Materi</span>
+        <select name="scope" id="scope"></select>
+      </label>
+
+      <fieldset class="field">
+        <legend>Jumlah soal</legend>
+        <div class="chips">
+          {
+            ['10', '25', '50', 'all'].map((v) => (
+              <label class="chip">
+                <input type="radio" name="count" value={v} checked={v === 'all'} />
+                <span>{v === 'all' ? 'Semua' : v}</span>
+              </label>
+            ))
+          }
+        </div>
+      </fieldset>
+
+      <label class="check">
+        <input type="checkbox" name="shuffle" checked />
+        <span>Acak urutan soal</span>
+      </label>
+
+      <button class="btn primary block" type="submit">Mulai latihan</button>
+      <p id="last-score" class="muted small center" hidden></p>
+    </form>
+  </section>
+
+  <!-- Question -->
+  <section id="quiz" hidden>
+    <div class="progress" aria-hidden="true"><div id="progress-bar"></div></div>
+    <div class="meta muted small">
+      <span id="counter"></span>
+      <span id="tally"></span>
+    </div>
+    <span class="tag" id="q-session"></span>
+    <h2 id="q-text" class="q-text" tabindex="-1"></h2>
+    <div id="options" class="options" role="group" aria-label="Pilihan jawaban"></div>
+
+    <div id="feedback" class="feedback" aria-live="polite"></div>
+
+    <div class="nav">
+      <button id="next" class="btn primary block" type="button" hidden>Soal berikutnya →</button>
+      <button id="finish" class="link-btn muted small" type="button">Akhiri latihan</button>
+    </div>
+  </section>
+
+  <!-- Result -->
+  <section id="result" hidden>
+    <p class="muted small">Hasil latihan</p>
+    <p class="score"><span id="score-num"></span></p>
+    <p id="score-msg" class="score-msg"></p>
+
+    <div class="result-actions">
+      <button id="retry-wrong" class="btn primary block" type="button"></button>
+      <button id="restart" class="btn block" type="button">Latihan baru</button>
+    </div>
+
+    <h2 class="section-title">Per sesi</h2>
+    <ul id="by-session" class="by-session"></ul>
+
+    <div id="review-wrap">
+      <h2 class="section-title">Pembahasan soal yang salah</h2>
+      <div id="review"></div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  import { startQuiz } from '../../../lib/quiz';
+  startQuiz();
+</script>
+
+<style>
+  .title {
+    margin-top: 0.6rem;
+  }
+  .form {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 1.25rem;
+  }
+  .field {
+    display: grid;
+    gap: 0.4rem;
+    border: 0;
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+  }
+  .field legend {
+    padding: 0;
+    margin-bottom: 0.4rem;
+  }
+  select {
+    font: inherit;
+    font-weight: 400;
+    min-height: 48px;
+    padding: 0.5rem 0.75rem;
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--fg);
+    width: 100%;
+  }
+  .chips {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0.5rem;
+  }
+  .chip input,
+  .check input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .chip span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    border: 1.5px solid var(--line);
+    border-radius: 10px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .chip input:checked + span {
+    background: var(--fg);
+    color: var(--bg);
+    border-color: var(--fg);
+  }
+  .chip input:focus-visible + span,
+  .check input:focus-visible + span::before {
+    outline: 3px solid var(--fg);
+    outline-offset: 2px;
+  }
+  .check {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+  .check span::before {
+    content: '';
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.3rem;
+    height: 1.3rem;
+    margin-right: 0.6rem;
+    border: 1.5px solid var(--fg);
+    border-radius: 5px;
+    vertical-align: -0.25rem;
+    font-size: 0.85rem;
+  }
+  .check input:checked + span::before {
+    content: '✓';
+    background: var(--fg);
+    color: var(--bg);
+  }
+  .center {
+    text-align: center;
+    margin: 0;
+  }
+
+  /* Question */
+  .progress {
+    height: 6px;
+    background: var(--soft);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  #progress-bar {
+    height: 100%;
+    width: 0;
+    background: var(--fg);
+  }
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.6rem 0 1.25rem;
+  }
+  .q-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0.75rem 0 1.25rem;
+    outline: none;
+  }
+  .options {
+    display: grid;
+    gap: 0.6rem;
+  }
+  .nav {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+  }
+  .link-btn {
+    background: none;
+    border: 0;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+    padding: 0.75rem;
+  }
+
+  /* Result */
+  .score {
+    font-size: 3rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0;
+    line-height: 1.1;
+  }
+  .score-msg {
+    font-size: 1.05rem;
+    margin: 0.5rem 0 1.5rem;
+  }
+  .result-actions {
+    display: grid;
+    gap: 0.6rem;
+  }
+  .section-title {
+    margin-top: 2rem;
+  }
+  .by-session {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-top: 1px solid var(--line);
+  }
+</style>
+
+<style is:global>
+  /* Elements created by src/lib/quiz.ts */
+  .option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    width: 100%;
+    min-height: 52px;
+    padding: 0.75rem 0.9rem;
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--bg);
+    color: var(--fg);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .option:hover:not(:disabled) {
+    border-color: var(--fg);
+  }
+  .option:disabled {
+    cursor: default;
+  }
+  .option .letter {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.8rem;
+    height: 1.8rem;
+    border: 1.5px solid currentColor;
+    border-radius: 50%;
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+  .option .text {
+    padding-top: 0.1rem;
+  }
+  .option.correct {
+    background: var(--fg);
+    color: var(--bg);
+    border-color: var(--fg);
+  }
+  .option.wrong {
+    border: 2px dashed var(--fg);
+    background: var(--soft);
+  }
+  .option.dim {
+    opacity: 0.5;
+  }
+  .feedback:empty {
+    display: none;
+  }
+  .feedback {
+    margin-top: 1.25rem;
+  }
+  .verdict {
+    font-weight: 700;
+    font-size: 1.05rem;
+  }
+  .box {
+    border-left: 3px solid var(--fg);
+    background: var(--soft);
+    border-radius: 0 10px 10px 0;
+    padding: 0.8rem 1rem;
+    margin-bottom: 0.75rem;
+  }
+  .box strong {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.25rem;
+  }
+  .box p {
+    margin: 0;
+  }
+  .feedback details summary,
+  .review-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    padding: 0.4rem 0;
+  }
+  .by-session li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .by-session .bar-wrap {
+    flex: none;
+    font-variant-numeric: tabular-nums;
+  }
+  .review-item {
+    border-bottom: 1px solid var(--line);
+    padding: 0.6rem 0;
+  }
+  .review-item p {
+    margin: 0.4rem 0;
+  }
+</style>

@@ -1,0 +1,1742 @@
+{
+  "slug": "pemasaran-strategik",
+  "title": "Pemasaran Strategik",
+  "code": "EKMA4475",
+  "description": "Mata kuliah ini membahas strategi pemasaran secara menyeluruh: tingkatan strategi dan analisis situasi, segmentasi-targeting-positioning, strategi produk, harga, distribusi, dan promosi, hingga strategi untuk berbagai situasi pasar serta implementasi dan pengendalian strategi pemasaran.",
+  "sessions": [
+    {
+      "number": 1,
+      "title": "Ruang Lingkup Pemasaran Strategik dan Analisis Situasi",
+      "summary": [
+        "Strategi organisasi disusun dalam tiga tingkat yang saling terkait. Strategi korporasi menjawab \"bisnis apa yang kita masuki\" dan bagaimana sumber daya dialokasikan di antara unit-unit bisnis (misalnya keputusan diversifikasi, akuisisi, atau portofolio bisnis). Strategi unit bisnis (SBU) menjawab \"bagaimana kita bersaing\" di suatu industri, misalnya melalui keunggulan biaya, diferensiasi, atau fokus. Strategi pemasaran (tingkat fungsional) menjawab \"pasar mana yang dilayani dan dengan bauran pemasaran apa\". Strategi pemasaran harus menjabarkan strategi bisnis, dan strategi bisnis menjabarkan strategi korporasi.",
+        "Menurut Cravens dan Piercy, pemasaran strategik adalah proses pengembangan strategi yang digerakkan oleh pasar (market-driven strategy), yang memperhitungkan lingkungan bisnis yang selalu berubah, untuk menyampaikan nilai pelanggan yang superior dibanding pesaing. Nilai pelanggan adalah manfaat yang diperoleh konsumen dibandingkan pengorbanannya. Proses pemasaran strategik terdiri atas empat tahap: (1) analisis situasi strategis, (2) merancang strategi pemasaran (segmentasi, targeting, positioning), (3) mengembangkan program pemasaran (produk, harga, distribusi, promosi), dan (4) mengimplementasikan serta mengelola strategi pemasaran.",
+        "Orientasi pemasaran berkembang dari konsep produksi, konsep produk, konsep penjualan, hingga konsep pemasaran dan pemasaran holistik. Perusahaan yang berorientasi pasar memiliki tiga komponen: orientasi pelanggan, orientasi pesaing, dan koordinasi antarfungsi. Pemasaran strategik adalah cara berpikir berorientasi pasar di seluruh organisasi, sedangkan strategi pemasaran adalah rencana konkret tentang pasar sasaran dan bauran pemasarannya.",
+        "Analisis situasi internal meliputi review sasaran, strategi, dan kinerja saat ini; review sumber daya saat ini dan yang akan datang; review budaya organisasi; review struktur organisasi; serta inventarisasi kekuatan dan kelemahan perusahaan. Analisis situasi eksternal meliputi analisis pelanggan, analisis persaingan, dan analisis potensi pasar. Intensitas persaingan dipengaruhi antara lain oleh hambatan masuk, hambatan keluar, struktur industri, homogenitas pasar, sifat produk, inovasi teknologi, skala ekonomi, dan iklim ekonomi.",
+        "Langkah analisis persaingan: mendefinisikan arena persaingan, mengidentifikasi pesaing, mengevaluasi pesaing kunci, mengantisipasi aksi pesaing, dan mengidentifikasi pesaing potensial. Ukuran pasar dapat dinyatakan dalam penjualan per tahun, jumlah pembeli, rata-rata pembelian, atau frekuensi pembelian; potensi pasar dapat diukur dengan judgment (intuisi), survei, analisis deret waktu (time series), dan statistical demand analysis. Riset pemasaran mendukung semua analisis ini melalui enam langkah: definisikan masalah, kembangkan pendekatan, rumuskan desain riset, kumpulkan data, analisis data, serta tulis dan presentasikan laporan."
+      ],
+      "keyPoints": [
+        "Tiga tingkat strategi: korporasi (bisnis apa yang dimasuki), unit bisnis (bagaimana bersaing), pemasaran/fungsional (pasar sasaran dan bauran pemasaran).",
+        "Pemasaran strategik (Cravens & Piercy): proses pengembangan strategi yang digerakkan pasar untuk menyampaikan nilai pelanggan yang superior di lingkungan yang selalu berubah.",
+        "Proses pemasaran strategik: analisis situasi strategis -> merancang strategi pemasaran -> mengembangkan program pemasaran -> implementasi dan pengelolaan strategi.",
+        "Orientasi pasar terdiri atas orientasi pelanggan, orientasi pesaing, dan koordinasi antarfungsi.",
+        "Konsep pemasaran berangkat dari kebutuhan pasar sasaran; konsep penjualan berangkat dari produk yang sudah ada dan penjualan agresif.",
+        "Analisis internal: sasaran/strategi/kinerja, sumber daya, budaya organisasi, struktur organisasi, kekuatan dan kelemahan.",
+        "Analisis eksternal: analisis pelanggan, analisis persaingan, analisis potensi pasar.",
+        "Langkah analisis persaingan diawali dengan mendefinisikan arena persaingan dan diakhiri dengan mengidentifikasi pesaing potensial.",
+        "Metode mengukur potensi pasar: judgment, survei, time series analysis, statistical demand analysis.",
+        "Proses riset pemasaran: masalah -> pendekatan -> desain riset -> pengumpulan data -> analisis data -> laporan."
+      ],
+      "formulas": [
+        {
+          "name": "Potensi pasar (nilai)",
+          "formula": "Potensi pasar = jumlah pembeli potensial x rata-rata kuantitas pembelian per pembeli x harga rata-rata"
+        },
+        {
+          "name": "Pangsa pasar",
+          "formula": "Pangsa pasar = penjualan perusahaan / total penjualan industri x 100%"
+        }
+      ],
+      "links": [
+        {
+          "label": "Video pembelajaran 1",
+          "url": "https://youtu.be/3zNqOrJFn8M"
+        },
+        {
+          "label": "Video pembelajaran 2",
+          "url": "https://youtu.be/HeIipDK2CVc"
+        },
+        {
+          "label": "Video pembelajaran 3",
+          "url": "https://youtu.be/CZMxttGaItM"
+        },
+        {
+          "label": "Video pembelajaran 4",
+          "url": "https://www.youtube.com/watch?v=Jep-R1wV-FY"
+        },
+        {
+          "label": "Video pembelajaran 5",
+          "url": "https://youtu.be/elnfJHijhQ4"
+        },
+        {
+          "label": "Video pembelajaran 6",
+          "url": "https://youtu.be/fzEGl5rMTvk"
+        },
+        {
+          "label": "Video pembelajaran 7",
+          "url": "https://youtu.be/eQwytDppzy0"
+        },
+        {
+          "label": "Video pembelajaran 8",
+          "url": "https://youtu.be/jzGiBkOFmq8"
+        },
+        {
+          "label": "Video pembelajaran 9",
+          "url": "https://youtu.be/CUtsYPGydKk"
+        },
+        {
+          "label": "Video pembelajaran 10",
+          "url": "https://youtu.be/5FJfEgE9RNg"
+        },
+        {
+          "label": "Video pembelajaran 11",
+          "url": "https://www.youtube.com/watch?v=sjpLuAT-J5g"
+        },
+        {
+          "label": "Video pembelajaran 12",
+          "url": "https://youtu.be/0aJHf-N2vj0"
+        },
+        {
+          "label": "Video pembelajaran 13",
+          "url": "https://youtu.be/dJZGIx2BoeQ"
+        },
+        {
+          "label": "Video pembelajaran 14",
+          "url": "https://youtu.be/dSWEsl8lArg"
+        },
+        {
+          "label": "Video pembelajaran 15",
+          "url": "https://youtu.be/a3Wq6BxSCv0"
+        },
+        {
+          "label": "Video pembelajaran 16",
+          "url": "https://youtu.be/yZaAQJ8T2vQ"
+        },
+        {
+          "label": "Video pembelajaran 17",
+          "url": "https://youtu.be/JgtnrKzMGik"
+        },
+        {
+          "label": "Video pembelajaran 18",
+          "url": "https://youtu.be/jg9xoO45hxE"
+        },
+        {
+          "label": "Video pembelajaran 19",
+          "url": "https://youtu.be/bZR0ZrZzJGQ"
+        },
+        {
+          "label": "Video pembelajaran 20",
+          "url": "https://youtu.be/_YmobhtF78A"
+        },
+        {
+          "label": "Video pembelajaran 21",
+          "url": "https://youtu.be/eZotYoGjkK4"
+        },
+        {
+          "label": "Video pembelajaran 22",
+          "url": "https://youtu.be/RNdNuYG0aL8"
+        },
+        {
+          "label": "Video pembelajaran 23",
+          "url": "https://youtu.be/auRTKgS1bTM"
+        },
+        {
+          "label": "Video pembelajaran 24",
+          "url": "https://www.youtube.com/watch?v=5Q3xdBLC5Ys&t=211s"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Segmentasi, Targeting, Positioning, Relationship, dan Kepuasan Pelanggan",
+      "summary": [
+        "Berdasarkan ada-tidaknya pasar sasaran, perusahaan dapat menjalankan pemasaran massal (satu bauran pemasaran untuk seluruh pasar) atau pemasaran bersasaran (target marketing). Pemasaran bersasaran bermanfaat karena perusahaan dapat mengenali peluang dengan lebih baik, merancang produk dan bauran pemasaran yang lebih sesuai, serta memakai sumber daya lebih efisien. Tahapannya (Kotler dan Keller): segmentasi pasar (identifikasi variabel segmentasi dan profil segmen), pemilihan pasar sasaran (kriteria daya tarik segmen dan pemilihan segmen), dan penetapan posisi (brand positioning serta bauran pemasaran untuk tiap pasar sasaran).",
+        "Variabel segmentasi pasar konsumen meliputi geografis, demografis, psikografis (gaya hidup, kepribadian, nilai), dan perilaku (manfaat yang dicari, status pemakai, tingkat pemakaian, loyalitas). Segmen yang baik harus dapat diukur, cukup besar (substantial), dapat dijangkau, dapat dibedakan, dan dapat dilayani dengan program yang efektif. Pasar tidak perlu disegmentasi jika ukurannya terlalu kecil, sangat homogen, sangat heterogen, didominasi pemakai berat yang menjadi satu-satunya segmen relevan, atau sudah dikuasai satu merek dominan.",
+        "Pola pemilihan pasar sasaran meliputi konsentrasi segmen tunggal, spesialisasi selektif, spesialisasi produk, spesialisasi pasar, dan cakupan pasar penuh. Positioning adalah upaya menempatkan merek di benak konsumen. Strategi positioning dapat didasarkan pada atribut, manfaat, penggunaan/aplikasi, pemakai, pesaing, kategori produk, serta kualitas atau harga. Jebakan positioning yang harus dihindari: underpositioning (citra merek samar), overpositioning (citra terlalu sempit), confused positioning (citra membingungkan karena terlalu banyak klaim atau sering berganti posisi), dan doubtful positioning (klaim sulit dipercaya).",
+        "Diferensiasi adalah merancang perbedaan yang berarti agar tawaran perusahaan berbeda dari pesaing, misalnya melalui produk, layanan, personel, saluran, atau citra. Relationship marketing terbagi menjadi dyadic relationship (hanya relasi perusahaan dengan pelanggan, termasuk database marketing dan interaction marketing) dan networking marketing (relasi diperluas ke pemasok, distributor, pengecer, dan pemangku kepentingan lain). Customer relationship management (CRM) adalah proses sistematis mengelola inisiasi, pemeliharaan, dan pemutusan hubungan pelanggan untuk memaksimalkan nilai portofolio relasional.",
+        "Kepuasan pelanggan adalah hasil perbandingan antara kinerja yang dirasakan dan harapan. Jika kinerja di bawah harapan, pelanggan kecewa; jika sesuai harapan, pelanggan puas; jika melampaui harapan, pelanggan sangat puas (delighted). Pelanggan yang puas cenderung loyal, membeli ulang, dan merekomendasikan produk."
+      ],
+      "keyPoints": [
+        "Tahapan pemasaran bersasaran: segmentasi -> pemilihan pasar sasaran (targeting) -> penetapan posisi (positioning).",
+        "Variabel segmentasi konsumen: geografis, demografis, psikografis, perilaku (termasuk manfaat yang dicari).",
+        "Kriteria segmen efektif: dapat diukur, substantial (cukup besar dan menguntungkan), dapat dijangkau, dapat dibedakan, dapat dilaksanakan.",
+        "Pasar tidak perlu disegmentasi bila terlalu kecil, sangat homogen, sangat heterogen, didominasi pemakai berat, atau dikuasai merek dominan.",
+        "Pola targeting: konsentrasi segmen tunggal, spesialisasi selektif, spesialisasi produk, spesialisasi pasar, cakupan pasar penuh.",
+        "Tujuh dasar positioning: atribut, manfaat, penggunaan/aplikasi, pemakai, pesaing, kategori produk, kualitas/harga.",
+        "Jebakan positioning: underpositioning, overpositioning, confused positioning, doubtful positioning.",
+        "Dyadic relationship = relasi perusahaan-pelanggan saja; networking marketing = relasi dengan banyak pemangku kepentingan.",
+        "Proses CRM: inisiasi (akuisisi), pemeliharaan (retensi, up-selling/cross-selling, referral), pemutusan (exit management).",
+        "Kepuasan = kinerja yang dirasakan dibandingkan harapan."
+      ],
+      "links": []
+    },
+    {
+      "number": 3,
+      "title": "Strategi Produk dan Strategi Pemasaran Layanan",
+      "summary": [
+        "Produk adalah segala sesuatu yang ditawarkan untuk memenuhi kebutuhan dan memberi nilai bagi pelanggan. Merek adalah nama, istilah, tanda, simbol, rancangan, atau kombinasinya yang dimaksudkan untuk mengidentifikasi barang atau jasa penjual dan membedakannya dari pesaing. Merek memiliki enam level pengertian: atribut, manfaat, nilai, budaya, kepribadian, dan pemakai. Keputusan merek meliputi pemberian merek, sponsor merek (merek produsen, merek pribadi, lisensi), nama merek (individual, keluarga, nama perusahaan), strategi merek (perluasan lini, perluasan merek, multi-merek, merek baru, merek bersama), dan penentuan ulang posisi merek.",
+        "Perusahaan mengelola produk individu, lini produk, dan bauran produk. Bauran produk memiliki dimensi lebar (jumlah lini produk), panjang (jumlah seluruh item), kedalaman (jumlah varian tiap item), dan konsistensi (kedekatan hubungan antarlini). Keputusan lini produk antara lain perluasan ke bawah, ke atas, atau dua arah, pengisian lini, modernisasi, dan pemangkasan lini.",
+        "Strategi pemasaran berbeda menurut kategori produk konsumen. Produk convenience (sering dibeli, keterlibatan rendah) membutuhkan harga rendah, distribusi intensif, dan promosi massal. Produk shopping (dibandingkan dalam harga, kualitas, gaya) memakai distribusi selektif serta iklan dan penjualan personal. Produk specialty (loyalitas merek tinggi, sensitivitas harga rendah) memakai distribusi eksklusif dan promosi terarah. Produk unsought (kesadaran dan minat rendah) membutuhkan iklan dan penjualan agresif. Dalam daur hidup produk (perkenalan, pertumbuhan, kedewasaan, penurunan), strategi juga berbeda di setiap tahap dan bergantung pada posisi perusahaan sebagai pemimpin, penantang, pengikut, atau spesialis.",
+        "Layanan (jasa) memiliki karakteristik tidak berwujud (intangibility), tidak terpisahkan antara produksi dan konsumsi (inseparability), bervariasi (variability), dan tidak tahan lama atau tidak dapat disimpan (perishability). Strategi diferensiasi layanan dapat dilakukan melalui penawaran, penyampaian, dan citra. Kualitas layanan diukur dengan lima dimensi SERVQUAL: bukti fisik (tangibles), keandalan (reliability), daya tanggap (responsiveness), jaminan (assurance), dan empati (empathy).",
+        "Pandangan layanan sebagai logika pemasaran (service-dominant logic) menyatakan bahwa semua pertukaran pada dasarnya adalah pertukaran layanan. Barang hanyalah sarana penyampai layanan, dan nilai diciptakan bersama (co-creation) oleh perusahaan dan pelanggan saat produk digunakan."
+      ],
+      "keyPoints": [
+        "Merek: nama, istilah, tanda, simbol, rancangan, atau kombinasinya untuk mengidentifikasi dan membedakan produk dari pesaing.",
+        "Enam level pengertian merek: atribut, manfaat, nilai, budaya, kepribadian, pemakai.",
+        "Perluasan lini = varian baru dalam kategori yang sama dengan merek yang sama; perluasan merek = merek yang sama untuk kategori baru.",
+        "Dimensi bauran produk: lebar (jumlah lini), panjang (jumlah item), kedalaman (jumlah varian), konsistensi.",
+        "Convenience: harga rendah, distribusi intensif, promosi massal; specialty: distribusi eksklusif, sensitivitas harga rendah.",
+        "Tahap daur hidup produk: perkenalan, pertumbuhan, kedewasaan, penurunan.",
+        "Karakteristik jasa: intangibility, inseparability, variability, perishability.",
+        "Dimensi SERVQUAL: tangibles, reliability, responsiveness, assurance, empathy.",
+        "Service-dominant logic: nilai diciptakan bersama pelanggan; barang adalah sarana penyampai layanan."
+      ],
+      "links": []
+    },
+    {
+      "number": 4,
+      "title": "Strategi Harga",
+      "summary": [
+        "Harga memiliki dampak ekonomis dan psikologis. Secara ekonomis, makin tinggi harga makin besar pengorbanan finansial dan makin sedikit produk yang mampu dibeli. Secara psikologis, harga memengaruhi persepsi kualitas (harga tinggi sering dianggap berkualitas tinggi) dan manfaat emosional (harga tinggi membuat pembeli bangga karena tidak semua orang mampu membeli). Harga tidak selalu menjadi kunci persaingan; contohnya susu kental manis Bendera tetap menguasai pasar walau harganya paling mahal karena konsumen mengutamakan faktor bukan harga.",
+        "Sistematika penetapan harga terdiri atas enam langkah: (1) analisis situasi pasar, termasuk bentuk pasar (persaingan murni, persaingan monopolistik, oligopoli, monopoli); (2) identifikasi faktor-faktor pembatas; (3) tetapkan sasaran penetapan harga; (4) analisis potensi keuntungan, yaitu membandingkan pendapatan dan biaya total pada berbagai skenario harga; (5) tentukan harga awal; dan (6) kelola harga. Contoh hamburger Bik Mek menunjukkan bahwa harga yang menghasilkan keuntungan terbesar bukan harga tertinggi maupun terendah, melainkan harga yang memberi selisih pendapatan dan biaya total paling besar.",
+        "Untuk produk baru, perusahaan dapat memakai harga skimming (harga awal tinggi untuk meraih margin dari pembeli yang bersedia membayar mahal, lalu diturunkan bertahap) atau harga penetrasi (harga awal rendah untuk merebut pangsa pasar besar dengan cepat, cocok bila pasar sensitif harga dan biaya per unit turun seiring volume). Adaptasi harga meliputi harga geografis, diskon dan potongan, harga promosi, serta diskriminasi harga, yaitu menjual produk yang sama dengan harga berbeda menurut segmen pelanggan, bentuk produk, lokasi, atau waktu.",
+        "Penetapan harga bauran produk meliputi harga lini produk, harga fitur opsional, harga produk terikat (captive product, misalnya printer murah dengan tinta mahal), harga dua bagian (two-part), harga produk sampingan, dan harga paket (bundling). Pemotongan harga biasanya diprakarsai karena kapasitas berlebih, pangsa pasar menurun, atau keinginan mendominasi pasar lewat biaya rendah. Kenaikan harga biasanya dipicu oleh inflasi biaya atau permintaan berlebih. Pertimbangan khusus lain meliputi reaksi pesaing, persepsi konsumen, harga psikologis, dan regulasi."
+      ],
+      "keyPoints": [
+        "Dampak harga: ekonomis (daya beli) dan psikologis (persepsi kualitas, manfaat emosional).",
+        "Enam langkah penetapan harga: analisis situasi pasar -> faktor pembatas -> sasaran -> analisis potensi keuntungan -> harga awal -> kelola harga.",
+        "Bentuk pasar: persaingan murni, persaingan monopolistik, oligopoli (sedikit penjual yang saling peka), monopoli.",
+        "Skimming: harga awal tinggi lalu turun bertahap; penetrasi: harga awal rendah untuk merebut pangsa pasar.",
+        "Diskriminasi harga: harga berbeda untuk produk yang sama menurut segmen pelanggan, bentuk produk, lokasi, atau waktu.",
+        "Captive product pricing: produk utama murah, produk pelengkap wajib (misalnya tinta, isi ulang) mahal.",
+        "Bundling: beberapa produk dijual dalam satu paket dengan harga lebih murah daripada dibeli terpisah.",
+        "Pemicu pemotongan harga: kapasitas berlebih, pangsa pasar turun, ingin dominasi melalui biaya rendah.",
+        "Pemicu kenaikan harga: inflasi biaya dan permintaan berlebih."
+      ],
+      "formulas": [
+        {
+          "name": "Pendapatan (penjualan)",
+          "formula": "Pendapatan = harga x jumlah unit terjual"
+        },
+        {
+          "name": "Biaya total",
+          "formula": "Biaya total = biaya tetap + (biaya variabel per unit x jumlah unit)"
+        },
+        {
+          "name": "Biaya total rata-rata",
+          "formula": "Biaya total rata-rata = biaya total / jumlah unit"
+        },
+        {
+          "name": "Keuntungan",
+          "formula": "Keuntungan = pendapatan - biaya total"
+        },
+        {
+          "name": "Titik impas (unit)",
+          "formula": "BEP (unit) = biaya tetap / (harga per unit - biaya variabel per unit)"
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 5,
+      "title": "Strategi Distribusi",
+      "summary": [
+        "Distribusi adalah kegiatan pemasaran yang memperlancar dan mempermudah penyampaian barang dari produsen ke pembeli sesuai kebutuhan. Distribusi memiliki dua aspek strategis: menetapkan tempat produk ditawarkan (memperhatikan kemudahan, ketampakan, kenyamanan, dan kesesuaian kultural) dan mengerahkan produk agar tersedia sesuai kebutuhan, tepat dan konsisten dalam penyerahan, serta berkualitas dalam pelaksanaan tugas distribusi. Distribusi merupakan bagian dari rantai nilai, yaitu rangkaian aktivitas primer (logistik masuk, operasi, logistik keluar, pemasaran dan penjualan, layanan) dan aktivitas pendukung yang menciptakan nilai bagi pelanggan.",
+        "Dalam strategi dorong (push), produsen mempromosikan produk kepada perantara (melalui penjualan personal dan promosi dagang) agar perantara mendorong produk ke konsumen. Dalam strategi tarik (pull), produsen mempromosikan produk langsung kepada konsumen akhir (misalnya iklan massal) agar konsumen memintanya kepada perantara. Distribusi langsung (tanpa perantara) cocok bila pelanggan sedikit dan terkonsentrasi, nilai pembelian besar dan jarang, produk rumit dan butuh layanan pendukung, serta margin cukup tinggi. Distribusi tidak langsung memakai perantara: pedagang perantara (pedagang besar/pengecer yang membeli lalu menjual kembali), agen (broker, komisioner yang mencari pembeli atas nama produsen), dan lembaga pelayanan (biro iklan, pergudangan).",
+        "Perantara bermanfaat karena banyak produsen kekurangan sumber daya finansial, ada kesenjangan keragaman dan kuantitas antara produsen dan konsumen, serta perantara lebih efisien. Contohnya, 3 produsen yang melayani 5 pelanggan secara langsung membutuhkan 3 x 5 = 15 kontak, sedangkan melalui satu perantara cukup 3 + 5 = 8 kontak. Saluran pasar konsumen bertingkat dari tingkat nol (produsen ke konsumen) hingga tingkat tiga (produsen, agen, pedagang besar, pengecer, konsumen). Perusahaan juga dapat memakai saluran ganda untuk menjangkau segmen berbeda.",
+        "Merancang saluran pemasaran meliputi analisis kebutuhan layanan pelanggan, penetapan sasaran saluran, identifikasi alternatif (jenis dan jumlah perantara), serta evaluasi alternatif. Intensitas distribusi terdiri atas distribusi eksklusif (sedikit perantara bereputasi; untuk citra, prestise, dan kontrol; kerugiannya potensi penjualan terbatas), distribusi selektif (jumlah perantara sedang; contoh furnitur dan elektronik), dan distribusi intensif (sebanyak mungkin outlet; contoh pasta gigi dan sabun; kerugiannya kontrol saluran terbatas). Dinamika saluran mencakup sistem pemasaran vertikal, horizontal, multisaluran, serta konflik saluran yang perlu dikelola, misalnya dengan mengaitkan marjin pada fungsi yang dijalankan perantara."
+      ],
+      "keyPoints": [
+        "Distribusi: kegiatan memperlancar penyampaian barang dari produsen ke pembeli sesuai kebutuhan.",
+        "Push: promosi ke perantara agar mereka mendorong produk; pull: promosi ke konsumen akhir agar mereka meminta produk.",
+        "Distribusi langsung cocok bila pelanggan sedikit dan terkonsentrasi, nilai pembelian besar, produk rumit, butuh layanan pendukung.",
+        "Jenis perantara: pedagang perantara (membeli dan menjual kembali), agen (mencari pembeli atas nama produsen), lembaga pelayanan.",
+        "Efisiensi kontak: tanpa perantara = produsen x pelanggan; dengan satu perantara = produsen + pelanggan.",
+        "Tingkat saluran konsumen: nol (langsung), satu (pengecer), dua (pedagang besar + pengecer), tiga (agen + pedagang besar + pengecer).",
+        "Distribusi eksklusif: citra dan kontrol tinggi, potensi penjualan terbatas.",
+        "Distribusi selektif: cakupan sedang, contoh furnitur dan elektronik.",
+        "Distribusi intensif: cakupan seluas-luasnya, kontrol saluran terbatas.",
+        "Konflik pembagian keuntungan diatasi dengan mengaitkan marjin pada fungsi yang dijalankan perantara."
+      ],
+      "formulas": [
+        {
+          "name": "Jumlah kontak tanpa perantara",
+          "formula": "Kontak = jumlah produsen x jumlah pelanggan"
+        },
+        {
+          "name": "Jumlah kontak dengan satu perantara",
+          "formula": "Kontak = jumlah produsen + jumlah pelanggan"
+        }
+      ],
+      "links": []
+    },
+    {
+      "number": 6,
+      "title": "Strategi Promosi dan Komunikasi Pemasaran Terpadu",
+      "summary": [
+        "Promosi adalah segala bentuk komunikasi untuk menginformasikan (to inform), membujuk (to persuade), dan mengingatkan (to remind) pasar sasaran tentang produk organisasi, individu, atau rumah tangga (Evans dan Berman), dengan tujuan menstimulasi permintaan. Komunikasi pemasaran terpadu (IMC) memadukan seluruh alat promosi agar menyampaikan pesan yang jelas, konsisten, dan saling memperkuat.",
+        "Mendesain promosi yang efektif meliputi: mengidentifikasi audiens sasaran (calon pembeli, pemakai saat ini, penentu keputusan, pihak yang memengaruhi), menentukan respons yang diinginkan (tahap kesiapan pembeli: kesadaran, pengetahuan, rasa suka, preferensi, keyakinan, pembelian), merancang pesan dengan model AIDA (Attention, Interest, Desire, Action) dengan memperhatikan isi, struktur, format, dan sumber pesan, memilih media (saluran komunikasi personal atau nonpersonal), menetapkan anggaran (misalnya metode kemampuan, persentase penjualan, paritas kompetitif, tujuan dan tugas), serta mengukur hasil.",
+        "Bauran promosi terdiri atas periklanan (penyajian nonpersonal yang dibayar sponsor tertentu), promosi penjualan (insentif jangka pendek untuk mendorong mencoba atau membeli), hubungan masyarakat dan publisitas (program untuk mempromosikan atau melindungi citra), penjualan personal (interaksi langsung untuk presentasi, menjawab pertanyaan, dan menerima pesanan), dan pemasaran langsung (surat, telepon, e-mail, dan alat nonpersonal lain untuk mendapat tanggapan langsung). Event dan sponsorship serta word of mouth juga menjadi alat komunikasi. Pemilihan bauran dipengaruhi jenis pasar (konsumen atau bisnis), strategi dorong atau tarik, tahap kesiapan pembeli, dan tahap daur hidup produk.",
+        "Keputusan periklanan dirumuskan dalam 5M: mission (tujuan), money (anggaran), message (pesan), media, dan measurement (pengukuran). Promosi penjualan dapat ditujukan kepada pembeli (kupon, rabat, sampel, kontes), perantara dan wiraniaganya (advertising allowances, barang gratis, pelatihan wiraniaga perantara), atau wiraniaga produsen (kontes penjualan, manual pelatihan). Tantangan komunikasi pemasaran saat ini antara lain fragmentasi media, kepadatan pesan iklan, serta pergeseran ke media digital dan media sosial."
+      ],
+      "keyPoints": [
+        "Tujuan promosi: menginformasikan, membujuk, mengingatkan.",
+        "IMC: memadukan seluruh alat promosi agar pesan konsisten dan saling memperkuat.",
+        "Model AIDA: Attention, Interest, Desire, Action.",
+        "Saluran personal: komunikasi langsung dua orang atau lebih; saluran nonpersonal: media, suasana, peristiwa.",
+        "Iklan = nonpersonal dan dibayar sponsor; promosi penjualan = insentif jangka pendek; PR = membangun atau melindungi citra.",
+        "Penjualan personal efektif untuk produk industri yang kompleks dengan pembeli sedikit.",
+        "Strategi push menekankan penjualan personal dan promosi dagang; strategi pull menekankan iklan dan promosi ke konsumen.",
+        "Keputusan iklan 5M: mission, money, message, media, measurement.",
+        "Metode anggaran tujuan dan tugas: tetapkan tujuan, tentukan tugas, hitung biayanya.",
+        "Word of mouth: pelanggan membicarakan dan merekomendasikan produk secara sukarela."
+      ],
+      "links": []
+    },
+    {
+      "number": 7,
+      "title": "Strategi Pemasaran untuk Berbagai Situasi Pasar",
+      "summary": [
+        "Pada pasar baru, perusahaan pelopor (pioneer) dapat memperoleh keunggulan penggerak pertama: membangun citra dan loyalitas merek lebih dulu, menetapkan standar industri, menguasai saluran distribusi, dan menikmati skala ekonomi serta pengalaman. Namun pelopor juga menanggung biaya edukasi pasar dan ketidakpastian. Strategi pelopor antara lain penetrasi pasar massal (untuk perusahaan bersumber daya besar), penetrasi ceruk (melayani satu segmen kecil terlebih dulu bila sumber daya terbatas), serta skimming dan penarikan dini.",
+        "Pada pasar yang sedang bertumbuh, pemimpin pasar mempertahankan posisinya dengan strategi pertahanan posisi (benteng), pertahanan sayap atau merek pengapit (flanker), konfrontasi, perluasan pasar, atau penarikan strategis. Penantang dapat memakai serangan frontal (menyamai produk, harga, promosi, dan distribusi pemimpin), serangan sayap (menyerang segmen atau wilayah yang lemah), pengepungan (menyerang dari banyak sisi), serangan memotong atau bypass (menghindari persaingan langsung dengan memasuki pasar atau teknologi baru), dan gerilya (serangan kecil dan berselang).",
+        "Pada pasar dewasa, pertumbuhan melambat sehingga perusahaan berfokus mempertahankan pangsa pasar dan efisiensi, misalnya meningkatkan penetrasi, memperluas penggunaan (extended use) agar pelanggan memakai produk lebih sering, atau memperluas pasar. Pada pasar menurun, pilihan strateginya adalah panen (harvesting: menekan investasi untuk memaksimalkan arus kas), pemeliharaan, bertahan sebagai pemain terakhir yang menguntungkan (profitable survivor), fokus pada ceruk yang masih bertahan, atau divestasi.",
+        "Pada era ekonomi baru, eceran internet menawarkan jangkauan tanpa batas geografis dan waktu serta kemudahan membandingkan informasi, sedangkan eceran tradisional unggul dalam pengalaman fisik dan interaksi tatap muka. Perusahaan perlu merancang proses pengalaman konsumen di setiap titik kontak, sebelum, saat, dan sesudah pembelian. Untuk pasar global, perusahaan memilih antara standardisasi (produk dan kampanye seragam di semua negara) dan adaptasi lokal, serta memilih mode masuk seperti ekspor, lisensi, waralaba, usaha patungan (joint venture), atau investasi langsung."
+      ],
+      "keyPoints": [
+        "Keunggulan pelopor: citra dan loyalitas merek, penetapan standar, penguasaan saluran, skala ekonomi.",
+        "Strategi pelopor: penetrasi pasar massal, penetrasi ceruk, skimming dan penarikan dini.",
+        "Strategi pemimpin di pasar bertumbuh: pertahanan posisi, flanker, konfrontasi, perluasan pasar, penarikan strategis.",
+        "Strategi penantang: serangan frontal, sayap, pengepungan, bypass, gerilya.",
+        "Pasar dewasa: pertahankan pangsa pasar; tingkatkan penetrasi dan perluas penggunaan.",
+        "Pasar menurun: panen (harvesting), pemeliharaan, profitable survivor, ceruk, divestasi.",
+        "Eceran internet unggul dalam jangkauan dan kemudahan perbandingan informasi; eceran tradisional unggul dalam pengalaman fisik.",
+        "Proses pengalaman konsumen mencakup titik kontak sebelum, saat, dan sesudah pembelian.",
+        "Pasar global: standardisasi vs adaptasi; mode masuk: ekspor, lisensi, waralaba, joint venture, investasi langsung."
+      ],
+      "links": []
+    },
+    {
+      "number": 8,
+      "title": "Organisasi yang Digerakkan Pasar serta Implementasi dan Pengendalian Strategi Pemasaran",
+      "summary": [
+        "Organisasi yang digerakkan oleh pasar (market-driven organization) menempatkan pemahaman pasar sebagai dasar semua keputusan. Seluruh fungsi, bukan hanya departemen pemasaran, berbagi informasi pasar dan berkoordinasi untuk menciptakan nilai pelanggan yang superior. Kapabilitas khasnya antara lain market sensing (kemampuan memahami pasar: pelanggan, pesaing, dan perubahan lingkungan lebih baik dari pesaing), customer linking (kemampuan membangun dan memelihara hubungan erat dengan pelanggan), channel bonding (hubungan kuat dengan anggota saluran), dan technology monitoring.",
+        "Struktur organisasi pemasaran dapat berbentuk fungsional (dipimpin spesialis fungsi seperti iklan, riset, penjualan), berbasis produk atau merek (manajer produk/merek bertanggung jawab atas satu produk atau merek), berbasis pasar atau pelanggan, geografis, atau matriks. Pilihan struktur harus mendukung strategi dan kecepatan respons terhadap pasar.",
+        "Implementasi adalah proses mengubah rencana pemasaran menjadi tindakan: siapa melakukan apa, di mana, kapan, dan bagaimana. Strategi yang baik dapat gagal bila implementasinya buruk, sehingga dibutuhkan struktur, sistem, sumber daya, budaya, dan kepemimpinan yang mendukung.",
+        "Pengendalian pemasaran terdiri atas empat jenis. Pengendalian rencana tahunan memastikan sasaran tahunan tercapai melalui analisis penjualan, analisis pangsa pasar, rasio biaya pemasaran terhadap penjualan, analisis keuangan, dan pemantauan kepuasan pelanggan. Pengendalian profitabilitas mengukur laba per produk, wilayah, segmen pelanggan, dan saluran. Pengendalian efisiensi menilai efisiensi tenaga penjual, iklan, promosi penjualan, dan distribusi. Pengendalian strategis menilai apakah strategi masih sesuai dengan lingkungan yang berubah, dengan alat utama audit pemasaran yang bersifat menyeluruh, sistematis, independen, dan berkala."
+      ],
+      "keyPoints": [
+        "Organisasi digerakkan pasar: semua fungsi berbagi informasi pasar dan berkoordinasi untuk nilai pelanggan superior.",
+        "Market sensing: memahami pasar lebih baik dari pesaing; customer linking: hubungan erat dengan pelanggan.",
+        "Struktur organisasi pemasaran: fungsional, produk/merek, pasar/pelanggan, geografis, matriks.",
+        "Implementasi: mengubah rencana menjadi tindakan (siapa, di mana, kapan, bagaimana).",
+        "Pengendalian rencana tahunan: analisis penjualan, pangsa pasar, rasio biaya pemasaran terhadap penjualan, analisis keuangan, kepuasan pelanggan.",
+        "Pengendalian profitabilitas: laba per produk, wilayah, segmen, saluran.",
+        "Pengendalian efisiensi: efisiensi tenaga penjual, iklan, promosi penjualan, distribusi.",
+        "Pengendalian strategis: kesesuaian strategi dengan lingkungan; alat utama audit pemasaran.",
+        "Audit pemasaran: menyeluruh, sistematis, independen, berkala."
+      ],
+      "formulas": [
+        {
+          "name": "Pangsa pasar",
+          "formula": "Pangsa pasar = penjualan perusahaan / total penjualan industri x 100%"
+        },
+        {
+          "name": "Rasio biaya pemasaran terhadap penjualan",
+          "formula": "Rasio = biaya pemasaran / penjualan x 100%"
+        }
+      ],
+      "links": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "ps-001",
+      "session": 1,
+      "question": "Menurut Cravens dan Piercy, pemasaran strategik adalah ...",
+      "options": [
+        "Proses menyusun anggaran promosi tahunan agar volume penjualan meningkat",
+        "Proses pengembangan strategi yang digerakkan oleh pasar, memperhitungkan lingkungan bisnis yang selalu berubah, untuk menyampaikan nilai pelanggan yang superior",
+        "Kegiatan menjual produk yang sudah diproduksi semaksimal mungkin melalui tenaga penjual",
+        "Perencanaan produksi untuk menekan biaya per unit serendah mungkin"
+      ],
+      "answer": 1,
+      "hint": "Ingat kata kunci definisi Cravens dan Piercy: siapa yang menggerakkan strategi dan apa yang ingin disampaikan kepada pelanggan.",
+      "explanation": "Pemasaran strategik adalah proses strategi yang digerakkan pasar (market-driven), menyesuaikan diri dengan lingkungan yang berubah, dan bertujuan menyampaikan nilai pelanggan yang lebih unggul dari pesaing. Anggaran promosi hanya bagian kecil dari program pemasaran, menjual produk yang sudah ada adalah ciri konsep penjualan, dan menekan biaya produksi adalah ciri konsep produksi."
+    },
+    {
+      "id": "ps-002",
+      "session": 1,
+      "question": "Strategi tingkat korporasi terutama berkaitan dengan keputusan tentang ...",
+      "options": [
+        "Bisnis apa saja yang akan dimasuki perusahaan dan bagaimana sumber daya dialokasikan di antara unit-unit bisnis",
+        "Cara sebuah unit bisnis bersaing untuk unggul di satu industri tertentu",
+        "Penetapan harga dan saluran distribusi untuk satu merek produk",
+        "Pemilihan media iklan untuk kampanye promosi tahunan"
+      ],
+      "answer": 0,
+      "hint": "Strategi korporasi berada di puncak hierarki strategi dan melihat perusahaan sebagai kumpulan bisnis.",
+      "explanation": "Strategi korporasi menjawab pertanyaan \"bisnis apa yang kita masuki\" serta alokasi sumber daya antarbisnis, misalnya diversifikasi atau akuisisi. Cara bersaing di satu industri adalah strategi unit bisnis, sedangkan harga, distribusi, dan media iklan adalah keputusan strategi pemasaran pada tingkat fungsional."
+    },
+    {
+      "id": "ps-003",
+      "session": 1,
+      "question": "Pertanyaan pokok yang dijawab oleh strategi unit bisnis (SBU) adalah ...",
+      "options": [
+        "Industri apa saja yang perlu dimasuki oleh perusahaan induk",
+        "Bagaimana menyusun pesan iklan agar menarik perhatian audiens",
+        "Berapa jumlah tenaga penjual yang harus direkrut setiap wilayah",
+        "Bagaimana unit bisnis bersaing untuk memperoleh keunggulan di industri atau pasar yang dilayaninya"
+      ],
+      "answer": 3,
+      "hint": "Bedakan pertanyaan \"bisnis apa\" (tingkat atas) dengan pertanyaan \"bagaimana bersaing\" (tingkat menengah).",
+      "explanation": "Strategi unit bisnis menentukan cara bersaing di suatu industri, misalnya melalui keunggulan biaya, diferensiasi, atau fokus. Pemilihan industri yang dimasuki adalah wewenang strategi korporasi, sedangkan pesan iklan dan jumlah tenaga penjual adalah keputusan fungsional pemasaran yang lebih operasional."
+    },
+    {
+      "id": "ps-004",
+      "session": 1,
+      "question": "Hubungan antara strategi korporasi, strategi bisnis, dan strategi pemasaran yang paling tepat adalah ...",
+      "options": [
+        "Strategi pemasaran disusun lebih dulu kemudian menjadi dasar penyusunan strategi korporasi",
+        "Strategi pemasaran menjabarkan strategi bisnis, dan strategi bisnis merupakan penjabaran dari strategi korporasi",
+        "Ketiga strategi berdiri sendiri sehingga tidak perlu saling diselaraskan",
+        "Strategi korporasi hanya mengatur fungsi pemasaran, sedangkan fungsi lain diatur strategi bisnis"
+      ],
+      "answer": 1,
+      "hint": "Pikirkan arah penjabaran strategi dari tingkat paling luas ke tingkat paling spesifik.",
+      "explanation": "Ketiga tingkat strategi bersifat hierarkis dan harus selaras: strategi korporasi memberi arah, strategi bisnis menjabarkannya menjadi cara bersaing, lalu strategi pemasaran menjabarkan strategi bisnis menjadi pasar sasaran dan bauran pemasaran. Menganggapnya berdiri sendiri atau membalik urutannya bertentangan dengan logika penjabaran strategi."
+    },
+    {
+      "id": "ps-005",
+      "session": 1,
+      "question": "Dalam proses pemasaran strategik menurut Cravens dan Piercy, tahap yang dilakukan paling awal adalah ...",
+      "options": [
+        "Mengembangkan program pemasaran",
+        "Mengimplementasikan dan mengelola strategi pemasaran",
+        "Analisis situasi strategis",
+        "Merancang bauran promosi"
+      ],
+      "answer": 2,
+      "hint": "Strategi yang baik tidak dapat dirumuskan sebelum perusahaan memahami kondisi pasar, pesaing, dan dirinya sendiri.",
+      "explanation": "Proses pemasaran strategik dimulai dari analisis situasi strategis, lalu merancang strategi pemasaran, mengembangkan program pemasaran, dan terakhir implementasi serta pengelolaan. Program pemasaran dan bauran promosi baru bisa disusun setelah analisis situasi dan penetapan strategi, sedangkan implementasi berada di tahap akhir."
+    },
+    {
+      "id": "ps-006",
+      "session": 1,
+      "question": "PT Sinar Pangan, produsen mi instan, memutuskan mengakuisisi perusahaan air minum kemasan agar dapat memasuki industri baru. Keputusan ini termasuk dalam tingkat ...",
+      "options": [
+        "Strategi unit bisnis",
+        "Strategi pemasaran",
+        "Taktik penjualan lapangan",
+        "Strategi korporasi"
+      ],
+      "answer": 3,
+      "hint": "Tanyakan: keputusan ini menentukan cara bersaing di satu industri, atau menentukan industri mana yang dimasuki?",
+      "explanation": "Mengakuisisi perusahaan di industri lain adalah keputusan tentang portofolio bisnis dan alokasi sumber daya, sehingga termasuk strategi korporasi. Strategi unit bisnis mengatur cara bersaing di industri yang sudah dimasuki, sedangkan strategi pemasaran dan taktik penjualan berkaitan dengan pasar sasaran dan bauran pemasaran."
+    },
+    {
+      "id": "ps-007",
+      "session": 1,
+      "question": "Perusahaan yang berangkat dari kebutuhan dan keinginan pasar sasaran, lalu berupaya memberikan kepuasan lebih baik daripada pesaing, menganut ...",
+      "options": [
+        "Konsep pemasaran",
+        "Konsep produksi",
+        "Konsep produk",
+        "Konsep penjualan"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan titik awal orientasinya: dari pabrik/produk, atau dari pasar sasaran?",
+      "explanation": "Konsep pemasaran dimulai dari kebutuhan pasar sasaran dan berupaya memuaskannya lebih baik daripada pesaing. Konsep produksi berfokus pada efisiensi dan ketersediaan, konsep produk pada mutu dan fitur produk, sedangkan konsep penjualan berangkat dari produk yang sudah ada lalu dijual secara agresif."
+    },
+    {
+      "id": "ps-008",
+      "session": 1,
+      "question": "Menurut Narver dan Slater, orientasi pasar terdiri atas tiga komponen perilaku, yaitu ...",
+      "options": [
+        "Orientasi produk, orientasi harga, dan orientasi distribusi",
+        "Efisiensi produksi, kualitas produk, dan agresivitas penjualan",
+        "Orientasi pelanggan, orientasi pesaing, dan koordinasi antarfungsi",
+        "Segmentasi, penetapan pasar sasaran, dan positioning"
+      ],
+      "answer": 2,
+      "hint": "Orientasi pasar melihat ke luar (pelanggan dan pesaing) sekaligus ke dalam (bagaimana fungsi-fungsi bekerja sama).",
+      "explanation": "Orientasi pasar mencakup pemahaman pelanggan, pemahaman pesaing, dan koordinasi seluruh fungsi untuk menciptakan nilai pelanggan. Produk-harga-distribusi adalah unsur bauran pemasaran, efisiensi produksi dan penjualan agresif adalah ciri orientasi lama, sedangkan STP adalah tahapan pemasaran bersasaran."
+    },
+    {
+      "id": "ps-009",
+      "session": 1,
+      "question": "Komponen berikut yang termasuk analisis situasi internal adalah ...",
+      "options": [
+        "Analisis potensi pasar",
+        "Analisis pelanggan",
+        "Review budaya dan struktur organisasi",
+        "Analisis situasi persaingan"
+      ],
+      "answer": 2,
+      "hint": "Analisis internal melihat ke dalam perusahaan sendiri, bukan ke pasar.",
+      "explanation": "Analisis situasi internal meliputi review sasaran, strategi dan kinerja, sumber daya, budaya organisasi, struktur organisasi, serta kekuatan dan kelemahan perusahaan. Analisis pelanggan, persaingan, dan potensi pasar termasuk analisis situasi eksternal karena berkaitan dengan kondisi di luar perusahaan."
+    },
+    {
+      "id": "ps-010",
+      "session": 1,
+      "question": "Langkah pertama dalam analisis persaingan adalah ...",
+      "options": [
+        "Mendefinisikan arena persaingan",
+        "Mengevaluasi pesaing kunci",
+        "Mengantisipasi aksi pesaing",
+        "Mengidentifikasi pesaing potensial"
+      ],
+      "answer": 0,
+      "hint": "Sebelum menilai pesaing, perusahaan harus tahu dulu di bidang mana ia bersaing.",
+      "explanation": "Analisis persaingan dimulai dengan mendefinisikan arena persaingan, lalu mengidentifikasi pesaing, mengevaluasi pesaing kunci, mengantisipasi aksi pesaing, dan terakhir mengidentifikasi pesaing potensial. Evaluasi dan antisipasi aksi pesaing tidak mungkin dilakukan sebelum arena dan pesaingnya jelas."
+    },
+    {
+      "id": "ps-011",
+      "session": 1,
+      "question": "Dalam suatu industri, perusahaan sulit keluar karena asetnya sangat spesifik dan terikat kontrak jangka panjang, sementara permintaan pasar stagnan. Kondisi ini cenderung ...",
+      "options": [
+        "Menurunkan intensitas persaingan karena banyak pesaing akan segera keluar",
+        "Tidak berpengaruh terhadap intensitas persaingan di industri tersebut",
+        "Meningkatkan intensitas persaingan karena perusahaan terpaksa bertahan dan berebut pasar yang sama",
+        "Menarik banyak pendatang baru karena pasar dianggap stabil"
+      ],
+      "answer": 2,
+      "hint": "Hambatan keluar adalah salah satu faktor intensitas persaingan. Pikirkan apa yang terjadi bila perusahaan tidak bisa pergi padahal pasar tidak tumbuh.",
+      "explanation": "Hambatan keluar yang tinggi membuat perusahaan tetap bertahan meski kurang menguntungkan, sehingga mereka berebut pasar yang tidak tumbuh dan persaingan makin ketat. Pesaing justru sulit keluar, jadi persaingan tidak menurun; pasar yang stagnan dan ketat juga tidak menarik bagi pendatang baru."
+    },
+    {
+      "id": "ps-012",
+      "session": 1,
+      "question": "Metode pengukuran potensi pasar yang memanfaatkan data penjualan masa lalu untuk memproyeksikan penjualan masa depan disebut ...",
+      "options": [
+        "Time series analysis",
+        "Judgment (intuisi)",
+        "Survei",
+        "Statistical demand analysis"
+      ],
+      "answer": 0,
+      "hint": "Cari metode yang bertumpu pada pola data historis dari waktu ke waktu.",
+      "explanation": "Analisis deret waktu (time series) memproyeksikan masa depan berdasarkan pola data penjualan masa lalu. Judgment bertumpu pada intuisi atau pendapat ahli, survei menanyakan langsung niat pembeli, sedangkan statistical demand analysis mencari hubungan antara permintaan dan faktor-faktor yang memengaruhinya."
+    },
+    {
+      "id": "ps-013",
+      "session": 1,
+      "question": "Dalam proses riset pemasaran, langkah yang dilakukan tepat setelah mendefinisikan masalah riset adalah ...",
+      "options": [
+        "Merumuskan desain riset",
+        "Mengumpulkan data",
+        "Menganalisis data",
+        "Mengembangkan pendekatan untuk masalah"
+      ],
+      "answer": 3,
+      "hint": "Urutan riset pemasaran bergerak dari \"apa masalahnya\" ke \"bagaimana memandang masalahnya\" sebelum masuk ke desain teknis.",
+      "explanation": "Proses riset pemasaran: definisikan masalah, kembangkan pendekatan, rumuskan desain riset, kumpulkan data, analisis data, lalu tulis dan presentasikan laporan. Desain riset, pengumpulan data, dan analisis data terjadi setelah pendekatan terhadap masalah dirumuskan."
+    },
+    {
+      "id": "ps-014",
+      "session": 1,
+      "question": "Sebuah produsen sambal kemasan memperkirakan ada 2 juta rumah tangga pembeli potensial di wilayahnya. Rata-rata setiap rumah tangga membeli 12 botol per tahun dengan harga Rp5.000 per botol. Potensi pasar tahunan produk tersebut adalah ...",
+      "options": [
+        "Rp120 miliar",
+        "Rp12 miliar",
+        "Rp24 miliar",
+        "Rp1,2 triliun"
+      ],
+      "answer": 0,
+      "hint": "Potensi pasar = jumlah pembeli potensial x rata-rata pembelian per pembeli x harga. Hati-hati menghitung jumlah nolnya.",
+      "explanation": "Potensi pasar = 2.000.000 x 12 x Rp5.000 = Rp120.000.000.000 atau Rp120 miliar. Angka Rp24 miliar muncul jika harga keliru dihitung Rp1.000, sedangkan Rp12 miliar dan Rp1,2 triliun muncul karena salah menghitung jumlah nol."
+    },
+    {
+      "id": "ps-015",
+      "session": 2,
+      "question": "Urutan tahapan pemasaran bersasaran (target marketing) menurut Kotler dan Keller adalah ...",
+      "options": [
+        "Penetapan posisi, segmentasi pasar, pemilihan pasar sasaran",
+        "Segmentasi pasar, pemilihan pasar sasaran, penetapan posisi",
+        "Pemilihan pasar sasaran, penetapan posisi, segmentasi pasar",
+        "Segmentasi pasar, penetapan posisi, pemilihan pasar sasaran"
+      ],
+      "answer": 1,
+      "hint": "Perusahaan harus membagi pasar dulu sebelum bisa memilih, dan harus memilih dulu sebelum menentukan posisi di benak sasaran.",
+      "explanation": "Pemasaran bersasaran dimulai dengan segmentasi (membagi pasar dan membuat profil segmen), lalu targeting (menilai daya tarik dan memilih segmen), kemudian positioning (merumuskan posisi merek dan bauran pemasaran untuk setiap sasaran). Positioning tidak dapat dilakukan sebelum pasar sasaran dipilih karena posisi selalu dirumuskan untuk sasaran tertentu."
+    },
+    {
+      "id": "ps-016",
+      "session": 2,
+      "question": "Kondisi berikut yang membuat suatu pasar tidak perlu disegmentasi adalah ...",
+      "options": [
+        "Pasar berukuran besar dengan kebutuhan pembeli yang beragam",
+        "Perusahaan baru memasuki pasar yang terdiri atas banyak kelompok pembeli berbeda",
+        "Tersedia data lengkap tentang perilaku setiap kelompok pembeli",
+        "Pasar sangat homogen sehingga kebutuhan dan preferensi pembeli hampir sama"
+      ],
+      "answer": 3,
+      "hint": "Segmentasi berguna bila ada perbedaan kebutuhan yang berarti antarkelompok pembeli. Kapan perbedaan itu tidak ada?",
+      "explanation": "Jika pasar sangat homogen, semua pembeli menginginkan hal yang sama sehingga satu bauran pemasaran sudah cukup dan segmentasi tidak memberi manfaat. Pasar besar dengan kebutuhan beragam justru sangat cocok disegmentasi, begitu pula pasar dengan banyak kelompok pembeli berbeda; ketersediaan data malah memudahkan segmentasi."
+    },
+    {
+      "id": "ps-017",
+      "session": 2,
+      "question": "Mengelompokkan konsumen berdasarkan gaya hidup, kepribadian, dan nilai-nilai yang dianut termasuk segmentasi ...",
+      "options": [
+        "Demografis",
+        "Geografis",
+        "Perilaku",
+        "Psikografis"
+      ],
+      "answer": 3,
+      "hint": "Gaya hidup dan kepribadian berkaitan dengan aspek kejiwaan konsumen, bukan ciri fisik, lokasi, atau tindakan pembelian.",
+      "explanation": "Segmentasi psikografis membagi pasar berdasarkan gaya hidup, kepribadian, dan nilai. Segmentasi demografis memakai usia, jenis kelamin, pendapatan, dan sejenisnya; geografis memakai wilayah; sedangkan perilaku memakai manfaat yang dicari, tingkat pemakaian, atau loyalitas."
+    },
+    {
+      "id": "ps-018",
+      "session": 2,
+      "question": "Produsen pasta gigi membagi pasar menjadi kelompok pencari harga murah, pencari perlindungan kesehatan gigi, pencari gigi putih cemerlang, dan pencari rasa enak. Dasar segmentasi yang digunakan adalah ...",
+      "options": [
+        "Wilayah tempat tinggal konsumen",
+        "Usia dan jenis kelamin konsumen",
+        "Manfaat yang dicari konsumen",
+        "Kelas sosial konsumen"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan apa yang membedakan setiap kelompok: alasan mereka membeli produk tersebut.",
+      "explanation": "Pengelompokan berdasarkan harga murah, kesehatan, kosmetik, dan rasa adalah segmentasi manfaat, yang termasuk segmentasi perilaku. Contoh pasta gigi ini memang dipakai untuk menggambarkan segmentasi manfaat. Wilayah adalah dasar geografis, usia dan jenis kelamin adalah dasar demografis, sedangkan kelas sosial adalah dasar psikografis."
+    },
+    {
+      "id": "ps-019",
+      "session": 2,
+      "question": "Sebuah segmen pasar dikatakan memenuhi kriteria substantial apabila ...",
+      "options": [
+        "Ukuran, daya beli, dan karakteristik segmen dapat diukur",
+        "Segmen dapat dijangkau dan dilayani secara efektif",
+        "Segmen cukup besar dan menguntungkan untuk dilayani dengan program pemasaran tersendiri",
+        "Segmen memberikan respons yang berbeda terhadap bauran pemasaran yang berbeda"
+      ],
+      "answer": 2,
+      "hint": "Kata \"substantial\" berkaitan dengan besarnya segmen dan nilai ekonominya.",
+      "explanation": "Substantial berarti segmen cukup besar dan menguntungkan sehingga layak dilayani dengan program khusus. Dapat diukur adalah kriteria measurable, dapat dijangkau adalah accessible, dan respons yang berbeda terhadap bauran pemasaran adalah kriteria differentiable."
+    },
+    {
+      "id": "ps-020",
+      "session": 2,
+      "question": "Sebuah produsen sepatu hanya membuat sepatu lari untuk atlet profesional dan memusatkan seluruh sumber dayanya pada kelompok itu. Pola pemilihan pasar sasaran yang digunakan adalah ...",
+      "options": [
+        "Konsentrasi segmen tunggal",
+        "Spesialisasi selektif",
+        "Spesialisasi produk",
+        "Cakupan pasar penuh"
+      ],
+      "answer": 0,
+      "hint": "Hitung berapa segmen dan berapa jenis produk yang dilayani perusahaan tersebut.",
+      "explanation": "Melayani satu segmen dengan satu produk dan memusatkan seluruh sumber daya di sana adalah konsentrasi segmen tunggal. Spesialisasi selektif melayani beberapa segmen yang tidak berhubungan, spesialisasi produk menjual satu produk ke banyak segmen, dan cakupan pasar penuh melayani semua kelompok pelanggan."
+    },
+    {
+      "id": "ps-021",
+      "session": 2,
+      "question": "Strategi pemasaran tanpa pasar sasaran (pemasaran massal) paling tepat diterapkan ketika ...",
+      "options": [
+        "Kebutuhan dan preferensi konsumen sangat beragam antarkelompok",
+        "Perusahaan ingin membangun positioning khusus bagi kelompok pembeli tertentu",
+        "Persaingan di pasar sangat terfokus pada ceruk-ceruk kecil",
+        "Kebutuhan konsumen relatif seragam sehingga satu bauran pemasaran dapat melayani seluruh pasar"
+      ],
+      "answer": 3,
+      "hint": "Pemasaran massal memperlakukan seluruh pasar dengan satu tawaran. Kapan cara itu masuk akal?",
+      "explanation": "Pemasaran massal efektif bila kebutuhan konsumen seragam, sehingga satu produk dan satu program pemasaran bisa memuaskan semua orang secara efisien. Jika kebutuhan sangat beragam, ingin positioning khusus, atau persaingan terfokus pada ceruk, pemasaran bersasaran lebih tepat."
+    },
+    {
+      "id": "ps-022",
+      "session": 2,
+      "question": "Sebuah taman hiburan memosisikan diri sebagai tempat terbaik bagi para pencari tantangan dan sensasi. Strategi positioning yang digunakan adalah ...",
+      "options": [
+        "Attribute positioning",
+        "User positioning",
+        "Benefit positioning",
+        "Competitor positioning"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan apa yang ditonjolkan: ciri fisik tempatnya, manfaatnya, pesaingnya, atau kelompok orang yang dituju?",
+      "explanation": "Memosisikan produk sebagai yang terbaik bagi kelompok pemakai tertentu (pencari tantangan) adalah user positioning, seperti contoh Magic Mountain. Attribute positioning menonjolkan atribut seperti ukuran atau usia, benefit positioning menonjolkan manfaat tertentu, dan competitor positioning membandingkan diri dengan pesaing."
+    },
+    {
+      "id": "ps-023",
+      "session": 2,
+      "question": "Sebuah merek terlalu banyak membuat klaim dan terlalu sering mengubah positioning-nya sehingga pembeli memiliki citra yang membingungkan tentang merek tersebut. Kesalahan ini disebut ...",
+      "options": [
+        "Underpositioning",
+        "Overpositioning",
+        "Doubtful positioning",
+        "Confused positioning"
+      ],
+      "answer": 3,
+      "hint": "Kata kunci kasusnya adalah citra yang \"membingungkan\" akibat klaim dan perubahan yang terlalu banyak.",
+      "explanation": "Confused positioning terjadi ketika pembeli bingung terhadap merek karena terlalu banyak klaim atau positioning sering berubah. Underpositioning berarti citra merek samar, overpositioning berarti citra terlalu sempit, dan doubtful positioning berarti klaim merek sulit dipercaya."
+    },
+    {
+      "id": "ps-024",
+      "session": 2,
+      "question": "Upaya merancang serangkaian perbedaan yang berarti agar tawaran perusahaan berbeda dari tawaran pesaing disebut ...",
+      "options": [
+        "Segmentasi",
+        "Targeting",
+        "Diferensiasi",
+        "Diversifikasi"
+      ],
+      "answer": 2,
+      "hint": "Konsep ini berkaitan dengan membuat tawaran berbeda dari pesaing, bukan membagi atau memilih pasar.",
+      "explanation": "Diferensiasi adalah merancang perbedaan bermakna, misalnya melalui produk, layanan, personel, saluran, atau citra, untuk mendukung positioning. Segmentasi membagi pasar, targeting memilih segmen, sedangkan diversifikasi adalah strategi korporasi untuk memasuki bisnis baru."
+    },
+    {
+      "id": "ps-025",
+      "session": 2,
+      "question": "Relationship marketing yang hanya memusatkan perhatian pada relasi antara perusahaan dan pelanggan, termasuk database marketing dan interaction marketing, disebut ...",
+      "options": [
+        "Networking marketing",
+        "Dyadic relationship",
+        "Pemasaran massal",
+        "Pemasaran transaksional"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan berapa pihak yang dilibatkan dalam relasi tersebut.",
+      "explanation": "Dyadic relationship hanya melibatkan dua pihak, yaitu perusahaan dan pelanggan, dan mencakup database marketing serta interaction marketing. Networking marketing memperluas relasi ke pemasok, distributor, dan pengecer, sedangkan pemasaran massal dan transaksional tidak menekankan hubungan jangka panjang."
+    },
+    {
+      "id": "ps-026",
+      "session": 2,
+      "question": "Dalam proses customer relationship management (CRM), kegiatan retensi, up-selling, dan cross-selling termasuk tahap ...",
+      "options": [
+        "Inisiasi (initiation)",
+        "Pemeliharaan (maintenance)",
+        "Pemutusan (termination)",
+        "Segmentasi ulang"
+      ],
+      "answer": 1,
+      "hint": "Kegiatan tersebut dilakukan pada pelanggan yang sudah ada, bukan pelanggan baru atau pelanggan yang akan dilepas.",
+      "explanation": "Tahap pemeliharaan berfokus pada pelanggan yang sudah ada melalui retensi, up-selling/cross-selling, dan referral management. Tahap inisiasi berkaitan dengan akuisisi pelanggan baru, sedangkan pemutusan berkaitan dengan exit management; segmentasi ulang bukan tahap proses CRM."
+    },
+    {
+      "id": "ps-027",
+      "session": 2,
+      "question": "Menurut paradigma diskonfirmasi harapan, pelanggan akan merasa puas atau bahkan sangat puas apabila ...",
+      "options": [
+        "Kinerja yang dirasakan memenuhi atau melampaui harapannya",
+        "Harapan pelanggan lebih tinggi daripada kinerja yang dirasakan",
+        "Harga produk lebih rendah daripada pesaing meskipun kinerjanya mengecewakan",
+        "Pelanggan membeli produk tanpa membandingkannya dengan merek lain"
+      ],
+      "answer": 0,
+      "hint": "Kepuasan lahir dari perbandingan dua hal: apa yang diharapkan dan apa yang dirasakan.",
+      "explanation": "Kepuasan adalah hasil perbandingan kinerja yang dirasakan dengan harapan: bila kinerja memenuhi harapan pelanggan puas, bila melampaui harapan pelanggan sangat puas. Jika harapan lebih tinggi daripada kinerja, pelanggan kecewa; harga murah tidak menjamin kepuasan bila kinerjanya mengecewakan."
+    },
+    {
+      "id": "ps-028",
+      "session": 3,
+      "question": "Nama, istilah, tanda, simbol, rancangan, atau kombinasi dari hal-hal tersebut yang dimaksudkan untuk mengidentifikasi barang atau jasa penjual dan membedakannya dari produk pesaing disebut ...",
+      "options": [
+        "Kemasan",
+        "Label",
+        "Merek",
+        "Lini produk"
+      ],
+      "answer": 2,
+      "hint": "Definisi ini menekankan fungsi identifikasi dan pembeda dari pesaing.",
+      "explanation": "Merek berfungsi mengidentifikasi produk penjual dan membedakannya dari pesaing melalui nama, istilah, tanda, simbol, rancangan, atau kombinasinya. Kemasan adalah wadah produk, label berisi informasi produk, sedangkan lini produk adalah kelompok produk yang berkaitan erat."
+    },
+    {
+      "id": "ps-029",
+      "session": 3,
+      "question": "Sebuah merek mobil mewah identik dengan sosok eksekutif senior yang sukses sebagai penggunanya. Level pengertian merek yang tercermin adalah ...",
+      "options": [
+        "Atribut",
+        "Manfaat",
+        "Budaya",
+        "Pemakai"
+      ],
+      "answer": 3,
+      "hint": "Enam level merek: atribut, manfaat, nilai, budaya, kepribadian, dan pemakai. Kasus ini menonjolkan \"siapa\" yang memakai.",
+      "explanation": "Level pemakai menunjukkan jenis konsumen yang membeli atau menggunakan merek, dalam hal ini eksekutif senior. Atribut berkaitan dengan ciri produk seperti mahal atau kokoh, manfaat berkaitan dengan fungsi atau emosi yang diperoleh, dan budaya berkaitan dengan budaya yang diwakili merek, misalnya asal negaranya."
+    },
+    {
+      "id": "ps-030",
+      "session": 3,
+      "question": "Perusahaan menggunakan nama merek yang sudah sukses untuk meluncurkan produk baru di kategori produk yang berbeda. Strategi ini disebut ...",
+      "options": [
+        "Perluasan merek (brand extension)",
+        "Perluasan lini (line extension)",
+        "Multi-merek",
+        "Merek baru"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan dua hal: apakah mereknya lama atau baru, dan apakah kategorinya sama atau berbeda.",
+      "explanation": "Perluasan merek memakai merek yang sudah ada untuk kategori produk baru. Perluasan lini memakai merek yang sama dalam kategori yang sama, multi-merek memakai beberapa merek dalam kategori yang sama, dan strategi merek baru menggunakan nama merek yang sama sekali baru."
+    },
+    {
+      "id": "ps-031",
+      "session": 3,
+      "question": "Produsen sabun mandi meluncurkan varian aroma dan ukuran kemasan baru dengan merek yang sama di kategori sabun mandi. Strategi merek ini adalah ...",
+      "options": [
+        "Perluasan merek",
+        "Perluasan lini",
+        "Multi-merek",
+        "Merek bersama (co-branding)"
+      ],
+      "answer": 1,
+      "hint": "Mereknya tetap dan kategorinya tetap; yang bertambah hanyalah variannya.",
+      "explanation": "Menambah varian rasa, aroma, atau ukuran dengan merek yang sama dalam kategori yang sama adalah perluasan lini. Perluasan merek terjadi bila merek dipakai di kategori lain, multi-merek berarti meluncurkan merek tambahan, dan merek bersama menggabungkan dua merek dalam satu produk."
+    },
+    {
+      "id": "ps-032",
+      "session": 3,
+      "question": "Jumlah lini produk berbeda yang dimiliki oleh suatu perusahaan menunjukkan dimensi bauran produk berupa ...",
+      "options": [
+        "Panjang",
+        "Kedalaman",
+        "Konsistensi",
+        "Lebar"
+      ],
+      "answer": 3,
+      "hint": "Bayangkan bauran produk sebagai tabel: banyaknya kolom lini produk menggambarkan dimensi tertentu.",
+      "explanation": "Lebar bauran produk adalah jumlah lini produk yang dimiliki perusahaan. Panjang adalah jumlah seluruh item produk, kedalaman adalah jumlah varian dari setiap item, dan konsistensi adalah kedekatan hubungan antarlini dalam penggunaan, produksi, atau distribusi."
+    },
+    {
+      "id": "ps-033",
+      "session": 3,
+      "question": "Produsen jam tangan yang selama ini melayani segmen premium mulai menambahkan model berharga murah untuk menjangkau segmen bawah. Keputusan lini produk ini disebut ...",
+      "options": [
+        "Perluasan lini ke atas (upward stretching)",
+        "Perluasan lini dua arah",
+        "Perluasan lini ke bawah (downward stretching)",
+        "Pengisian lini (line filling)"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan posisi awal perusahaan dan ke arah mana lininya ditambah.",
+      "explanation": "Perusahaan yang berada di segmen atas lalu menambah produk untuk segmen harga lebih rendah melakukan perluasan lini ke bawah. Perluasan ke atas adalah kebalikannya, perluasan dua arah menambah ke atas dan ke bawah sekaligus, sedangkan pengisian lini menambah item di dalam rentang lini yang sudah ada."
+    },
+    {
+      "id": "ps-034",
+      "session": 3,
+      "question": "Produk dengan preferensi dan loyalitas merek yang tinggi, pembeli bersedia melakukan usaha khusus untuk memperolehnya, dan sensitivitas harganya rendah termasuk kategori ...",
+      "options": [
+        "Convenience product",
+        "Shopping product",
+        "Specialty product",
+        "Unsought product"
+      ],
+      "answer": 2,
+      "hint": "Pikirkan produk seperti jam tangan mewah atau mobil sport yang dicari secara khusus oleh pembelinya.",
+      "explanation": "Specialty product memiliki loyalitas merek tinggi, pembelinya mau berusaha khusus, sedikit membanding-bandingkan merek, dan tidak sensitif harga, contohnya Rolex atau Ferrari. Convenience dibeli sering dengan sedikit usaha, shopping dibandingkan secara cermat dalam harga dan kualitas, dan unsought kurang dikenal atau kurang diminati."
+    },
+    {
+      "id": "ps-035",
+      "session": 3,
+      "question": "Strategi pemasaran yang paling tepat untuk produk mi instan sebagai convenience product adalah ...",
+      "options": [
+        "Harga tinggi, distribusi eksklusif di sedikit outlet, dan promosi terarah",
+        "Harga rendah, distribusi intensif di banyak lokasi, dan promosi massal",
+        "Distribusi selektif di outlet tertentu disertai penjualan personal",
+        "Penjualan agresif dari pintu ke pintu karena kesadaran konsumen rendah"
+      ],
+      "answer": 1,
+      "hint": "Convenience product dibeli sering, cepat, dan dengan sedikit pertimbangan. Konsumen ingin produk itu mudah ditemukan di mana saja.",
+      "explanation": "Untuk convenience product seperti mi instan, konsumen membeli sering dengan keterlibatan rendah, sehingga dibutuhkan harga rendah, distribusi intensif, dan promosi massal oleh produsen. Distribusi eksklusif cocok untuk specialty product, distribusi selektif dengan penjualan personal untuk shopping product, dan penjualan agresif untuk unsought product."
+    },
+    {
+      "id": "ps-036",
+      "session": 3,
+      "question": "Tahap daur hidup produk yang ditandai penjualan meningkat pesat, laba mulai naik, dan pesaing baru mulai berdatangan adalah tahap ...",
+      "options": [
+        "Perkenalan",
+        "Kedewasaan",
+        "Penurunan",
+        "Pertumbuhan"
+      ],
+      "answer": 3,
+      "hint": "Cari tahap ketika pasar baru mulai menerima produk secara luas sehingga menarik pesaing.",
+      "explanation": "Pada tahap pertumbuhan, penjualan naik cepat, laba meningkat, dan pesaing tertarik masuk. Pada tahap perkenalan penjualan masih rendah dan laba sering negatif, pada tahap kedewasaan penjualan melambat dan persaingan paling ketat, sedangkan pada tahap penurunan penjualan dan laba menurun."
+    },
+    {
+      "id": "ps-037",
+      "session": 3,
+      "question": "Kursi pesawat yang kosong saat pesawat lepas landas tidak dapat disimpan untuk dijual pada penerbangan berikutnya. Karakteristik jasa yang tercermin adalah ...",
+      "options": [
+        "Intangibility (tidak berwujud)",
+        "Inseparability (tidak terpisahkan)",
+        "Perishability (tidak tahan lama)",
+        "Variability (bervariasi)"
+      ],
+      "answer": 2,
+      "hint": "Fokus pada kata \"tidak dapat disimpan\".",
+      "explanation": "Perishability berarti jasa tidak dapat disimpan untuk dijual atau digunakan kemudian, sehingga kapasitas yang tidak terjual hilang begitu saja. Intangibility berarti jasa tidak dapat dilihat atau diraba sebelum dibeli, inseparability berarti produksi dan konsumsi terjadi bersamaan, dan variability berarti mutu jasa bergantung pada siapa, kapan, dan di mana jasa diberikan."
+    },
+    {
+      "id": "ps-038",
+      "session": 3,
+      "question": "Dalam dimensi kualitas layanan (SERVQUAL), kemampuan memberikan layanan yang dijanjikan secara akurat dan dapat diandalkan disebut ...",
+      "options": [
+        "Responsiveness (daya tanggap)",
+        "Assurance (jaminan)",
+        "Reliability (keandalan)",
+        "Tangibles (bukti fisik)"
+      ],
+      "answer": 2,
+      "hint": "Kata kuncinya adalah menepati janji layanan secara akurat dan konsisten.",
+      "explanation": "Reliability adalah kemampuan memberikan layanan yang dijanjikan secara akurat dan andal. Responsiveness adalah kesediaan membantu dan memberi layanan dengan cepat, assurance adalah pengetahuan dan kesopanan karyawan yang menumbuhkan kepercayaan, dan tangibles adalah tampilan fasilitas fisik, peralatan, dan personel."
+    },
+    {
+      "id": "ps-039",
+      "session": 3,
+      "question": "Sebuah bank memberikan perhatian secara individual kepada nasabah, berusaha memahami kebutuhan spesifik mereka, dan menyediakan jam layanan yang nyaman bagi nasabah. Dimensi kualitas layanan yang paling ditonjolkan adalah ...",
+      "options": [
+        "Tangibles (bukti fisik)",
+        "Empathy (empati)",
+        "Responsiveness (daya tanggap)",
+        "Assurance (jaminan)"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan unsur perhatian personal dan pemahaman terhadap kebutuhan setiap nasabah.",
+      "explanation": "Empati adalah kepedulian dan perhatian individual kepada pelanggan, termasuk memahami kebutuhan spesifiknya dan menyediakan waktu layanan yang nyaman. Bukti fisik berkaitan dengan fasilitas dan penampilan, daya tanggap dengan kecepatan membantu, dan jaminan dengan kompetensi serta kesopanan yang menumbuhkan kepercayaan."
+    },
+    {
+      "id": "ps-040",
+      "session": 3,
+      "question": "Menurut pandangan layanan sebagai logika pemasaran (service-dominant logic), pernyataan yang paling tepat adalah ...",
+      "options": [
+        "Nilai diciptakan bersama oleh perusahaan dan pelanggan, sedangkan barang dipandang sebagai sarana penyampai layanan",
+        "Nilai sepenuhnya melekat pada barang pada saat barang selesai diproduksi",
+        "Jasa hanyalah pelengkap yang menyertai penjualan barang berwujud",
+        "Pelanggan berperan sebagai penerima nilai yang pasif dari perusahaan"
+      ],
+      "answer": 0,
+      "hint": "Logika ini menggeser fokus dari barang sebagai pusat nilai ke layanan dan peran aktif pelanggan.",
+      "explanation": "Service-dominant logic memandang semua pertukaran sebagai pertukaran layanan; barang hanya sarana penyampai layanan, dan nilai diciptakan bersama (co-creation) saat pelanggan menggunakannya. Pandangan bahwa nilai melekat pada barang, bahwa jasa sekadar pelengkap, atau bahwa pelanggan pasif adalah ciri logika yang berpusat pada barang (goods-dominant logic)."
+    },
+    {
+      "id": "ps-041",
+      "session": 4,
+      "question": "Banyak konsumen menganggap produk yang lebih mahal pasti lebih berkualitas. Fenomena ini menunjukkan dampak harga berupa ...",
+      "options": [
+        "Dampak ekonomis berupa penurunan daya beli",
+        "Elastisitas silang antarproduk",
+        "Dampak psikologis berupa persepsi kualitas",
+        "Diskriminasi harga antarsegmen"
+      ],
+      "answer": 2,
+      "hint": "Harga tidak hanya memengaruhi isi dompet, tetapi juga cara konsumen menilai produk.",
+      "explanation": "Anggapan bahwa harga tinggi berarti kualitas tinggi adalah dampak psikologis harga berupa persepsi kualitas. Dampak ekonomis berkaitan dengan jumlah produk yang mampu dibeli, elastisitas silang menyangkut hubungan permintaan dua produk, dan diskriminasi harga adalah strategi menetapkan harga berbeda untuk segmen berbeda."
+    },
+    {
+      "id": "ps-042",
+      "session": 4,
+      "question": "Dalam sistematika penetapan harga, langkah yang dilakukan setelah mengidentifikasi faktor-faktor pembatas adalah ...",
+      "options": [
+        "Menganalisis potensi keuntungan",
+        "Menentukan harga awal",
+        "Menetapkan sasaran penetapan harga",
+        "Mengelola harga"
+      ],
+      "answer": 2,
+      "hint": "Urutan enam langkah: analisis situasi pasar, faktor pembatas, ..., analisis potensi keuntungan, harga awal, kelola harga.",
+      "explanation": "Setelah menganalisis situasi pasar dan mengidentifikasi faktor pembatas, perusahaan menetapkan sasaran harga, baru kemudian menganalisis potensi keuntungan, menentukan harga awal, dan mengelola harga. Analisis potensi keuntungan membutuhkan sasaran yang jelas, sedangkan harga awal dan pengelolaan harga adalah langkah terakhir."
+    },
+    {
+      "id": "ps-043",
+      "session": 4,
+      "question": "Hamburger Bik Mek memiliki biaya tetap Rp50.000 dan biaya variabel Rp850 per unit. Perkiraan permintaan: pada harga Rp2.900 terjual 30 unit, Rp2.300 terjual 50 unit, Rp2.000 terjual 60 unit, dan Rp1.600 terjual 80 unit. Harga yang menghasilkan keuntungan terbesar adalah ...",
+      "options": [
+        "Rp2.300",
+        "Rp2.900",
+        "Rp2.000",
+        "Rp1.600"
+      ],
+      "answer": 0,
+      "hint": "Hitung keuntungan setiap skenario: (harga x unit) - (biaya tetap + biaya variabel per unit x unit).",
+      "explanation": "Keuntungan: Rp2.900 -> 87.000 - 75.500 = Rp11.500; Rp2.300 -> 115.000 - 92.500 = Rp22.500; Rp2.000 -> 120.000 - 101.000 = Rp19.000; Rp1.600 -> 128.000 - 118.000 = Rp10.000. Harga Rp2.300 memberi keuntungan terbesar; harga tertinggi menjual terlalu sedikit unit, sedangkan harga terendah memberi pendapatan besar tetapi biayanya juga besar."
+    },
+    {
+      "id": "ps-044",
+      "session": 4,
+      "question": "Sebuah usaha memiliki biaya tetap Rp50.000, biaya variabel Rp850 per unit, dan menjual produknya seharga Rp2.100 per unit. Titik impas (BEP) dalam unit adalah ...",
+      "options": [
+        "40 unit",
+        "24 unit",
+        "50 unit",
+        "59 unit"
+      ],
+      "answer": 0,
+      "hint": "BEP unit = biaya tetap dibagi margin kontribusi per unit (harga dikurangi biaya variabel per unit).",
+      "explanation": "Margin kontribusi per unit = Rp2.100 - Rp850 = Rp1.250, sehingga BEP = Rp50.000 / Rp1.250 = 40 unit. Angka 24 unit muncul bila biaya tetap dibagi harga, angka 59 unit muncul bila biaya tetap dibagi biaya variabel, dan 50 unit tidak sesuai dengan perhitungan apa pun yang benar."
+    },
+    {
+      "id": "ps-045",
+      "session": 4,
+      "question": "Strategi menetapkan harga awal yang tinggi untuk produk baru guna meraih margin besar dari segmen yang bersedia membayar mahal, lalu menurunkan harga secara bertahap, disebut ...",
+      "options": [
+        "Penetration pricing",
+        "Price skimming",
+        "Captive product pricing",
+        "Harga paket (bundling)"
+      ],
+      "answer": 1,
+      "hint": "Bayangkan \"menyendok lapisan krim\" di bagian atas pasar terlebih dulu.",
+      "explanation": "Price skimming memulai dengan harga tinggi untuk \"menyaring\" pembeli yang bersedia membayar mahal, lalu harga diturunkan untuk menjangkau segmen berikutnya. Penetration pricing justru memulai dengan harga rendah untuk merebut pangsa pasar, sedangkan captive pricing dan bundling adalah strategi harga bauran produk."
+    },
+    {
+      "id": "ps-046",
+      "session": 4,
+      "question": "Kondisi yang paling mendukung penerapan strategi harga penetrasi untuk produk baru adalah ...",
+      "options": [
+        "Pasar sangat sensitif terhadap harga dan biaya per unit turun seiring meningkatnya volume produksi",
+        "Permintaan tidak elastis dan pembeli awal bersedia membayar mahal",
+        "Produk dilindungi paten sehingga pesaing sulit masuk dalam waktu dekat",
+        "Kapasitas produksi perusahaan masih sangat terbatas"
+      ],
+      "answer": 0,
+      "hint": "Harga penetrasi bertujuan merebut volume besar dengan cepat. Kondisi apa yang membuat volume besar itu menguntungkan?",
+      "explanation": "Harga penetrasi efektif bila pasar sensitif harga (harga rendah mendorong permintaan besar) dan ada skala ekonomi sehingga biaya per unit turun saat volume naik. Permintaan tidak elastis, perlindungan paten, dan kapasitas terbatas justru lebih mendukung strategi skimming."
+    },
+    {
+      "id": "ps-047",
+      "session": 4,
+      "question": "PLN menetapkan tarif listrik yang berbeda untuk rumah tangga, lembaga sosial, dan unit bisnis, meskipun produk yang dijual sama-sama listrik. Strategi ini merupakan ...",
+      "options": [
+        "Diskriminasi harga berdasarkan waktu",
+        "Diskriminasi harga berdasarkan segmen pelanggan",
+        "Penetapan harga produk sampingan",
+        "Harga geografis berdasarkan lokasi"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan apa yang menjadi dasar perbedaan tarif dalam kasus tersebut.",
+      "explanation": "Menjual produk yang sama dengan harga berbeda menurut kelompok pelanggan adalah diskriminasi harga berdasarkan segmen pelanggan. Diskriminasi berdasarkan waktu membedakan harga menurut jam atau musim, harga produk sampingan berkaitan dengan hasil sampingan produksi, dan harga geografis membedakan harga menurut lokasi pembeli."
+    },
+    {
+      "id": "ps-048",
+      "session": 4,
+      "question": "Produsen printer menjual printernya dengan harga relatif murah, tetapi menetapkan harga tinggi untuk tinta yang hanya cocok dengan printer tersebut. Strategi harga bauran produk ini disebut ...",
+      "options": [
+        "Optional-feature pricing",
+        "By-product pricing",
+        "Product line pricing",
+        "Captive product pricing"
+      ],
+      "answer": 3,
+      "hint": "Produk pelengkapnya wajib dibeli agar produk utama dapat digunakan.",
+      "explanation": "Captive product pricing menetapkan harga murah untuk produk utama dan harga tinggi untuk produk pelengkap yang wajib dipakai bersamanya, seperti tinta printer. Optional-feature pricing berkaitan dengan fitur tambahan yang boleh dipilih, by-product pricing dengan hasil sampingan produksi, dan product line pricing dengan jenjang harga dalam satu lini."
+    },
+    {
+      "id": "ps-049",
+      "session": 4,
+      "question": "Restoran cepat saji menjual burger, kentang goreng, dan minuman dalam satu paket dengan harga lebih murah daripada membeli ketiganya secara terpisah. Strategi ini disebut ...",
+      "options": [
+        "Harga produk opsional",
+        "Diskon kuantitas",
+        "Harga dua bagian (two-part pricing)",
+        "Harga paket (product bundling)"
+      ],
+      "answer": 3,
+      "hint": "Beberapa produk berbeda digabung dan dijual dengan satu harga.",
+      "explanation": "Product bundling menggabungkan beberapa produk dalam satu paket dengan harga lebih murah dibanding pembelian terpisah. Harga produk opsional berkaitan dengan tambahan yang dipilih pembeli, diskon kuantitas diberikan karena membeli produk yang sama dalam jumlah banyak, dan two-part pricing terdiri atas biaya tetap ditambah biaya pemakaian."
+    },
+    {
+      "id": "ps-050",
+      "session": 4,
+      "question": "Kondisi yang paling mungkin mendorong perusahaan memprakarsai pemotongan harga adalah ...",
+      "options": [
+        "Inflasi biaya bahan baku yang tinggi",
+        "Kapasitas produksi berlebih dan pangsa pasar yang terus menurun",
+        "Permintaan pasar melebihi kapasitas produksi",
+        "Produk mendapat persepsi kualitas yang sangat tinggi"
+      ],
+      "answer": 1,
+      "hint": "Pemotongan harga biasanya dipakai untuk menggerakkan volume. Kapan perusahaan membutuhkan tambahan volume?",
+      "explanation": "Perusahaan memotong harga ketika kapasitas berlebih, pangsa pasar menurun, atau ingin mendominasi pasar lewat biaya rendah. Inflasi biaya dan permintaan berlebih justru menjadi alasan menaikkan harga, dan persepsi kualitas tinggi memberi ruang untuk mempertahankan harga."
+    },
+    {
+      "id": "ps-051",
+      "session": 4,
+      "question": "Salah satu penyebab utama perusahaan menaikkan harga adalah ...",
+      "options": [
+        "Kapasitas produksi yang banyak menganggur",
+        "Pesaing utama baru saja menurunkan harganya",
+        "Inflasi biaya yang tidak diimbangi peningkatan produktivitas",
+        "Pangsa pasar perusahaan merosot tajam"
+      ],
+      "answer": 2,
+      "hint": "Kenaikan harga umumnya dipicu tekanan biaya atau permintaan, bukan kelemahan penjualan.",
+      "explanation": "Inflasi biaya menekan margin sehingga perusahaan menaikkan harga, demikian pula ketika permintaan berlebih. Kapasitas menganggur dan pangsa pasar yang merosot justru mendorong pemotongan harga, sedangkan penurunan harga oleh pesaing biasanya membuat perusahaan menahan atau ikut menurunkan harga."
+    },
+    {
+      "id": "ps-052",
+      "session": 4,
+      "question": "Bentuk pasar dengan sedikit penjual, di mana setiap penjual sangat peka terhadap strategi harga dan pemasaran pesaingnya, disebut ...",
+      "options": [
+        "Persaingan murni",
+        "Persaingan monopolistik",
+        "Monopoli",
+        "Oligopoli"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan jumlah penjual dan tingkat saling ketergantungan di antara mereka.",
+      "explanation": "Oligopoli terdiri atas sedikit penjual yang saling peka sehingga perubahan harga satu perusahaan segera direspons pesaing. Persaingan murni memiliki banyak penjual dengan produk seragam, persaingan monopolistik memiliki banyak penjual dengan produk terdiferensiasi, dan monopoli hanya memiliki satu penjual."
+    },
+    {
+      "id": "ps-053",
+      "session": 5,
+      "question": "Strategi tarik (pull strategy) dalam distribusi adalah ...",
+      "options": [
+        "Produsen mengarahkan promosi kepada konsumen akhir agar konsumen meminta produk kepada perantara",
+        "Produsen mendorong produk melalui perantara dengan insentif dan penjualan personal kepada anggota saluran",
+        "Produsen menjual produk langsung ke konsumen tanpa melibatkan perantara",
+        "Perantara menanggung seluruh biaya promosi produk produsen"
+      ],
+      "answer": 0,
+      "hint": "Pada strategi ini, permintaan diciptakan dari ujung saluran (konsumen) lalu \"menarik\" produk melalui saluran.",
+      "explanation": "Strategi pull memusatkan promosi, misalnya iklan massal, pada konsumen akhir sehingga konsumen mencari produk di pengecer dan pengecer memesan kepada produsen. Mendorong produk melalui insentif kepada perantara adalah strategi push, penjualan tanpa perantara adalah distribusi langsung, dan pembebanan biaya promosi ke perantara bukan definisi strategi pull."
+    },
+    {
+      "id": "ps-054",
+      "session": 5,
+      "question": "Produsen minuman memberikan diskon perdagangan, bonus penjualan, dan dukungan tenaga penjual kepada distributor agar distributor aktif memasarkan produknya ke pengecer. Strategi ini disebut ...",
+      "options": [
+        "Strategi tarik (pull)",
+        "Distribusi eksklusif",
+        "Integrasi vertikal ke depan",
+        "Strategi dorong (push)"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan kepada siapa insentif dan upaya promosi diarahkan.",
+      "explanation": "Insentif dan dukungan yang diarahkan kepada anggota saluran agar mereka mendorong produk ke tingkat berikutnya adalah strategi push. Strategi pull mengarahkan promosi ke konsumen akhir, distribusi eksklusif menyangkut jumlah perantara yang sangat terbatas, dan integrasi vertikal ke depan berarti produsen mengambil alih fungsi saluran."
+    },
+    {
+      "id": "ps-055",
+      "session": 5,
+      "question": "Tiga produsen masing-masing melayani lima pelanggan secara langsung. Jika kemudian mereka menggunakan satu perantara, jumlah kontak yang diperlukan berubah menjadi ...",
+      "options": [
+        "Naik dari 8 menjadi 15 kontak",
+        "Turun dari 15 menjadi 8 kontak",
+        "Turun dari 15 menjadi 5 kontak",
+        "Tetap 15 kontak"
+      ],
+      "answer": 1,
+      "hint": "Tanpa perantara, setiap produsen harus menghubungi setiap pelanggan. Dengan perantara, setiap pihak cukup menghubungi perantara.",
+      "explanation": "Tanpa perantara diperlukan 3 x 5 = 15 kontak, sedangkan dengan satu perantara cukup 3 + 5 = 8 kontak. Inilah alasan perantara meningkatkan efisiensi kontak pasar. Jumlah kontak tidak naik dan tidak tetap, serta tidak menjadi 5 karena produsen pun tetap harus berhubungan dengan perantara."
+    },
+    {
+      "id": "ps-056",
+      "session": 5,
+      "question": "Kondisi berikut yang paling mendukung distribusi langsung oleh produsen adalah ...",
+      "options": [
+        "Jumlah pelanggan sangat banyak dan tersebar dengan nilai pembelian kecil",
+        "Produk sederhana yang dibeli rutin tanpa memerlukan layanan pendukung",
+        "Jumlah pelanggan sedikit dan terkonsentrasi secara geografis, dengan nilai pembelian besar dan jarang",
+        "Margin keuntungan produk sangat tipis"
+      ],
+      "answer": 2,
+      "hint": "Distribusi langsung mahal per pelanggan. Kapan biaya itu sepadan?",
+      "explanation": "Distribusi langsung cocok bila pelanggan sedikit dan terkonsentrasi, nilai pembelian besar, produk rumit dan butuh layanan pendukung, serta margin cukup tinggi. Pelanggan banyak dan tersebar, produk sederhana yang dibeli rutin, dan margin tipis lebih efisien dilayani melalui perantara."
+    },
+    {
+      "id": "ps-057",
+      "session": 5,
+      "question": "Saluran pemasaran produk konsumen dengan urutan produsen -> agen -> pedagang besar -> pengecer -> konsumen disebut saluran ...",
+      "options": [
+        "Tingkat tiga",
+        "Tingkat nol",
+        "Tingkat satu",
+        "Tingkat dua"
+      ],
+      "answer": 0,
+      "hint": "Tingkat saluran dihitung dari jumlah perantara di antara produsen dan konsumen.",
+      "explanation": "Saluran tersebut memiliki tiga perantara (agen, pedagang besar, pengecer), sehingga disebut saluran tingkat tiga. Tingkat nol berarti tanpa perantara, tingkat satu memakai satu perantara (pengecer), dan tingkat dua memakai pedagang besar dan pengecer."
+    },
+    {
+      "id": "ps-058",
+      "session": 5,
+      "question": "Alasan utama produsen menggunakan perantara dalam saluran pemasaran adalah ...",
+      "options": [
+        "Perantara menghilangkan seluruh biaya distribusi produsen",
+        "Perantara meningkatkan efisiensi dengan mengurangi jumlah kontak dan menjembatani kesenjangan keragaman produk antara produsen dan konsumen",
+        "Perantara memberi produsen kendali penuh atas harga eceran dan tampilan produk",
+        "Perantara membuat produsen tidak perlu lagi memperhatikan kebutuhan konsumen"
+      ],
+      "answer": 1,
+      "hint": "Ingat ilustrasi efisiensi kontak dan adanya perbedaan antara apa yang diproduksi dan apa yang diinginkan konsumen.",
+      "explanation": "Perantara bermanfaat karena keterbatasan dana produsen, adanya kesenjangan keragaman dan kuantitas antara produsen dan konsumen, serta efisiensi kontak yang lebih tinggi. Perantara tidak menghapus biaya distribusi, justru sering mengurangi kendali produsen, dan produsen tetap harus memahami kebutuhan konsumen."
+    },
+    {
+      "id": "ps-059",
+      "session": 5,
+      "question": "Produsen peralatan elektronik rumah tangga memilih menjual produknya hanya melalui sejumlah toko tertentu yang dinilai mapan dan memiliki reputasi baik di setiap kota. Intensitas distribusi yang digunakan adalah ...",
+      "options": [
+        "Distribusi intensif",
+        "Distribusi eksklusif",
+        "Distribusi langsung",
+        "Distribusi selektif"
+      ],
+      "answer": 3,
+      "hint": "Bandingkan jumlah outlet yang dipakai: sebanyak-banyaknya, sangat sedikit, atau jumlah sedang yang dipilih.",
+      "explanation": "Distribusi selektif memakai jumlah perantara sedang yang dipilih berdasarkan kriteria tertentu, contohnya untuk furnitur dan alat elektronik. Distribusi intensif memakai sebanyak mungkin outlet, distribusi eksklusif hanya satu atau sangat sedikit outlet per wilayah, dan distribusi langsung tidak memakai perantara sama sekali."
+    },
+    {
+      "id": "ps-060",
+      "session": 5,
+      "question": "Kerugian utama dari strategi distribusi eksklusif adalah ...",
+      "options": [
+        "Potensi penjualan terbatas",
+        "Kontrol terhadap saluran sangat terbatas",
+        "Sulit mencakup ceruk pasar",
+        "Citra merek menjadi kurang prestisius"
+      ],
+      "answer": 0,
+      "hint": "Distribusi eksklusif hanya memakai sangat sedikit outlet. Apa konsekuensinya terhadap jangkauan pasar?",
+      "explanation": "Karena hanya memakai sedikit outlet, distribusi eksklusif membatasi potensi penjualan, walaupun unggul dalam citra, prestise, dan kontrol. Kontrol saluran yang terbatas adalah kerugian distribusi intensif, sulit mencakup ceruk adalah kerugian distribusi selektif, dan distribusi eksklusif justru meningkatkan prestise merek."
+    },
+    {
+      "id": "ps-061",
+      "session": 5,
+      "question": "Perusahaan menggunakan dua atau lebih saluran pemasaran, misalnya distributor nasional dan penjualan langsung ke pasar bisnis, untuk menjangkau satu atau beberapa segmen pelanggan. Sistem ini disebut ...",
+      "options": [
+        "Sistem pemasaran vertikal",
+        "Sistem pemasaran horizontal",
+        "Saluran ganda (multichannel)",
+        "Saluran tingkat nol"
+      ],
+      "answer": 2,
+      "hint": "Kata kuncinya adalah penggunaan lebih dari satu jalur saluran secara bersamaan.",
+      "explanation": "Saluran ganda atau multisaluran memakai beberapa saluran sekaligus untuk menjangkau segmen yang berbeda. Sistem pemasaran vertikal adalah integrasi anggota saluran di bawah satu kendali, sistem horizontal adalah kerja sama perusahaan pada tingkat saluran yang sama, dan saluran tingkat nol hanyalah penjualan langsung."
+    },
+    {
+      "id": "ps-062",
+      "session": 5,
+      "question": "Sistem distribusi di mana produsen, pedagang besar, dan pengecer bertindak sebagai satu sistem terpadu karena salah satu anggota memiliki, mengikat secara kontrak, atau mengendalikan anggota lainnya disebut ...",
+      "options": [
+        "Sistem pemasaran horizontal",
+        "Saluran pemasaran konvensional",
+        "Saluran ganda",
+        "Sistem pemasaran vertikal"
+      ],
+      "answer": 3,
+      "hint": "Perhatikan bahwa anggota yang terintegrasi berada pada tingkat saluran yang berbeda-beda.",
+      "explanation": "Sistem pemasaran vertikal mengintegrasikan anggota saluran dari tingkat berbeda (produsen, pedagang besar, pengecer) di bawah kepemilikan, kontrak, atau kendali satu pihak. Saluran konvensional terdiri atas anggota yang independen dan memaksimalkan laba masing-masing, sistem horizontal adalah kerja sama perusahaan pada tingkat yang sama, dan saluran ganda adalah penggunaan beberapa saluran."
+    },
+    {
+      "id": "ps-063",
+      "session": 5,
+      "question": "Para perantara mempermasalahkan keadilan pembagian keuntungan di antara anggota saluran. Solusi yang disarankan untuk masalah ini adalah ...",
+      "options": [
+        "Menjual langsung ke konsumen tanpa memberikan bagian keuntungan kepada perantara",
+        "Menambah jumlah perantara pada area geografis yang sama",
+        "Menghentikan seluruh program promosi yang ditujukan kepada perantara",
+        "Mengaitkan marjin dengan fungsi yang dijalankan setiap perantara, tanpa memandang posisinya dalam saluran"
+      ],
+      "answer": 3,
+      "hint": "Rasa adil biasanya muncul bila imbalan sebanding dengan kontribusi.",
+      "explanation": "Konflik pembagian keuntungan diatasi dengan mengaitkan marjin pada fungsi yang benar-benar dijalankan setiap perantara, sehingga imbalan sebanding dengan kontribusi. Menjual langsung tanpa berbagi keuntungan, menambah perantara di area yang sama, atau menghentikan promosi justru memperburuk konflik saluran."
+    },
+    {
+      "id": "ps-064",
+      "session": 5,
+      "question": "Dalam konsep rantai nilai (value chain) Porter, kelompok berikut yang termasuk aktivitas primer adalah ...",
+      "options": [
+        "Logistik masuk, operasi, logistik keluar, pemasaran dan penjualan, serta layanan",
+        "Infrastruktur perusahaan, manajemen SDM, pengembangan teknologi, dan pengadaan",
+        "Riset pasar, segmentasi, penetapan pasar sasaran, dan positioning",
+        "Perencanaan strategis, penganggaran, audit, dan pengendalian"
+      ],
+      "answer": 0,
+      "hint": "Aktivitas primer berhubungan langsung dengan aliran fisik produk dari bahan baku sampai ke tangan pelanggan.",
+      "explanation": "Aktivitas primer dalam rantai nilai adalah logistik masuk, operasi, logistik keluar, pemasaran dan penjualan, serta layanan, termasuk aktivitas distribusi. Infrastruktur, SDM, teknologi, dan pengadaan adalah aktivitas pendukung; STP adalah tahapan pemasaran bersasaran, sedangkan perencanaan dan pengendalian adalah fungsi manajemen."
+    },
+    {
+      "id": "ps-065",
+      "session": 6,
+      "question": "Menurut Evans dan Berman, tiga tujuan dasar promosi adalah ...",
+      "options": [
+        "Memproduksi, mendistribusikan, dan menjual produk",
+        "Menginformasikan, membujuk, dan mengingatkan pasar sasaran",
+        "Menyegmentasi, menargetkan, dan memosisikan produk",
+        "Menekan biaya, menaikkan harga, dan memperluas saluran"
+      ],
+      "answer": 1,
+      "hint": "Promosi pada dasarnya adalah komunikasi. Apa saja yang ingin dicapai melalui komunikasi kepada pasar sasaran?",
+      "explanation": "Promosi adalah komunikasi untuk menginformasikan (to inform), membujuk (to persuade), dan mengingatkan (to remind) pasar sasaran tentang produk. Produksi dan distribusi adalah fungsi bisnis lain, STP adalah tahapan pemasaran bersasaran, sedangkan biaya, harga, dan saluran bukan tujuan komunikasi promosi."
+    },
+    {
+      "id": "ps-066",
+      "session": 6,
+      "question": "Dalam merancang pesan promosi, model AIDA berarti pesan harus mampu ...",
+      "options": [
+        "Membangun kesadaran, memberi informasi, mendorong keputusan, dan mendorong adopsi",
+        "Memperoleh perhatian, memberi informasi, menciptakan permintaan, dan mendorong akuisisi",
+        "Menyusun iklan, menarik minat, mendistribusikan produk, dan mengakuisisi pelanggan",
+        "Memperoleh perhatian, menarik minat, membangkitkan keinginan, dan menghasilkan tindakan"
+      ],
+      "answer": 3,
+      "hint": "AIDA adalah singkatan bahasa Inggris dari empat respons berurutan yang diharapkan dari audiens.",
+      "explanation": "AIDA adalah Attention (perhatian), Interest (minat), Desire (keinginan), dan Action (tindakan). Pilihan lain mencampuradukkan istilah seperti awareness, information, demand, atau adoption yang bukan bagian dari singkatan AIDA."
+    },
+    {
+      "id": "ps-067",
+      "session": 6,
+      "question": "Berbagai insentif jangka pendek untuk mendorong keinginan mencoba atau membeli suatu produk atau jasa disebut ...",
+      "options": [
+        "Periklanan (advertising)",
+        "Hubungan masyarakat (public relations)",
+        "Pemasaran langsung (direct marketing)",
+        "Promosi penjualan (sales promotion)"
+      ],
+      "answer": 3,
+      "hint": "Kata kuncinya \"insentif\" dan \"jangka pendek\".",
+      "explanation": "Promosi penjualan memberi insentif jangka pendek seperti kupon, rabat, sampel, dan hadiah untuk mendorong pembelian. Periklanan adalah penyajian nonpersonal yang dibayar sponsor, hubungan masyarakat membangun atau melindungi citra, dan pemasaran langsung memakai surat, telepon, atau e-mail untuk memperoleh tanggapan langsung."
+    },
+    {
+      "id": "ps-068",
+      "session": 6,
+      "question": "Wiraniaga perusahaan alat kesehatan mendatangi rumah sakit, mempresentasikan produk kepada dokter, menjawab pertanyaan, dan menerima pesanan secara langsung. Alat promosi yang digunakan adalah ...",
+      "options": [
+        "Penjualan personal (personal selling)",
+        "Pemasaran langsung (direct marketing)",
+        "Periklanan (advertising)",
+        "Hubungan masyarakat (public relations)"
+      ],
+      "answer": 0,
+      "hint": "Perhatikan adanya interaksi tatap muka secara langsung antara penjual dan calon pembeli.",
+      "explanation": "Penjualan personal adalah interaksi langsung dengan calon pembeli untuk presentasi, menjawab pertanyaan, dan menerima pesanan. Pemasaran langsung memakai media nonpersonal seperti katalog, telepon, atau e-mail; periklanan bersifat nonpersonal dan dibayar sponsor; hubungan masyarakat berfokus pada citra."
+    },
+    {
+      "id": "ps-069",
+      "session": 6,
+      "question": "Berita pers, seminar, laporan tahunan, sumbangan sosial, dan lobi termasuk teknik promosi dalam kelompok ...",
+      "options": [
+        "Promosi penjualan",
+        "Hubungan masyarakat dan publisitas",
+        "Periklanan",
+        "Penjualan personal"
+      ],
+      "answer": 1,
+      "hint": "Teknik-teknik ini bertujuan membangun dan menjaga citra perusahaan di mata publik.",
+      "explanation": "Hubungan masyarakat dan publisitas mencakup program untuk mempromosikan atau melindungi citra, seperti berita pers, seminar, laporan tahunan, sumbangan, dan lobi. Promosi penjualan memakai insentif seperti kupon dan kontes, periklanan memakai media berbayar seperti TV dan billboard, dan penjualan personal memakai presentasi wiraniaga."
+    },
+    {
+      "id": "ps-070",
+      "session": 6,
+      "question": "Saluran komunikasi yang menyampaikan pesan tanpa kontak personal atau interaksi, meliputi media, suasana, dan peristiwa, disebut ...",
+      "options": [
+        "Saluran komunikasi personal",
+        "Saluran advokat (word of mouth)",
+        "Saluran komunikasi nonpersonal",
+        "Penjualan tatap muka"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan frasa \"tanpa kontak personal\".",
+      "explanation": "Saluran komunikasi nonpersonal menyampaikan pesan melalui media, suasana (atmosfer), dan peristiwa tanpa interaksi pribadi. Saluran personal melibatkan dua orang atau lebih yang berkomunikasi langsung, termasuk word of mouth dan penjualan tatap muka."
+    },
+    {
+      "id": "ps-071",
+      "session": 6,
+      "question": "Pada strategi dorong (push), bauran promosi yang lebih ditekankan adalah ...",
+      "options": [
+        "Iklan massal yang ditujukan kepada konsumen akhir",
+        "Penjualan personal dan promosi dagang yang ditujukan kepada anggota saluran",
+        "Kupon dan undian berhadiah untuk konsumen rumah tangga",
+        "Rekomendasi dari mulut ke mulut antarkonsumen"
+      ],
+      "answer": 1,
+      "hint": "Strategi push menyalurkan upaya promosi dari produsen ke tingkat saluran berikutnya, bukan langsung ke konsumen.",
+      "explanation": "Strategi push mengandalkan penjualan personal dan promosi dagang kepada perantara agar mereka mendorong produk ke konsumen. Iklan massal dan promosi konsumen seperti kupon adalah ciri strategi pull, sedangkan word of mouth terjadi antarkonsumen dan tidak diarahkan ke saluran."
+    },
+    {
+      "id": "ps-072",
+      "session": 6,
+      "question": "Untuk memasarkan mesin produksi yang kompleks kepada sejumlah kecil pembeli industri, alat promosi yang paling efektif adalah ...",
+      "options": [
+        "Iklan televisi nasional",
+        "Kupon potongan harga",
+        "Undian berhadiah",
+        "Penjualan personal"
+      ],
+      "answer": 3,
+      "hint": "Produk rumit dengan pembeli sedikit membutuhkan penjelasan rinci dan interaksi dua arah.",
+      "explanation": "Pada pasar bisnis dengan produk kompleks dan pembeli sedikit, penjualan personal paling efektif karena memungkinkan presentasi, demonstrasi, dan negosiasi langsung. Iklan TV nasional, kupon, dan undian lebih cocok untuk produk konsumen yang dibeli banyak orang."
+    },
+    {
+      "id": "ps-073",
+      "session": 6,
+      "question": "Metode penetapan anggaran promosi dengan cara menetapkan tujuan promosi, menentukan tugas untuk mencapainya, lalu memperkirakan biaya tugas-tugas tersebut disebut ...",
+      "options": [
+        "Metode kemampuan (affordable method)",
+        "Metode tujuan dan tugas (objective and task)",
+        "Metode persentase penjualan",
+        "Metode paritas kompetitif"
+      ],
+      "answer": 1,
+      "hint": "Metode ini menghitung anggaran dari apa yang ingin dicapai, bukan dari dana yang tersisa atau dari pesaing.",
+      "explanation": "Metode tujuan dan tugas menyusun anggaran berdasarkan tujuan dan biaya tugas untuk mencapainya, sehingga paling logis. Metode kemampuan memakai dana yang tersisa, metode persentase penjualan memakai persentase tertentu dari penjualan, dan paritas kompetitif menyamakan anggaran dengan pesaing."
+    },
+    {
+      "id": "ps-074",
+      "session": 6,
+      "question": "Keputusan-keputusan utama dalam periklanan yang dikenal sebagai 5M adalah ...",
+      "options": [
+        "Mission, money, message, media, dan measurement",
+        "Market, merchandise, money, motivation, dan management",
+        "Mission, market, media, method, dan monitoring",
+        "Message, media, motivation, merchandise, dan margin"
+      ],
+      "answer": 0,
+      "hint": "Urutannya: apa tujuannya, berapa dananya, apa pesannya, lewat mana, dan bagaimana menilainya.",
+      "explanation": "5M periklanan adalah mission (tujuan iklan), money (anggaran), message (pesan), media (saluran), dan measurement (pengukuran efektivitas). Pilihan lain memasukkan istilah seperti market, merchandise, motivation, method, atau margin yang bukan bagian dari kerangka 5M."
+    },
+    {
+      "id": "ps-075",
+      "session": 6,
+      "question": "Advertising allowances, barang gratis, kontes wiraniaga, dan pelatihan wiraniaga perantara termasuk teknik promosi penjualan yang ditujukan kepada ...",
+      "options": [
+        "Pembeli bisnis atau rumah tangga",
+        "Perantara dan wiraniaganya",
+        "Wiraniaga produsen sendiri",
+        "Media massa dan masyarakat umum"
+      ],
+      "answer": 1,
+      "hint": "Perhatikan siapa yang menerima tunjangan iklan dan pelatihan wiraniaga \"perantara\".",
+      "explanation": "Advertising allowances, barang gratis, kontes, dan pelatihan wiraniaga perantara adalah promosi penjualan yang ditujukan kepada perantara dan wiraniaganya. Promosi untuk pembeli memakai kupon, rabat, dan sampel; promosi untuk wiraniaga produsen memakai kontes penjualan dan manual pelatihan; media dan masyarakat umum adalah sasaran hubungan masyarakat."
+    },
+    {
+      "id": "ps-076",
+      "session": 6,
+      "question": "Strategi komunikasi yang mendorong pelanggan membicarakan dan merekomendasikan produk kepada orang lain secara sukarela disebut ...",
+      "options": [
+        "Word of mouth",
+        "Telemarketing",
+        "Sponsorship",
+        "Iklan advertorial"
+      ],
+      "answer": 0,
+      "hint": "Pesan dalam strategi ini disampaikan oleh pelanggan, bukan oleh perusahaan.",
+      "explanation": "Word of mouth adalah komunikasi dari mulut ke mulut ketika pelanggan merekomendasikan produk kepada orang lain secara sukarela, dan dinilai sangat kredibel. Telemarketing adalah pemasaran langsung lewat telepon, sponsorship adalah dukungan dana untuk acara, dan advertorial adalah iklan berbayar berbentuk artikel."
+    },
+    {
+      "id": "ps-077",
+      "session": 7,
+      "question": "Keunggulan yang dapat diperoleh perusahaan pelopor (first mover) di pasar baru adalah ...",
+      "options": [
+        "Bebas dari risiko kegagalan karena belum ada pesaing",
+        "Kesempatan membangun citra dan loyalitas merek lebih dulu, menetapkan standar, dan menguasai saluran distribusi",
+        "Biaya edukasi pasar lebih rendah dibanding pengikut",
+        "Terhindar dari ketidakpastian teknologi dan permintaan"
+      ],
+      "answer": 1,
+      "hint": "Pikirkan apa yang bisa \"dikunci\" oleh perusahaan yang datang paling awal sebelum pesaing masuk.",
+      "explanation": "Pelopor berpeluang menjadi standar pasar, membangun citra dan loyalitas merek, menguasai saluran distribusi, serta menikmati skala ekonomi lebih awal. Namun pelopor justru menanggung risiko kegagalan, biaya edukasi pasar yang tinggi, dan ketidakpastian teknologi serta permintaan."
+    },
+    {
+      "id": "ps-078",
+      "session": 7,
+      "question": "Perusahaan pelopor dengan sumber daya terbatas memasuki pasar baru dengan hanya melayani satu segmen kecil terlebih dahulu sebelum berekspansi. Strategi ini disebut ...",
+      "options": [
+        "Penetrasi pasar massal",
+        "Skimming dan penarikan dini",
+        "Serangan frontal",
+        "Penetrasi ceruk (niche penetration)"
+      ],
+      "answer": 3,
+      "hint": "Sumber daya terbatas membuat perusahaan memilih fokus pada bagian pasar yang kecil.",
+      "explanation": "Penetrasi ceruk cocok bagi pelopor dengan sumber daya terbatas karena memusatkan upaya pada satu segmen kecil yang dapat dikuasai. Penetrasi pasar massal membutuhkan sumber daya besar, skimming dan penarikan dini berarti meraih margin tinggi lalu keluar, dan serangan frontal adalah strategi penantang terhadap pemimpin."
+    },
+    {
+      "id": "ps-079",
+      "session": 7,
+      "question": "Pemimpin pasar meluncurkan merek kedua berharga murah untuk menghadang pesaing yang mulai menyerang segmen harga rendah, tanpa mengubah merek utamanya. Strategi ini disebut ...",
+      "options": [
+        "Strategi flanker (pertahanan sayap)",
+        "Pertahanan posisi (benteng)",
+        "Konfrontasi langsung",
+        "Penarikan strategis"
+      ],
+      "answer": 0,
+      "hint": "Merek tambahan dipasang di \"sisi\" merek utama untuk melindunginya.",
+      "explanation": "Strategi flanker menempatkan merek kedua untuk melindungi sisi yang lemah, misalnya segmen harga rendah, tanpa merusak citra merek utama. Pertahanan posisi memperkuat merek utama yang ada, konfrontasi menanggapi pesaing secara langsung dengan menyamai atau melampaui tawarannya, dan penarikan strategis berarti meninggalkan segmen yang lemah."
+    },
+    {
+      "id": "ps-080",
+      "session": 7,
+      "question": "Penantang menyerang pemimpin pasar secara langsung dengan menyamai produk, harga, promosi, dan distribusinya. Strategi ini disebut ...",
+      "options": [
+        "Serangan sayap",
+        "Serangan pengepungan",
+        "Serangan gerilya",
+        "Serangan frontal"
+      ],
+      "answer": 3,
+      "hint": "Serangan ini diarahkan ke kekuatan utama lawan, bukan ke titik lemahnya.",
+      "explanation": "Serangan frontal menantang pemimpin secara langsung di semua unsur bauran pemasaran dan biasanya membutuhkan sumber daya lebih besar dari lawan. Serangan sayap menyasar titik lemah lawan, pengepungan menyerang dari banyak sisi sekaligus, dan gerilya berupa serangan kecil yang berselang."
+    },
+    {
+      "id": "ps-081",
+      "session": 7,
+      "question": "Penantang memilih menghindari persaingan langsung dengan pemimpin pasar dengan memasuki pasar yang belum digarap atau mengembangkan teknologi baru. Strategi ini disebut ...",
+      "options": [
+        "Serangan memotong (bypass attack)",
+        "Serangan frontal",
+        "Serangan gerilya",
+        "Serangan pengepungan"
+      ],
+      "answer": 0,
+      "hint": "Kata kuncinya adalah \"menghindari\" pertempuran langsung.",
+      "explanation": "Serangan bypass menghindari pertempuran langsung dengan memasuki pasar baru, melakukan diversifikasi, atau melompat ke teknologi baru. Serangan frontal justru berhadapan langsung, gerilya berupa serangan kecil dan berselang di pasar yang sama, dan pengepungan menyerang pemimpin dari banyak sisi."
+    },
+    {
+      "id": "ps-082",
+      "session": 7,
+      "question": "Di pasar yang sudah dewasa, produsen kecap mengampanyekan aneka resep baru agar konsumen menggunakan kecap lebih sering dalam masakan sehari-hari. Strategi ini termasuk upaya ...",
+      "options": [
+        "Memanen produk (harvesting)",
+        "Melakukan divestasi",
+        "Memperluas penggunaan produk (extended use)",
+        "Memasuki pasar luar negeri"
+      ],
+      "answer": 2,
+      "hint": "Pada pasar dewasa sulit mencari pembeli baru; perusahaan dapat mendorong pembeli lama memakai produk lebih banyak.",
+      "explanation": "Strategi memperluas penggunaan mendorong pelanggan yang ada memakai produk lebih sering atau dengan cara baru, sehingga volume naik di pasar yang pertumbuhannya melambat. Harvesting dan divestasi adalah strategi pasar menurun, sedangkan memasuki pasar luar negeri adalah perluasan pasar geografis, bukan peningkatan penggunaan."
+    },
+    {
+      "id": "ps-083",
+      "session": 7,
+      "question": "Di pasar yang menurun, perusahaan mengurangi investasi pemasaran pada suatu produk untuk memaksimalkan arus kas jangka pendek sebelum produk tersebut ditinggalkan. Strategi ini disebut ...",
+      "options": [
+        "Divestasi",
+        "Panen (harvesting)",
+        "Bertahan sebagai pemain terakhir yang menguntungkan (profitable survivor)",
+        "Perluasan pasar"
+      ],
+      "answer": 1,
+      "hint": "Strategi ini \"memetik hasil\" dari produk yang masih menghasilkan kas sambil menekan biaya.",
+      "explanation": "Harvesting menekan biaya dan investasi secara bertahap untuk memaksimalkan arus kas dari produk yang menurun. Divestasi berarti menjual atau melepas bisnis segera, profitable survivor justru menambah investasi agar menjadi pemain terakhir, dan perluasan pasar adalah strategi pertumbuhan."
+    },
+    {
+      "id": "ps-084",
+      "session": 7,
+      "question": "Di industri yang sedang menurun, sebuah perusahaan justru meningkatkan investasi dan mengakuisisi pesaing yang lemah agar menjadi satu-satunya pemain yang tersisa. Strategi ini disebut ...",
+      "options": [
+        "Panen (harvesting)",
+        "Profitable survivor",
+        "Divestasi",
+        "Penetrasi ceruk di pasar baru"
+      ],
+      "answer": 1,
+      "hint": "Perusahaan ini bertaruh bahwa pemain terakhir di pasar yang menurun masih bisa meraih laba.",
+      "explanation": "Strategi profitable survivor bertujuan menjadi pemain terakhir dengan mendorong pesaing keluar, misalnya lewat akuisisi, sehingga perusahaan menguasai sisa permintaan. Harvesting dan divestasi justru mengurangi atau melepas investasi, sedangkan penetrasi ceruk adalah strategi pelopor di pasar baru."
+    },
+    {
+      "id": "ps-085",
+      "session": 7,
+      "question": "Keunggulan eceran internet dibandingkan eceran tradisional adalah ...",
+      "options": [
+        "Konsumen dapat menyentuh dan mencoba produk secara fisik sebelum membeli",
+        "Tidak memerlukan sistem logistik dan pengiriman barang",
+        "Interaksi tatap muka langsung antara penjual dan pembeli",
+        "Jangkauan pasar luas tanpa batas geografis dan waktu, serta kemudahan membandingkan informasi produk"
+      ],
+      "answer": 3,
+      "hint": "Pikirkan apa yang bisa dilakukan konsumen di toko daring tetapi sulit dilakukan di toko fisik.",
+      "explanation": "Eceran internet unggul karena dapat diakses kapan saja dari mana saja dan memudahkan perbandingan harga serta informasi. Pengalaman fisik dan interaksi tatap muka adalah keunggulan eceran tradisional, sedangkan eceran internet justru sangat bergantung pada logistik dan pengiriman."
+    },
+    {
+      "id": "ps-086",
+      "session": 7,
+      "question": "Dalam strategi pemasaran pada era ekonomi baru, perhatian terhadap proses pengalaman konsumen berarti perusahaan perlu ...",
+      "options": [
+        "Berfokus hanya pada kelancaran transaksi pembayaran",
+        "Merancang setiap titik kontak sebelum, saat, dan sesudah pembelian agar memberi pengalaman yang menyenangkan",
+        "Memperbaiki tampilan situs web tanpa memperhatikan layanan purnajual",
+        "Mengurangi interaksi dengan pelanggan untuk menekan biaya"
+      ],
+      "answer": 1,
+      "hint": "Pengalaman konsumen adalah proses utuh, bukan satu momen tunggal.",
+      "explanation": "Proses pengalaman konsumen mencakup seluruh perjalanan pelanggan, mulai dari mencari informasi, membeli, hingga menggunakan produk dan layanan purnajual. Fokus hanya pada transaksi atau tampilan situs mengabaikan tahap lain, dan mengurangi interaksi justru merusak pengalaman pelanggan."
+    },
+    {
+      "id": "ps-087",
+      "session": 7,
+      "question": "Perusahaan menggunakan produk, merek, dan kampanye iklan yang sama di semua negara tempat ia beroperasi. Pendekatan pemasaran global ini disebut ...",
+      "options": [
+        "Adaptasi lokal",
+        "Strategi multidomestik",
+        "Standardisasi global",
+        "Kustomisasi per negara"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan kata \"sama di semua negara\".",
+      "explanation": "Standardisasi global menyeragamkan produk dan program pemasaran di semua negara untuk meraih efisiensi dan citra yang konsisten. Adaptasi lokal, strategi multidomestik, dan kustomisasi per negara justru menyesuaikan produk atau program pemasaran dengan kondisi masing-masing negara."
+    },
+    {
+      "id": "ps-088",
+      "session": 7,
+      "question": "Perusahaan memasuki pasar luar negeri dengan bekerja sama dengan perusahaan lokal membentuk perusahaan baru yang kepemilikan dan kendalinya dibagi bersama. Mode masuk ini disebut ...",
+      "options": [
+        "Usaha patungan (joint venture)",
+        "Ekspor tidak langsung",
+        "Lisensi",
+        "Investasi langsung penuh"
+      ],
+      "answer": 0,
+      "hint": "Ada perusahaan baru dan kepemilikannya dibagi antara dua pihak.",
+      "explanation": "Joint venture adalah pembentukan perusahaan baru bersama mitra lokal dengan kepemilikan dan kendali bersama. Ekspor tidak langsung menjual melalui perantara di dalam negeri, lisensi memberi hak pakai merek atau teknologi kepada pihak asing dengan imbalan royalti, dan investasi langsung penuh berarti perusahaan memiliki sendiri seluruh operasinya."
+    },
+    {
+      "id": "ps-089",
+      "session": 8,
+      "question": "Kemampuan organisasi untuk memahami pasar lebih baik daripada pesaing, dengan mengumpulkan dan menafsirkan informasi tentang pelanggan, pesaing, dan perubahan lingkungan, disebut ...",
+      "options": [
+        "Customer linking",
+        "Channel bonding",
+        "Market sensing",
+        "Technology monitoring"
+      ],
+      "answer": 2,
+      "hint": "Kata \"sensing\" berarti merasakan atau menangkap sinyal dari pasar.",
+      "explanation": "Market sensing adalah kapabilitas menangkap dan menafsirkan informasi pasar lebih baik daripada pesaing. Customer linking berkaitan dengan membangun hubungan erat dengan pelanggan, channel bonding dengan hubungan kuat bersama anggota saluran, dan technology monitoring dengan pemantauan perkembangan teknologi."
+    },
+    {
+      "id": "ps-090",
+      "session": 8,
+      "question": "Kapabilitas organisasi untuk menciptakan dan memelihara hubungan yang erat dengan pelanggan disebut ...",
+      "options": [
+        "Customer linking",
+        "Market sensing",
+        "Channel bonding",
+        "Technology monitoring"
+      ],
+      "answer": 0,
+      "hint": "Fokusnya pada ikatan atau hubungan, dan pihak yang diikat adalah pelanggan.",
+      "explanation": "Customer linking adalah kemampuan membangun dan memelihara hubungan erat dengan pelanggan. Market sensing berfokus pada pemahaman informasi pasar, channel bonding pada hubungan dengan distributor dan pengecer, dan technology monitoring pada perkembangan teknologi."
+    },
+    {
+      "id": "ps-091",
+      "session": 8,
+      "question": "Ciri utama organisasi yang digerakkan oleh pasar (market-driven organization) adalah ...",
+      "options": [
+        "Hanya departemen pemasaran yang bertanggung jawab atas kepuasan pelanggan",
+        "Seluruh fungsi berbagi informasi pasar dan berkoordinasi untuk menciptakan nilai pelanggan yang superior",
+        "Keputusan bisnis terutama didasarkan pada kapasitas produksi yang tersedia",
+        "Fokus utama perusahaan adalah memaksimalkan penjualan jangka pendek"
+      ],
+      "answer": 1,
+      "hint": "Dalam organisasi seperti ini, pasar menjadi urusan semua bagian, bukan satu departemen saja.",
+      "explanation": "Organisasi yang digerakkan pasar menjadikan pemahaman pasar dasar semua keputusan, dengan seluruh fungsi berbagi informasi dan berkoordinasi demi nilai pelanggan superior. Membebankan pelanggan hanya pada departemen pemasaran, berpatokan pada kapasitas produksi, atau mengejar penjualan jangka pendek adalah ciri organisasi yang tidak berorientasi pasar."
+    },
+    {
+      "id": "ps-092",
+      "session": 8,
+      "question": "Struktur organisasi pemasaran di mana setiap manajer bertanggung jawab penuh atas perencanaan dan kinerja satu produk atau merek tertentu disebut organisasi ...",
+      "options": [
+        "Fungsional",
+        "Geografis",
+        "Berbasis produk atau merek",
+        "Berbasis pasar atau pelanggan"
+      ],
+      "answer": 2,
+      "hint": "Perhatikan apa yang menjadi dasar pembagian tanggung jawab para manajer.",
+      "explanation": "Pada organisasi berbasis produk atau merek, manajer produk/merek bertanggung jawab atas strategi dan kinerja satu produk atau merek. Organisasi fungsional dibagi menurut fungsi seperti iklan dan riset, organisasi geografis dibagi menurut wilayah, dan organisasi berbasis pasar dibagi menurut kelompok pelanggan."
+    },
+    {
+      "id": "ps-093",
+      "session": 8,
+      "question": "Pernyataan yang paling tepat tentang implementasi strategi pemasaran adalah ...",
+      "options": [
+        "Implementasi tidak lagi penting apabila strategi yang dirumuskan sudah tepat",
+        "Implementasi mengubah rencana menjadi tindakan tentang siapa, di mana, kapan, dan bagaimana, sehingga strategi yang baik pun dapat gagal bila implementasinya buruk",
+        "Implementasi sepenuhnya menjadi tugas manajemen puncak tanpa melibatkan karyawan lini",
+        "Implementasi dianggap selesai ketika dokumen rencana pemasaran telah disahkan"
+      ],
+      "answer": 1,
+      "hint": "Bedakan antara merumuskan rencana dan menjalankan rencana.",
+      "explanation": "Implementasi adalah proses menerjemahkan rencana menjadi tindakan nyata, dan kegagalan implementasi dapat menggagalkan strategi yang baik. Implementasi tetap penting walau strateginya tepat, melibatkan seluruh tingkatan organisasi, dan justru dimulai setelah rencana disahkan."
+    },
+    {
+      "id": "ps-094",
+      "session": 8,
+      "question": "Analisis penjualan, analisis pangsa pasar, rasio biaya pemasaran terhadap penjualan, dan analisis keuangan merupakan alat dari ...",
+      "options": [
+        "Pengendalian profitabilitas",
+        "Pengendalian efisiensi",
+        "Pengendalian rencana tahunan",
+        "Pengendalian strategis"
+      ],
+      "answer": 2,
+      "hint": "Alat-alat ini dipakai untuk memeriksa apakah sasaran penjualan dan laba tahun berjalan tercapai.",
+      "explanation": "Pengendalian rencana tahunan memastikan sasaran tahunan tercapai melalui analisis penjualan, pangsa pasar, rasio biaya pemasaran terhadap penjualan, analisis keuangan, dan pemantauan kepuasan pelanggan. Pengendalian profitabilitas menilai laba per produk atau segmen, pengendalian efisiensi menilai efisiensi alat pemasaran, dan pengendalian strategis menilai kesesuaian strategi dengan lingkungan."
+    },
+    {
+      "id": "ps-095",
+      "session": 8,
+      "question": "Perusahaan mengukur laba yang dihasilkan oleh setiap produk, wilayah penjualan, segmen pelanggan, dan saluran distribusi. Kegiatan ini termasuk ...",
+      "options": [
+        "Pengendalian profitabilitas",
+        "Pengendalian rencana tahunan",
+        "Pengendalian efisiensi",
+        "Audit pemasaran"
+      ],
+      "answer": 0,
+      "hint": "Kata kuncinya adalah laba per unit analisis (produk, wilayah, segmen, saluran).",
+      "explanation": "Pengendalian profitabilitas menilai laba setiap produk, wilayah, segmen pelanggan, dan saluran untuk menentukan mana yang perlu dikembangkan atau dikurangi. Pengendalian rencana tahunan menilai pencapaian sasaran tahunan secara keseluruhan, pengendalian efisiensi menilai efisiensi alat pemasaran, dan audit pemasaran adalah alat pengendalian strategis."
+    },
+    {
+      "id": "ps-096",
+      "session": 8,
+      "question": "Manajer pemasaran mengevaluasi jumlah kunjungan dan biaya per kunjungan tenaga penjual, biaya iklan per seribu pemirsa, serta biaya distribusi per pesanan. Jenis pengendalian ini adalah ...",
+      "options": [
+        "Pengendalian efisiensi",
+        "Pengendalian rencana tahunan",
+        "Pengendalian profitabilitas",
+        "Pengendalian strategis"
+      ],
+      "answer": 0,
+      "hint": "Ukuran-ukuran dalam kasus ini menilai seberapa hemat dan produktif setiap alat pemasaran digunakan.",
+      "explanation": "Pengendalian efisiensi menilai dan meningkatkan efisiensi tenaga penjual, iklan, promosi penjualan, dan distribusi, misalnya biaya per kunjungan atau per seribu pemirsa. Pengendalian rencana tahunan berfokus pada pencapaian sasaran tahunan, pengendalian profitabilitas pada laba per produk atau segmen, dan pengendalian strategis pada kesesuaian strategi dengan lingkungan."
+    },
+    {
+      "id": "ps-097",
+      "session": 8,
+      "question": "Penilaian menyeluruh apakah strategi, tujuan, dan program pemasaran perusahaan masih sesuai dengan lingkungan yang terus berubah, dengan alat utama berupa audit pemasaran, disebut ...",
+      "options": [
+        "Pengendalian rencana tahunan",
+        "Pengendalian profitabilitas",
+        "Pengendalian strategis",
+        "Pengendalian efisiensi"
+      ],
+      "answer": 2,
+      "hint": "Jenis pengendalian ini melihat gambaran besar, bukan angka-angka operasional tahun berjalan.",
+      "explanation": "Pengendalian strategis menilai apakah strategi dan program pemasaran masih relevan dengan peluang dan lingkungan, dengan audit pemasaran sebagai alat utamanya. Pengendalian rencana tahunan, profitabilitas, dan efisiensi lebih bersifat operasional, yaitu memeriksa sasaran tahunan, laba per unit, dan efisiensi alat pemasaran."
+    },
+    {
+      "id": "ps-098",
+      "session": 8,
+      "question": "Ciri-ciri audit pemasaran yang benar adalah ...",
+      "options": [
+        "Hanya mencakup bidang pemasaran yang sedang bermasalah",
+        "Dilakukan sendiri oleh manajer yang kinerjanya sedang dinilai",
+        "Menyeluruh, sistematis, independen, dan dilakukan secara berkala",
+        "Hanya dilakukan ketika perusahaan sedang mengalami krisis"
+      ],
+      "answer": 2,
+      "hint": "Audit yang baik harus objektif, mencakup semua bidang, mengikuti urutan yang teratur, dan tidak menunggu masalah muncul.",
+      "explanation": "Audit pemasaran bersifat menyeluruh (mencakup semua aktivitas pemasaran), sistematis (langkah teratur), independen (dilakukan pihak yang objektif), dan berkala (rutin, bukan hanya saat krisis). Audit yang hanya menyentuh bidang bermasalah, dilakukan oleh pihak yang dinilai, atau hanya saat krisis kehilangan objektivitas dan daya pencegahannya."
+    },
+    {
+      "id": "ps-099",
+      "session": 8,
+      "question": "Penjualan PT Segar Jaya tahun lalu Rp30 miliar, sedangkan total penjualan seluruh industri minuman sejenis Rp200 miliar. Pangsa pasar PT Segar Jaya adalah ...",
+      "options": [
+        "6,67%",
+        "30%",
+        "85%",
+        "15%"
+      ],
+      "answer": 3,
+      "hint": "Pangsa pasar = penjualan perusahaan dibagi total penjualan industri, lalu dikali 100%.",
+      "explanation": "Pangsa pasar = Rp30 miliar / Rp200 miliar x 100% = 15%. Angka 6,67 muncul bila pembagiannya dibalik (200/30), 30% muncul bila angka penjualan perusahaan langsung dianggap persentase, dan 85% adalah gabungan pangsa pesaing lainnya."
+    },
+    {
+      "id": "ps-100",
+      "session": 8,
+      "question": "Sebuah perusahaan memiliki penjualan tahunan Rp12 miliar dan biaya pemasaran Rp1,5 miliar. Rasio biaya pemasaran terhadap penjualan perusahaan tersebut adalah ...",
+      "options": [
+        "8%",
+        "1,25%",
+        "80%",
+        "12,5%"
+      ],
+      "answer": 3,
+      "hint": "Rasio = biaya pemasaran dibagi penjualan, lalu dikali 100%.",
+      "explanation": "Rasio biaya pemasaran terhadap penjualan = Rp1,5 miliar / Rp12 miliar x 100% = 12,5%. Angka 8% muncul bila pembagiannya dibalik (12/1,5 = 8), 1,25% karena salah menaruh koma, dan 80% tidak berasal dari perhitungan yang benar. Rasio ini adalah alat pengendalian rencana tahunan."
+    }
+  ]
+}
