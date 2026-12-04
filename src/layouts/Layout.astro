@@ -37,14 +37,6 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
     <footer class="wrap site-footer muted small">
       Ringkasan dan soal disusun dari materi tutorial. Cek kembali modul (BMP) untuk detail lengkap.
     </footer>
-    <script>
-      // Android hardware back: previous page, or close the app on the first page.
-      if (__ANDROID__) {
-        import('@capacitor/app').then(({ App }) => {
-          App.addListener('backButton', ({ canGoBack }) => (canGoBack ? history.back() : App.exitApp()));
-        });
-      }
-    </script>
   </body>
 </html>
 
