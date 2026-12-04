@@ -33,8 +33,8 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--fg);
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-  font-size: 17px;
+  font-family: 'Kalam', 'Comic Sans MS', 'Segoe Print', cursive;
+  font-size: 18px;
   line-height: 1.6;
 }
 
